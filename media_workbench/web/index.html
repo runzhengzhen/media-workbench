@@ -1,9 +1,10 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>公众号媒体工作台</title><link rel="stylesheet" href="/style.css"></head>
-<body><header><span>MEDIA WORKBENCH</span><h1>把一篇公众号做好</h1><p id="title"></p><nav><button id="refresh">刷新项目</button><button id="doctor">检查组件</button><button id="editor">打开排版编辑器</button></nav></header>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>公众号推文制作工作台</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><span>MEDIA WORKBENCH</span><h1>把一篇公众号推文做好</h1><p id="title"></p><nav><button id="refresh">刷新项目</button><button id="doctor">检查组件</button><button id="editor">打开排版编辑器</button></nav></header>
 <main><aside><h2>制作流程</h2><div id="stages"></div><p class="note">状态是本地人工记录。正文或素材变化后，旧记录显示“需复核”。</p></aside>
 <section><div class="heading"><div><h2 id="stageTitle"></h2><p id="stageNote"></p></div></div>
 <div id="actions"></div><div id="platform" hidden><h3>秀米 → 公众号草稿箱</h3><ol><li>在已登录的秀米中完成原组件排版，上传并核对本地图片。</li><li>全篇手机预览；保存后重开，检查正文、图注、动图和署名。</li><li>使用当前秀米界面的同步功能，核对目标公众号与图文。</li><li>进入公众号后台草稿箱，逐项检查标题、封面裁切、摘要、作者、原文链接及全部图片。</li><li>留下不含登录凭据的核验记录。同步到草稿箱不等于群发。</li></ol><p>此版本提供已验证方法与交接记录，不内置秀米私有 API。AI 使用实际可用浏览器接口执行；登录、扫码和验证码由本人完成。</p><a href="https://xiumi.us" target="_blank" rel="noreferrer">打开秀米</a> <a href="https://mp.weixin.qq.com/" target="_blank" rel="noreferrer">打开公众号后台</a></div>
 <details><summary>导入现有素材的本地副本</summary><form id="importForm"><label>本地文件绝对路径<input name="source" required></label><label>项目内新文件名<input name="filename" required placeholder="article.md"></label><button>复制到 inputs</button></form></details>
 <details><summary>记录这一阶段的人工复核</summary><form id="reviewForm"><label>复核说明<textarea name="note" required></textarea></label><label>证据文件（项目内相对路径，逗号分隔）<input name="evidence" required></label><label>公众号后台地址（同步阶段填写，不带 token 或参数）<input name="url" placeholder="https://mp.weixin.qq.com/"></label><button>保存复核记录</button></form></details>
+<details><summary>子项目与工具来源</summary><div id="integrations"></div></details>
 <h3>项目文件</h3><div id="files"></div></section>
 <section class="output"><h2>执行与证据</h2><p id="message">选择左侧阶段，使用已有工具。应用操作会先显示计划，确认后才执行。</p><pre id="result"></pre><button id="run" hidden>确认执行这次计划</button><h3>文本预览</h3><pre id="preview"></pre></section></main><script src="/app.js"></script></body></html>

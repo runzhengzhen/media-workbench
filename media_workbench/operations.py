@@ -10,6 +10,7 @@ import time
 import uuid
 
 from .projects import PACKAGE, LOCK, digest, load, project_file, snapshot, write_json
+from .extensions import EXT_OPS, EXTERNAL, build as build_extension
 
 BUNDLED = PACKAGE.parent / 'projects' if (PACKAGE.parent / 'projects/components.lock.json').is_file() else PACKAGE / 'components'
 
@@ -33,8 +34,9 @@ OPS = {
  'layout-build': ('layout', '导出秀米内联 HTML', []),
  'audit-docx': ('manuscript', '核对 Word 稿件', [('source','DOCX 项目内路径'), ('rules','检查规则 JSON（可留空）')]),
 }
+OPS.update(EXT_OPS)
 APP_OPS = {'illustrator-inspect','illustrator-import','illustrator-export','photoshop-probe',
-           'photoshop-tools','photoshop-compose','photoshop-template'}
+           'photoshop-tools','photoshop-compose','photoshop-template','blender-render','blender-inspect'} | EXTERNAL
 PROCESSES = {}
 
 
@@ -79,8 +81,10 @@ def prepare(path, operation, fields):
     env = dict(os.environ)
     env['PYTHONPATH'] = os.pathsep.join((str(wx), str(xm/'src'), str(PACKAGE.parent)))
     env['PYTHONDONTWRITEBYTECODE']='1'
-    command=[]
-    if operation=='feedback':
+    command=[];external=[]
+    if operation in EXT_OPS:
+        command,env,external=build_extension(root,operation,fields,run_id,BUNDLED,env)
+    elif operation=='feedback':
         files=[str(project_file(root, p.strip(), True)) for p in required('inputs').split(',')]
         command=[sys.executable,str(wx/'tools/editorial_workspace.py'),*files,'--output',str(root/'feedback'/run_id)]
         for keyword in fields.get('keywords','').split(','):
@@ -134,6 +138,7 @@ def prepare(path, operation, fields):
     version=snapshot(root)
     record={'id':run_id,'operation':operation,'fields':fields,'command':command,'cwd':str(root),
             'content_digest':version,'application_operation':operation in APP_OPS}
+    if external:record['external_inputs']=[{'path':str(p),'sha256':digest(p.read_bytes())} for p in external]
     record['plan_digest']=digest(json.dumps(record,sort_keys=True,ensure_ascii=False).encode())
     return record, env, out
 
@@ -159,7 +164,9 @@ def run(path, run_id, expected_plan_digest, confirmed=False):
         if (out/'result.json').exists() or (out/'started.json').exists():raise ValueError('计划已尝试，检查输出后另建新计划；不自动重试')
         if snapshot(root)!=record['content_digest']:raise ValueError('项目内容已变化，请重建计划')
         # Revalidate path inputs and construct the environment; execute only the saved, hashed command.
-        _,env,_=prepare(root,record['operation'],record['fields'])
+        current,env,_=prepare(root,record['operation'],record['fields'])
+        if current.get('external_inputs')!=record.get('external_inputs'):
+            raise ValueError('外部素材或工具配置已变化，请重建计划')
         write_json(out/'started.json',{'started_at':time.time()})
         started=time.monotonic()
         with (out/'stdout.txt').open('xb') as stdout,(out/'stderr.txt').open('xb') as stderr:

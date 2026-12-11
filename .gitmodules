@@ -7,3 +7,12 @@
 [submodule "projects/wechat-toolbox"]
 	path = projects/wechat-toolbox
 	url = https://github.com/runzhengzhen/wechat-toolbox.git
+[submodule "projects/social-science-autoresearch"]
+	path = projects/social-science-autoresearch
+	url = https://github.com/runzhengzhen/social-science-autoresearch.git
+[submodule "projects/PolicyGraphRAG"]
+	path = projects/PolicyGraphRAG
+	url = https://github.com/runzhengzhen/PolicyGraphRAG.git
+[submodule "projects/blender-agent-workshop"]
+	path = projects/blender-agent-workshop
+	url = https://github.com/runzhengzhen/blender-agent-workshop.git

@@ -48,7 +48,7 @@ def initialize(path, title):
     for name in ('inputs', 'feedback', 'research', 'manuscript', 'charts', 'covers', 'layout', 'delivery', 'runs', 'reviews'):
         (root / name).mkdir(mode=0o700)
     write_json(root / 'project.json', {'schema': 1, 'title': title, 'created': now(), 'id': uuid.uuid4().hex})
-    (root / 'brief.md').write_text('# 公众号制作需求\n\n请填写：受众、目标、甲方意见、当前稿件、素材授权和交付时间。\n', encoding='utf-8')
+    (root / 'brief.md').write_text('# 公众号推文制作需求\n\n请填写：受众、目标、甲方意见、当前稿件、素材授权和交付时间。\n', encoding='utf-8')
     (root / 'brief.md').chmod(0o600)
     return status(root)
 

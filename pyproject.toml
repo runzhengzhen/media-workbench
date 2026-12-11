@@ -4,14 +4,18 @@ build-backend = "hatchling.build"
 
 [project]
 name = "media-practice-workbench"
-version = "0.3.0"
-description = "Integrated local workbench for WeChat public-account production"
+version = "0.4.0"
+description = "Media Workbench for creating WeChat public-account articles"
 requires-python = ">=3.10"
 license = "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 authors = [{name = "runzhengzhen"}]
 readme = "README.md"
 dependencies = ["Pillow>=10.4", "lxml>=5.3"]
+
+[project.optional-dependencies]
+chat = ["jieba>=0.42.1"]
+pdf = ["pypdf>=5,<7"]
 
 [project.scripts]
 media-workbench = "media_workbench.cli:main"
@@ -26,7 +30,7 @@ packages = ["media_workbench"]
 "projects" = "media_workbench/components"
 
 [tool.hatch.build]
-exclude = ["**/.git", "**/__pycache__", "**/*.pyc"]
+exclude = ["**/.git", "**/__pycache__", "**/*.pyc", "**/.pytest_cache"]
 
 [tool.hatch.build.targets.sdist]
 include = ["/media_workbench", "/projects", "/modules", "/docs", "/examples", "/tests", "/tools", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/AGENTS.md", "/pyproject.toml", "/uv.lock", "/.gitmodules", "/.github", "/.gitignore"]

@@ -11,3 +11,18 @@
 | 网页排版 | [xiumi-typesetter](https://github.com/runzhengzhen/xiumi-typesetter) | 当前作者原创部分统一允许个人非商业使用；商用和再分发需授权 |
 
 本项目不恢复已经撤回的仓库历史，不变更其他项目许可证，也不公开私有内容库。
+
+## v0.4.0 新接入操作
+
+全部字段由 `media-workbench operations` 返回，并由本地界面生成表单；源项目和方式见 `integrations`。
+
+| 制作阶段 | 操作 | 既有来源 |
+| --- | --- | --- |
+| 研究 | research-ingest / source-snapshot / source-verify | 社科研究台资料与证据 CLI |
+| 稿件 | word-footnotes | 社科研究台原生脚注 |
+| 政策研究/图表 | policy-build / policy-query / policy-figures | PolicyGraphRAG |
+| 三维配图 | blender-render / blender-inspect / blender-mcp-config | Blender 工作台公开示例和配置工具 |
+| 意见与词频 | chat-words / chat-report | 微信工具箱 |
+| 来源/素材 | article-offline / collect-assets | 微信工具箱 |
+| 图片拼版 | photo-panels / photo-scrapbook | 微信工具箱 |
+| 外部配置 | topic-prepare / ai-policy-analyze / paperbanana-diagram | 对应公开项目指定版本入口 |

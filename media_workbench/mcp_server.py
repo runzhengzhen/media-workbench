@@ -13,6 +13,8 @@ def tools():
        'inputSchema':{'type':'object','properties':{},'additionalProperties':False}},
       {'name':'list_operations','description':'列出固定操作及参数字段，包含微信、核真录、PS、Illustrator、秀米。',
        'inputSchema':{'type':'object','properties':{},'additionalProperties':False}},
+      {'name':'list_integrations','description':'列出公开子项目、来源版本与随包、外部配置或链接等集成方式。',
+       'inputSchema':{'type':'object','properties':{},'additionalProperties':False}},
       {'name':'plan_operation','description':'生成输入与输出明确的计划，不执行应用；参数先参考 list_operations。',
        'inputSchema':{'type':'object','properties':{'operation':{'type':'string','enum':list(operations.OPS)},
           'fields':{'type':'object','additionalProperties':{'type':'string'}}},'required':['operation','fields'],'additionalProperties':False}},
@@ -31,6 +33,9 @@ def call(project,name,args):
     if name=='project_status':return projects.status(project)
     if name=='workbench_doctor':return operations.doctor()
     if name=='list_operations':return operations.catalog()
+    if name=='list_integrations':
+        from .registry import catalog
+        return catalog()
     if name=='plan_operation':return operations.plan(project,args['operation'],args['fields'])
     if name=='execute_plan':return operations.run(project,args['id'],args['plan_digest'],args['confirmed'])
     if name=='record_review':return projects.review(project,args['stage'],args['note'],args['evidence'],args['content_digest'],args.get('url',''))
@@ -44,7 +49,7 @@ def response(project,request):
         method=request.get('method')
         if method=='initialize':
             result={'protocolVersion':'2024-11-05','capabilities':{'tools':{}},
-                    'serverInfo':{'name':'public-account-media-workbench','version':'0.3.0'}}
+                    'serverInfo':{'name':'public-account-media-workbench','version':'0.4.0'}}
         elif method=='ping':result={}
         elif method=='tools/list':result={'tools':tools()}
         elif method=='tools/call':

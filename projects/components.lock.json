@@ -1175,6 +1175,2054 @@
         "licenses/wechat-local-reader.txt",
         "licenses/wechat-chatlog-export-mac.txt"
       ]
+    },
+    {
+      "name": "social-science-autoresearch",
+      "repository": "https://github.com/runzhengzhen/social-science-autoresearch",
+      "commit": "8d186f74df673f884b00fe9b0f24ebee03de8e7c",
+      "license": "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0",
+      "files": [
+        {
+          "path": ".env.example",
+          "sha256": "99ab1d3cd657804e63ebd235e96756ffce22885ac017fdfe9a7f0d10e3bc0e98"
+        },
+        {
+          "path": ".gitattributes",
+          "sha256": "8bcbeddd5b59c218c1ffb70efd00a261a7af1ce1226b87a84a357eebdde5925c"
+        },
+        {
+          "path": ".github/workflows/ci.yml",
+          "sha256": "1ddf34bf318d9b33f6e84bf8a4faf5aa648327c84f85f2ea147fd479690c85b3"
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "97cf10d7e532fc9689bc1bb0af2d63845f7618ce2cd0f3de4a1a2c3e0a2c84cd"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "8ac232795e039e2271c6c9a96dd2c8bdbc5906ea0874af3fe81d1f6647e8e4de"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
+        },
+        {
+          "path": "LICENSES/GTFlow-MIT.txt",
+          "sha256": "cab6e9c95aaa91071e74381132ae2e355d7040bfe7a9600a7928a5f3ca8718b6"
+        },
+        {
+          "path": "LICENSES/reading-workflows-MIT.txt",
+          "sha256": "3578de326c8e03c7cf318ba7f7f8bcdaee195ec454f3ccea2ccb23bed620da69"
+        },
+        {
+          "path": "MANIFEST.in",
+          "sha256": "5efb6a7e3ee2b7b5e666bac439dea68314949a1f8e7cf749396fba5cf92037e6"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "214962591552decf2a17c3ddfa4bf83a35057d1b244eba1cc3f9772ff1376462"
+        },
+        {
+          "path": "PORTFOLIO.md",
+          "sha256": "581fe21b1c29537b64021c26a8bf7dfe19dd6544f492964cc86945ac9e966add"
+        },
+        {
+          "path": "README.md",
+          "sha256": "549eb6fd83361319c48478b5fb0039a9df1f8d8f3257ccb584701dda79e02664"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "7b5471c1c16ce6073c1a0ab7953e4650abe2a12db52f56c53679febb91c2159e"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "fec8cdc23f4b14b6ad214156c2a523c9211a8e2157f48d345c827f5414bbc0ec"
+        },
+        {
+          "path": "docs/architecture.md",
+          "sha256": "307d3f74a9a85febbc1ece8f7cbcc043cc3a9f6a70da3b5cd191eb95fb98956e"
+        },
+        {
+          "path": "docs/coding-curation.md",
+          "sha256": "00c38e4ed480fd8dc19c4d6c187ce0a2167d8573c83937c84635cd0277e5a98a"
+        },
+        {
+          "path": "docs/evidence-and-docx.md",
+          "sha256": "8eb1dc0fd59ad50beda1d40ad045615df0fd7c940dcc12bc86c501523edd06e4"
+        },
+        {
+          "path": "docs/policy-graph.md",
+          "sha256": "906e3228ce7baf2a995473b1f1363968877136f2709a9fafe4d3d3ba9321c57a"
+        },
+        {
+          "path": "docs/reading-workflows.md",
+          "sha256": "616e401297b1bac23ffa43048c6527bb5d9000d7f6b24026752b04365871b8ee"
+        },
+        {
+          "path": "docs/release-notes.md",
+          "sha256": "dd7e79bc61fbeafb86dcf4481810d1b320f0ee95abee85bded105c7e5ad83c44"
+        },
+        {
+          "path": "docs/release-scope.md",
+          "sha256": "62210118ee73082752ff30cde8c5785a3be018011f1e70ebb5b04ae6b5ed22e9"
+        },
+        {
+          "path": "docs/topic-evaluation.md",
+          "sha256": "deb8f62eebaee4b445aeeb889e0483a4ebed224d7243aef7588ad36ff195ff2e"
+        },
+        {
+          "path": "docs/verification.json",
+          "sha256": "2fde55b86e0ab6e52cdc96b87d9f73212f130d73bbd588e7c5c05b05df8171a2"
+        },
+        {
+          "path": "examples/coding/alignment.json",
+          "sha256": "5e7c92c170e5128d6139c72c385f02cd144341f144c8dce239f1c81f37538947"
+        },
+        {
+          "path": "examples/coding/codebook.json",
+          "sha256": "32a555bae08d5dc9b33792764396046761f6868174071c7a2085bb6ff9b590c2"
+        },
+        {
+          "path": "examples/coding/open_codes.jsonl",
+          "sha256": "0b3ffc1417f837783e190b65f4f832cd5a1877a4a08cfb628bfb2834b341acbc"
+        },
+        {
+          "path": "examples/coding/reviewed_mapping.json",
+          "sha256": "828c0b5a27e53b684253b95a0cb91264fdfc86f1c558c1bf1fd8d1bf473cc3c7"
+        },
+        {
+          "path": "examples/demo/interview-a.txt",
+          "sha256": "e3b92e91017b3a2ea47590d19732a00ad27251e7140795c30c74ff8971c41b4d"
+        },
+        {
+          "path": "examples/demo/interview-b.txt",
+          "sha256": "048abf5c467789de1d9c247b1e9ce8714975b6effe843cc685dc0cd5ec95670e"
+        },
+        {
+          "path": "examples/demo/spec.json",
+          "sha256": "b798e880889944744c308e07f7f88b0de616c92178fce36aaf3ea4ec2422cb87"
+        },
+        {
+          "path": "examples/demo/survey.csv",
+          "sha256": "e600e1199dc4c948e524810bf8d1f7a7123fe4c15f64ddfcc720516c0b05ea2b"
+        },
+        {
+          "path": "examples/docx/make_demo.py",
+          "sha256": "5a533d127fd7c034cf21d90060b913e4baa873276490ccc8e09c7261fe014be6"
+        },
+        {
+          "path": "examples/docx/notes.json",
+          "sha256": "25d83a0a9e6974f10b73392bdb09208bc108ef16fd57cbc6161cdd5951aa53c0"
+        },
+        {
+          "path": "examples/evidence/sources.json",
+          "sha256": "c77cfcc659e20ba25dfe6ca02226e9e0af6474c47fc603c3bea7070c80fa9c1f"
+        },
+        {
+          "path": "examples/policy_graph/corpus.jsonl",
+          "sha256": "073730c907bbeeda7d96a41afff915dd4e9ac3c0103a667230b6f1a9f2a2b591"
+        },
+        {
+          "path": "examples/policy_graph/relations.csv",
+          "sha256": "f7defaf7ae43aae60e28e51d07aa2a7f56e08e849d10d95aa1f54cd622b3f286"
+        },
+        {
+          "path": "examples/topic_evaluation/left.json",
+          "sha256": "a58a2ed31c5177d0b2b3870c5872128c95d575a29b9632b6618896d604938b9f"
+        },
+        {
+          "path": "examples/topic_evaluation/metrics.json",
+          "sha256": "5c2d11eecd96e8ca9ad71e6612c0ece243ea9c78a714733a146bdbb295f813e8"
+        },
+        {
+          "path": "examples/topic_evaluation/right.json",
+          "sha256": "565c881c1a224c70f8301e7c677205f192aad2fdc12e6a9305b1bf9c2817537b"
+        },
+        {
+          "path": "examples/uie-schema.json",
+          "sha256": "8420acd14cb5a5b0b0030ba7b1025191847f2c08d981931563e8c9bd25a8cf17"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "19db2e40bdbaab1955ff00ebc7c3c3f36137bea55a9beaacfa8bbc64c5e7305e"
+        },
+        {
+          "path": "requirements-verified.txt",
+          "sha256": "a6ab4e895d7f3fcfb4085ee3542905b9af3e72e3bb9fab7a77c79917a49c17ce"
+        },
+        {
+          "path": "src/policygraph/__init__.py",
+          "sha256": "4ceaf44e86a47aacb1858f850fbc71826be0e8339ad28830fc03b2be3f162b7e"
+        },
+        {
+          "path": "src/policygraph/__main__.py",
+          "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+        },
+        {
+          "path": "src/policygraph/cli.py",
+          "sha256": "9f9367ffb5689d522ef90d5fda12f5ca4e7bd318878602a468a9fd1d355386b4"
+        },
+        {
+          "path": "src/policygraph/extract.py",
+          "sha256": "b1a507f7181b0b5ae8799d8ad857f46fd66b8c67e538beb8e2527259a97a5d6b"
+        },
+        {
+          "path": "src/policygraph/graph.py",
+          "sha256": "fc43943148e125c2a6829a07aee8b87e2679adf91b154eec5c1039f78bd557e0"
+        },
+        {
+          "path": "src/policygraph/io.py",
+          "sha256": "2ea55bcc25083e2f09773d0a5a5beb43424cb8dae034dffb0077d65da313ab7b"
+        },
+        {
+          "path": "src/policygraph/local_embeddings.py",
+          "sha256": "817c074ee3825afc7373755cda2c1b16eaadb8d553d213035c3f5a609001780b"
+        },
+        {
+          "path": "src/policygraph/neo4j_export.py",
+          "sha256": "96cfbb75f8233077de5b7456c125868e4b03742dfe82ad4813328cabc67a905d"
+        },
+        {
+          "path": "src/policygraph/relations.py",
+          "sha256": "4856e4ac2a68121f6509ea01c5ec66c53a580b910c3690b4b61a70db315a3876"
+        },
+        {
+          "path": "src/policygraph/research.py",
+          "sha256": "f97dddbbf01cad00091e17cb6f69ba80c3a24b3ac27ac5f04110e3f44253dc44"
+        },
+        {
+          "path": "src/policygraph/retrieve.py",
+          "sha256": "1ea01d1f9018c2247ad9ffa7872804af77defb48cd1b281e4587d3315b62b8f7"
+        },
+        {
+          "path": "src/policygraph/visuals.py",
+          "sha256": "eba38a82394f34ee87bfca4240d8794596a88736537c87c9ce184645df13e77f"
+        },
+        {
+          "path": "src/ssresearch/__init__.py",
+          "sha256": "a195434e57fc1065cb4abcdcd08f76d0f6fd1ace8934bb659fa9171e9b4e4462"
+        },
+        {
+          "path": "src/ssresearch/__main__.py",
+          "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+        },
+        {
+          "path": "src/ssresearch/api.py",
+          "sha256": "71f84e3ef6f8dabf3d83ee95662f0434c68b2d1d70515e03356fd9eb2ce669ab"
+        },
+        {
+          "path": "src/ssresearch/assets.py",
+          "sha256": "31deb4ce833af5beafcdf22e1500560a1b5825f8993627d84c78586a178b55d5"
+        },
+        {
+          "path": "src/ssresearch/cli.py",
+          "sha256": "7a82df7b572c4e6aa1424471e5bdb82ed29e24bae75ced7c01dc37738624bf7a"
+        },
+        {
+          "path": "src/ssresearch/coding.py",
+          "sha256": "89119d6d9a349c4c0022e0e6ac3f182a9f79a0a3719cd6c72128495ff2b82782"
+        },
+        {
+          "path": "src/ssresearch/documents.py",
+          "sha256": "5b80217f7b9b07ace2d21f7236637c6765ce2296e94063942d0ea89b99385bd7"
+        },
+        {
+          "path": "src/ssresearch/docx_notes.py",
+          "sha256": "c7a392d861f65e7922e84b5de397330a18eae2109d6d92a0e5a435fabbd73d21"
+        },
+        {
+          "path": "src/ssresearch/evaluation.py",
+          "sha256": "9cbf5bc4abc1d93496b0570b29749ab02fabcc6e16b66b7262c975a42a6111ef"
+        },
+        {
+          "path": "src/ssresearch/evidence.py",
+          "sha256": "c9fce99690d7304814397024ea70eb0b82988639b0b5ecbc1ef4ab09094eba16"
+        },
+        {
+          "path": "src/ssresearch/evolution.py",
+          "sha256": "aea86df194ed19ef2016cb6e6fe0bbf2185c2c5c60913d1e131b6fa555e9da9f"
+        },
+        {
+          "path": "src/ssresearch/extraction.py",
+          "sha256": "e4f7770cb752cd945185aab632f19e0ca3a836b48597d4e72558ee8ecfe09568"
+        },
+        {
+          "path": "src/ssresearch/gtflow_saturation.py",
+          "sha256": "263ba092645e74dc51e13e998a2dfac3d53d89037572eb8b86e6d62ce7f11123"
+        },
+        {
+          "path": "src/ssresearch/harness.py",
+          "sha256": "4985a13d8cbeb10563b01726737d259ec90f66e3d13a2a4dfac301bfac11c0bf"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/__init__.py",
+          "sha256": "84a25a3813d0b983a445d4b1871abea980af65e24d6a3153b683869947b1b3fd"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/analyze_ai_policy_papers.py",
+          "sha256": "7a938762407e093b6d15ad168ccbc2339d03656cfd66d787b78c15a4542ab5e5"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/analyze_foreign_policy_papers.py",
+          "sha256": "18caa0a37e089ec32a3e47da5a2793ca48eed8db847441c10a8db062fab157e2"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/analyze_science_knowledge_papers.py",
+          "sha256": "93d5e371437e6f08da31aa5c4ea701dfa9af40fe7cd484d5724a4a64250a11a3"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/convert_review_to_docx.py",
+          "sha256": "562acc4c262e0b75eea9ddaa2bd4c10cdd8569d5c16572e518c6a0e5f06dfe60"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/md_to_docx.py",
+          "sha256": "7c03ac71ce4157a30cf388e57b92cdd3fb4caa7f62ed4ecd88f27d020a51aa31"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/read_books.py",
+          "sha256": "67e013a46d6ba519f649858b195880787b60d190a2bf12403fa5c078562cef89"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/review_papers.py",
+          "sha256": "28b34a9da83c158b43037f7ece5a0d877a9326aaa71ea6e815104e5dcfb8d6f5"
+        },
+        {
+          "path": "src/ssresearch/legacy_reading/runtime.py",
+          "sha256": "d3c91eafc7fb19a13fca48946e2556b8b01c1287334b65c2bd6983cb8dfb26f3"
+        },
+        {
+          "path": "src/ssresearch/methods.py",
+          "sha256": "ae2e3a2ad02de82c194e38dd436dc58efdeb617242529132b5f689037a682b76"
+        },
+        {
+          "path": "src/ssresearch/notices/GTFlow-LICENSE.txt",
+          "sha256": "cab6e9c95aaa91071e74381132ae2e355d7040bfe7a9600a7928a5f3ca8718b6"
+        },
+        {
+          "path": "src/ssresearch/pipeline.py",
+          "sha256": "a270975d849db30028a80779f4629633ee042cd71ea5c8b053b4461ca280c784"
+        },
+        {
+          "path": "src/ssresearch/providers.py",
+          "sha256": "2ffc64fa9cad3eeac6c03b61f45f8fb53e3f6d8bbf07d5b0ad3471c880f15b67"
+        },
+        {
+          "path": "src/ssresearch/reading.py",
+          "sha256": "7d6f307eb7b587ed852f6244c1539b213fd812a3f2ab3acc9207a228a96e64d1"
+        },
+        {
+          "path": "src/ssresearch/safety.py",
+          "sha256": "6961affd2b22b435a28a604d337f54414aa914f0a1f69f0802e908e98343f40d"
+        },
+        {
+          "path": "src/ssresearch/skills.py",
+          "sha256": "1c0d439d51fd2a9096c540891c9e62916f51bfeff7231e203b0b64a2c13183c9"
+        },
+        {
+          "path": "src/ssresearch/skills/registry.json",
+          "sha256": "430fab2c8844756bf879f7ebef73ac1208de27ff4b2e5bfdd26d9d5d298d0156"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-academic-writing/SKILL.md",
+          "sha256": "38d188e93cf68f210c9f00fb8d8ff22218f35e0b70aa406c228bb5c0cebbb5a4"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-data-collection/SKILL.md",
+          "sha256": "c4aaedf41bf227eac3a3cedcf229f4a48795f3ad9b2be4ba5d9b7d3c9ad33605"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-literature-evidence/SKILL.md",
+          "sha256": "b798f9df26dcbdd4a9f70b3c2d16b38c8efd3a7081098d4d8e8adb46b8fe3373"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-mixed-methods/SKILL.md",
+          "sha256": "7fcbe429cbd88aed29fc9fe11821d969f95c7a9811a70ad7f957469f032a8952"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-qualitative-coding/SKILL.md",
+          "sha256": "6a76fe92e7849ac29e4eebeff37514fa2b5270bb6a4f55b84469719d12689129"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-quantitative-analysis/SKILL.md",
+          "sha256": "38bd3a70c6a2bd84e140c1528a1746a20379990e00cd2972173810ca0472883a"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-research-design/SKILL.md",
+          "sha256": "06263199c22e855972d70e7fa45f8b24ec331098fd9f2e7a46f24dd6166d102d"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-research-evaluation/SKILL.md",
+          "sha256": "98b1f54ab56483ba6a6e3dfc7f146db96aa4aca5bd1e05c772290dea4cab4e7a"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-research-question/SKILL.md",
+          "sha256": "31a06d14978e2d9358371e209c330b2bd1b9ffd4e34c24e9f373858650f917bd"
+        },
+        {
+          "path": "src/ssresearch/skills/ss-theory-building/SKILL.md",
+          "sha256": "3b104383966c4ea2278b865941a8cbd83e11cec502ca1ff54aa7b1f7872ac888"
+        },
+        {
+          "path": "src/ssresearch/topic_compare.py",
+          "sha256": "9534bd8d74c9392e9c573fe6749617fb3c3b999ad1a0901e41e106feb854419b"
+        },
+        {
+          "path": "src/ssresearch/topic_metrics.py",
+          "sha256": "4a3f4187d319146071af3ae8ec83524cf40b3cd778ccda473e527131b9e159d1"
+        },
+        {
+          "path": "src/ssresearch/training.py",
+          "sha256": "ac57a704369c37db6aa0c9be8184519e328bfd0199b26e245f52f24eb8a685ab"
+        },
+        {
+          "path": "tests/test_additions.py",
+          "sha256": "a11d0515298cc13556aaf0e2675a9d484feb9b32a52046be887b782ab92a1dcb"
+        },
+        {
+          "path": "tests/test_coding.py",
+          "sha256": "e78a90cfa39008c1397ab433a848f2ff9c167a9a8b123ebe5429f0a0f71965f9"
+        },
+        {
+          "path": "tests/test_docx_notes.py",
+          "sha256": "b08bfba991a81cbde34bfdfab2a97e71b56dd6bbc89c47e0090f027408f4befe"
+        },
+        {
+          "path": "tests/test_evidence.py",
+          "sha256": "dad75613c352ba396f382ad4f46652d2b7e0d96a4122838e1bf743a5a00b0443"
+        },
+        {
+          "path": "tests/test_graph_extensions.py",
+          "sha256": "3ed53c7a25ef396e2de5ed4ee865b692b10467a456e9217194fdb58e8254b04d"
+        },
+        {
+          "path": "tests/test_graph_integration.py",
+          "sha256": "b922f1cc92c83526dd44608f2660f927641e043afe946fbeae1390e3fbe488f3"
+        },
+        {
+          "path": "tests/test_legacy_boundary.py",
+          "sha256": "dabe1c54826fdc44fe5b8fb96565ffa4f03c444d2a3e788332cde8342c8c3f86"
+        },
+        {
+          "path": "tests/test_policygraph.py",
+          "sha256": "8b3e97106f63331d3d333d5da4459c2e730b104dfd39c7b8f6cd27faa6576372"
+        },
+        {
+          "path": "tests/test_reading.py",
+          "sha256": "5e469266ede65dcc1b42fcae5c8931d01f629e708b695702d1300b766f8e7e21"
+        },
+        {
+          "path": "tests/test_regressions_06.py",
+          "sha256": "976a447e3cba3af9ad0e3a71b8c2ae52199a463f765c8c5543f2d69d74881a8b"
+        },
+        {
+          "path": "tests/test_release_boundary.py",
+          "sha256": "575cc06c094776bf29508d5198472d68c5a5cf7f4c11075adbf522dfc270852d"
+        },
+        {
+          "path": "tests/test_research.py",
+          "sha256": "71fd16fb89a087b72c1c7a7fb7cf382a26adad757a37cee2b6d4f3ec098121dc"
+        },
+        {
+          "path": "tests/test_topic_compare.py",
+          "sha256": "ce98bfbb7d7eedad4dcaf7f9762070320dc1052018367dbcf7c708098f0a94b6"
+        },
+        {
+          "path": "tests/test_topic_metrics.py",
+          "sha256": "14b8a03a7539877c155b5a87369bc8a34c1d8e46f4996d793b790dcbc1be707b"
+        },
+        {
+          "path": "tools/build_release.py",
+          "sha256": "42f05fcd0d235ee1461df86a991b7d4359809ee19582dc01c1529bc76a5e75f2"
+        },
+        {
+          "path": "tools/check_release.py",
+          "sha256": "52ff08ee1232fe169c2e29e6eeff14ae966be007c49eeb1584c2a205d63cdc54"
+        },
+        {
+          "path": "tools/uie_train_plan.py",
+          "sha256": "085458532289fa1a6802f8aa67cee3c517864652b98778e5b444559a4ffd5c82"
+        },
+        {
+          "path": "启动演示.command",
+          "sha256": "783b91f71b8b06797a14236c9dfcf37f59769ed161b3943a299ba78d0a6f9a3c"
+        }
+      ]
+    },
+    {
+      "name": "PolicyGraphRAG",
+      "repository": "https://github.com/runzhengzhen/PolicyGraphRAG",
+      "commit": "435cd3dc67499ba71f03fcef68a01365d32f772b",
+      "license": "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0",
+      "files": [
+        {
+          "path": ".env.example",
+          "sha256": "446fcd67a82609776838d026ac1ad853b05d584c4cfe10295371151f0c019b45"
+        },
+        {
+          "path": ".github/workflows/ci.yml",
+          "sha256": "29eb6cda57179f80f250cbaa07be5e7b3b99cce0e72ca4e070afd839f923d1fd"
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "a5e66d92a41d4ebafc3ceb3071f457ebb4cbbcb4ac4564e0e325d9a95c901a83"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "e27b332a8dd7f863bf6821d25e569b51f147952cb9027c2197e4c09110678273"
+        },
+        {
+          "path": "CITATION.cff",
+          "sha256": "d9aef9552b1471421f53c5e873a140631eb77461c38fdf32f7f75eee71fc901c"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "97ee77dd07f2aa27bb9c789afe5a82171d7f8ee3bbfd830fd11f060754c13f2b"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
+        },
+        {
+          "path": "MANIFEST.in",
+          "sha256": "f0a5d333ce038f6b8e958ceb43b55b329e637ae19a196efc21b002b6d4d70c7b"
+        },
+        {
+          "path": "README.md",
+          "sha256": "107401fbefb4f69b9c00018e8ff4c018b224a12736bad3dab3361cc4706b4c06"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "2c872434e91ee385578164776230ef9d30227695e3eca62b2995f932f072b5c5"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "0aabcfcad79db9666f492a3151473ac7af58ad987b08d2f5d6a62242ef0e4482"
+        },
+        {
+          "path": "config/aliases.json",
+          "sha256": "f00b2cb933182ac0aed7209f4057f5f32ec294f338858dc9506819c43b1313a3"
+        },
+        {
+          "path": "docs/CAPABILITY_INTEGRATION.md",
+          "sha256": "3799bde0726cc379acdd03ac2df2c19cc50adbbc51f3e7685021203de4660180"
+        },
+        {
+          "path": "docs/IMPLEMENTATION.md",
+          "sha256": "124cd7b4c5b4c7c829286eddd07791ecac8074f03c55d61fbd01eb62034ae387"
+        },
+        {
+          "path": "docs/INPUTS.md",
+          "sha256": "6e24dcea52bf8b52415685942061dfd52825b44c19ebe9e2c0723eb83d3125c2"
+        },
+        {
+          "path": "docs/RELEASE_VALIDATION.md",
+          "sha256": "ac4a43426e67b019f18df7cfa5db7059379ac6b3131ba0f18582582de2ea1863"
+        },
+        {
+          "path": "docs/RESEARCH.md",
+          "sha256": "a35941d19d967c8ea5b329b6f23456c37b2f53881185fb0db8fcccacdac58a71"
+        },
+        {
+          "path": "examples/README.md",
+          "sha256": "35f8df281bb02db57b6a8ed98e7a7e03d516f8600384ee3de0d75255587f13b3"
+        },
+        {
+          "path": "examples/policies.jsonl",
+          "sha256": "5ae0391cbc4665b6c049924cb933b2c74a2d498c10d673bad81fd8a9c60bdb7a"
+        },
+        {
+          "path": "examples/relations.csv",
+          "sha256": "f7defaf7ae43aae60e28e51d07aa2a7f56e08e849d10d95aa1f54cd622b3f286"
+        },
+        {
+          "path": "examples/research-policies.jsonl",
+          "sha256": "21d86e30c07e7e31704fa486f6cd0d025fb20e3e79a04dd8f46b15e4118ec048"
+        },
+        {
+          "path": "examples/retrieval-judgments.jsonl",
+          "sha256": "b0d31dac426f44651a0bfebb0e1663a56b3e86b222c5ae41ab3adecac518f94f"
+        },
+        {
+          "path": "policygraph/__init__.py",
+          "sha256": "e4e7b64b2cdc3151b73754dfdcaba3e491d1f74deba6a2ee0108f49ab56581d5"
+        },
+        {
+          "path": "policygraph/__main__.py",
+          "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+        },
+        {
+          "path": "policygraph/cli.py",
+          "sha256": "a647dda8e5e3867e7e3640983a9f10ff0250b05b901614d1ba7593ab72485603"
+        },
+        {
+          "path": "policygraph/comparison.py",
+          "sha256": "3da903905091eb060ef0c498a3bee277b43f70c73e89ebcd97053c8617d4969c"
+        },
+        {
+          "path": "policygraph/evaluation.py",
+          "sha256": "5ac7bf3c3ca7f6c547ff49f096895c34fc3909340bbb3893af91e410dab6a561"
+        },
+        {
+          "path": "policygraph/extract.py",
+          "sha256": "fbcf9d634bc787fd18e4400dbc0c7d767982367c00d995a27c80a1a7fa2a45f4"
+        },
+        {
+          "path": "policygraph/graph.py",
+          "sha256": "57e126d1d2895deca789a7aa0077430ba5ed40d2e6cd70304c1b56c7b05ddaa3"
+        },
+        {
+          "path": "policygraph/io.py",
+          "sha256": "cc397eae47a16c4d745d86102ebd6a4a18878bba362dc1536dea6079559ae08f"
+        },
+        {
+          "path": "policygraph/local_embeddings.py",
+          "sha256": "e36fc14b8bd3702cd6c52356cb8b9acc824214f40df8da997208523d3436f4f6"
+        },
+        {
+          "path": "policygraph/neo4j_export.py",
+          "sha256": "d72da7a74176b920fcf553d0181fc53997d539a53fe0f331969076e894ae9c70"
+        },
+        {
+          "path": "policygraph/network.py",
+          "sha256": "6cd4f46fa875656929189dab4346c1d0bfcac8e706efed0ebe43d784f20a2dce"
+        },
+        {
+          "path": "policygraph/quality.py",
+          "sha256": "d2114a3922f10a2e33347d154d7828a1bf9896a5ad12c0eb3251fb7fd5a9ad72"
+        },
+        {
+          "path": "policygraph/relations.py",
+          "sha256": "0cac8dd850daa22811a3920161fde6a93fcce655b8537b635f34ed5bb8684952"
+        },
+        {
+          "path": "policygraph/research.py",
+          "sha256": "e42e861d50167577f40aadd28e0f6a19941a1c10c14f62a2208f08a9e2a34b31"
+        },
+        {
+          "path": "policygraph/retrieve.py",
+          "sha256": "131874e230ee013eeb2bc4c00faccd0f3b43626cdc9616a1bb78a90b4927f493"
+        },
+        {
+          "path": "policygraph/visuals.py",
+          "sha256": "e1ccaa899c3350b458178f559e2d561b68f64f5e1292a75910a901f5ed0fd859"
+        },
+        {
+          "path": "policygraph/workflow.py",
+          "sha256": "891aeff0af88aa553c62b8006d6bffc9200c533c18faf6b46684c5b7c1e0df72"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "160eeed82c38c79a5fe04c2b76c904fc2fad09823f091724a2d720a837031256"
+        },
+        {
+          "path": "run_demo.sh",
+          "sha256": "aefa9d8db2d8f129686c72da9638c1b5d8e7dba246abcfc17a145790d4452690"
+        },
+        {
+          "path": "scripts/build_release.py",
+          "sha256": "72b79c28914b5b7110c46dd7f66c05c5667ea8d689d838763869df9d3bd05132"
+        },
+        {
+          "path": "scripts/check_release.py",
+          "sha256": "4881d6539a991aa4eb9401f82984452035e2e4c47f33b3e5b05a277dba9d7373"
+        },
+        {
+          "path": "scripts/install_skills.py",
+          "sha256": "aa2d3b1ef2e1897f70e7dd7967f88bd0e109c8757551f2fb5d0d58c1d6bc1787"
+        },
+        {
+          "path": "skills/policygraph-actor-analysis/SKILL.md",
+          "sha256": "881a37e2e9c7aa8758b483f6cbdabe83517ceebb2e8b0465daf565dbcf9e17fb"
+        },
+        {
+          "path": "skills/policygraph-pipeline/SKILL.md",
+          "sha256": "5b3d5e383b702f436520704487c70c7fc10c321e644f38ff356a599fd91495bf"
+        },
+        {
+          "path": "skills/policygraph-relation-analysis/SKILL.md",
+          "sha256": "0eec3dc0db8325b25929f2e2f57d92c8be39c55dde21dd2625c0f883bacb2832"
+        },
+        {
+          "path": "skills/policygraph-text-coding/SKILL.md",
+          "sha256": "cf703cc45db53c50062b03069a51f4eb9cb3a373d79903e5bd627b8dc7f2aba9"
+        },
+        {
+          "path": "skills/policygraph-tool-identification/SKILL.md",
+          "sha256": "3d43ef6ff5b6cc4d49577464518ddb875fda3c49dff1ad3c47a7e1b5500bbc5a"
+        },
+        {
+          "path": "skills/policygraph-topic-evolution/SKILL.md",
+          "sha256": "6e215b9ef0d8619e326c79050ec6945c29aced17ea85e3b729233fa8f0c8110c"
+        },
+        {
+          "path": "tests/test_pipeline.py",
+          "sha256": "8b3e97106f63331d3d333d5da4459c2e730b104dfd39c7b8f6cd27faa6576372"
+        },
+        {
+          "path": "tests/test_public_features.py",
+          "sha256": "21716635ad3c0f445da3085daacb078a858927f2d0ea96795a6fdf74d04d1492"
+        },
+        {
+          "path": "tests/test_research.py",
+          "sha256": "42e4487094a201d366fe379ad34dadf1f874aeb2cf84de65fcc0db083f581643"
+        }
+      ]
+    },
+    {
+      "name": "blender-agent-workshop",
+      "repository": "https://github.com/runzhengzhen/blender-agent-workshop",
+      "commit": "23c108d63abe410776fb89237864ed4e63111855",
+      "license": "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "sha256": "76baa8d89a5c565bc8fbd281c542f0f41854fbde6295258932e9308fb9b10268"
+        },
+        {
+          "path": ".github/workflows/check.yml",
+          "sha256": "5039d03cee631eaeb2e925323c2f011e09b8d7e76e50eba63b263d020bbc0ebf"
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "d467f3988d69810fc8c1415f35185bfad5297b28ecb825ba8efb4c938f40f19b"
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "62f5eec92f05c4f2e536aee1fe12eb4fd9f135673fbe1ae9c7241c1be7e79404"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
+        },
+        {
+          "path": "README.md",
+          "sha256": "30662476db8fb5fcfd6a60a0bfed71eee33c9955f5508d1612725f8e96e71b8d"
+        },
+        {
+          "path": "THIRD_PARTY.md",
+          "sha256": "01f2bf0bd34d910e12dc2bfbe527b247a44354918b4b6215192d91c4ad1a871c"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/index.html",
+          "sha256": "d7cd2d4fe0224c69f85d7f720605523ba32d0d5bec9832ee9f8c48461e2d019b"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/package-lock.json",
+          "sha256": "cdf4ba44c67888a7f3a7e1107993c1a4f95b0658054edace8d8949bca40c4f3a"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/package.json",
+          "sha256": "75080c22ae61b78c63b658dc80900df96e9fe60d3be5bd0dc31e4f5983993e8b"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/App.css",
+          "sha256": "443a45460ab709faa3d185a924bd472bb2fe84923ef4e8949e5e74921218c7b0"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/App.tsx",
+          "sha256": "b20870ad1c36c2ee83d39671c1b53333943cb8053652655bd4ae72d8a8fa2579"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/cat/ProceduralCat.tsx",
+          "sha256": "537dfe7ad4a02dbc03be01cd6df6a5dc0a86bfdc1834f59718352173d8899ca2"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/cat/RealModelCat.tsx",
+          "sha256": "f2778fcfb8b7f4e394a6dd28d332c204742f54db333d7f95b58ec7fea26e004c"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/cat/model53RigMap.ts",
+          "sha256": "15e49bc0a0924c5c758a089f1a8aafe1551e559986cdbc61e05b9ecda98f44f1"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/main.tsx",
+          "sha256": "055735c1f2a805ceeca8a1376b884c7a8ae1b9d69ad42753b2d23b4e277bfebb"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/pose/poseService.ts",
+          "sha256": "468f6fca90890458dbdac5bda4d183790a12b7d69d1cd13b54eb1e8eafbf764d"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/pose/poseToCatMapper.ts",
+          "sha256": "c2359f9ba5b98cc7294d5a941f5c81ec3baecb3fde2045728d0e41bf99ca9d1f"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/rig/driverRig.ts",
+          "sha256": "a203a89ec751af8a0034ce6045d368b5936b85c62d0377b4e0300a9801d26102"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/state/useAppStore.ts",
+          "sha256": "b7b8da9d7ed36dfe1e071cdb4a00111e1a77eb751ebb8b3ea36feba4ff65f8a7"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/styles.css",
+          "sha256": "3529c769dd03f904f73b9619eb157d521db39181f247651e793f55e21bee6c43"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/src/vite-env.d.ts",
+          "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/tsconfig.app.json",
+          "sha256": "18eef6f87ef638fb29585831d4c1898a1d06b725164f01d36be48120f6afa6d7"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/tsconfig.json",
+          "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/tsconfig.node.json",
+          "sha256": "2fba2f25e1859f193b54edef5d2d2cd08cae2a37fab64c08699f6f8672bea2cc"
+        },
+        {
+          "path": "archive/frontend/cat-mocap-web/vite.config.ts",
+          "sha256": "0709465427668ae85ef999f63762d7a06fd92962363fe8cc142ad656d3548115"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/index.html",
+          "sha256": "73cb825c4d26f6fc14b7816f5d4875718ebe94ce66d6dc0c23ed630a35914d4e"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/models/mediapipe33_to_puff_skinned_map.json",
+          "sha256": "49bead57d0249333fdcb1d55a9bfae02cf781d9f6601cf5160e71ccf0f11f4e1"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/models/mediapipe_to_puff_bone_map.json",
+          "sha256": "908a4081a4a5a111a3610309cd222b3f4c47e66e2bbca80516c15dd1c7a335c5"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/models/model53_bone_map.json",
+          "sha256": "96cd5a13adf2645b0637b78939371b7b29d9e78aa942c97c947ed0fee317154a"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/models/model53_mediapipe33_map.json",
+          "sha256": "80346674861b7bb255768698cbd347d24417bc8c82b21ad8fdc9aaeee8a8316e"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/models/model53_rigify_human_metarig_map.json",
+          "sha256": "6cad60e058ca12f5d50554c3c250ff1c1fae65c8ff53e9197e3335d608001117"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/models/puff_step2_weight_audit.json",
+          "sha256": "7d8cd54e7b0e4e711f3610eb2a9adb5a246b3f58173773622a850034d7dda347"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/package-lock.json",
+          "sha256": "b4f67e88585a4554c2f04d35f85e97f4db4d8d1808123c0960c22b3629a1aa44"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/package.json",
+          "sha256": "d4045f9b6d0dcaef09343378586742152af076f504365faec1edb3711f1d7483"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/src/main.js",
+          "sha256": "4dc4657431a76541a7beade860f21d05ca47d211b6670e7024e03cf868a03397"
+        },
+        {
+          "path": "archive/frontend/minimal-preview/src/styles.css",
+          "sha256": "5af7bb11e6ec30607bec76259509eedc29c71f03b7659a1b795cee049069c6d8"
+        },
+        {
+          "path": "archive/history-manifest.json",
+          "sha256": "45e20367311c76b2fce1333ad1dbce9b303431893e4999f6305e72f5ab97c988"
+        },
+        {
+          "path": "archive/landscape/scripts/art_pass_v2.py",
+          "sha256": "b888fef70603f25af368bafd22c2bdcda6589b8f4895c8abafc1b5c0de10e6fc"
+        },
+        {
+          "path": "archive/landscape/scripts/build_valley.py",
+          "sha256": "b3e35c2c2fdb5b4e1d7e54ec99b8bd45ce0f4fa6bd56408a2231e3f8b4a4992c"
+        },
+        {
+          "path": "archive/landscape/scripts/deliver_forest_slice.py",
+          "sha256": "2b71c84bbb03f1238b5549f5f22a9e9c4aa2d55d685f3a7e21f19aad8c58dc91"
+        },
+        {
+          "path": "archive/landscape/scripts/deliver_v2.py",
+          "sha256": "2892c55bc727481749da69f35d1ddeb6257c2b51f563076a711afbeeed38eb3b"
+        },
+        {
+          "path": "archive/landscape/scripts/download_assets.py",
+          "sha256": "f1aa99d55a11e9a1c19d5cc31606696122bf653561ca4969b84aaedacf9fbc70"
+        },
+        {
+          "path": "archive/landscape/scripts/finish_valley.py",
+          "sha256": "7cd3c5ec09672a7fd0b4b16a44b8740754a63a8fa5e0ee22a4403e39d8bd2009"
+        },
+        {
+          "path": "archive/landscape/scripts/forest_slice.py",
+          "sha256": "13ab0008dbb5de201c93f7e10fd38cb2320a21d9bbd949d6c52d6820e56423fe"
+        },
+        {
+          "path": "archive/landscape/scripts/refine_forest_slice.py",
+          "sha256": "40d46cfb43ffbf5e85e82871e0a3b4b22eda9cfbedf4e5234ef850beca044435"
+        },
+        {
+          "path": "archive/landscape/scripts/refine_valley.py",
+          "sha256": "090ee337251c69922b7ba7b04f566c8e84e81087cb708cb60f1394fe674dbdac"
+        },
+        {
+          "path": "archive/landscape/scripts/render_delivery.py",
+          "sha256": "3b56e0f7751288295b7aea3be9d9f7135db1788445144f3d6308f8a6b4b7692d"
+        },
+        {
+          "path": "archive/mocap/add_left_arm_lower_control.py",
+          "sha256": "8c2efd53498792145129de7e0850209d863e86ceb9c0913d5a769b27b28a00c3"
+        },
+        {
+          "path": "archive/mocap/add_model53_left_shoulder_collar_sleeve.py",
+          "sha256": "aa57c9caa1a76dc178146f7024a6f8cfd7c21414d240a7474b0d9fe95c377ab6"
+        },
+        {
+          "path": "archive/mocap/add_model53_left_shoulder_front_sleeve.py",
+          "sha256": "cdd372e7c2d6978876e7f146f56564eb195260080b0d6031f11da80b8fb32033"
+        },
+        {
+          "path": "archive/mocap/add_model53_left_shoulder_solid_socket_sleeve.py",
+          "sha256": "db9ebb44f3e2ed550fe3159e324ff1404ac05180d43a3de03ab4a41208ab733b"
+        },
+        {
+          "path": "archive/mocap/add_tail_align_arms_mark_neck.py",
+          "sha256": "7dc4f428ae1552e9a20bf37764556b483c21888400915d4cf889dd3ea43abc7b"
+        },
+        {
+          "path": "archive/mocap/adjust_model53_neck_side_position.py",
+          "sha256": "97723709d37d9b3dc34175086d0a705e1486fa508f482a87c634efc6442e26ab"
+        },
+        {
+          "path": "archive/mocap/align_model53_spine_side_to_mesh.py",
+          "sha256": "ccb9a03cf1b08272ab5789e6a9259ec8b5f46773983ade38b385c1196621ad14"
+        },
+        {
+          "path": "archive/mocap/align_mp_triangles_to_primary_bones.py",
+          "sha256": "76e8357e89e064ee7f44cb2458596d1ad30c92e6ac2a6eecc26ee3c5708f5057"
+        },
+        {
+          "path": "archive/mocap/analyze_model53_left_shoulder_boundary.py",
+          "sha256": "f81e2a697cc132138348505e4c4dd82b45d1e66bf66bf79f37cdcce8a7d73570"
+        },
+        {
+          "path": "archive/mocap/analyze_model53_pose_lasi_faces.py",
+          "sha256": "b030494c842cda85420cea84b07dc088d5f3859eea354f30feca69d27d9ed10d"
+        },
+        {
+          "path": "archive/mocap/assign_model53_limb_tail_weights.py",
+          "sha256": "d276e7eedac0a2915189c884ec737cd7b08717dc43b8039af7fc59d605755e56"
+        },
+        {
+          "path": "archive/mocap/check_model53_deformation.py",
+          "sha256": "12f18fcdff856722232d719737c5f17ede62e77cee5b06bf39a1a6260617eb74"
+        },
+        {
+          "path": "archive/mocap/check_model53_material_nodes.py",
+          "sha256": "1f9d64c9b2df7802f0f4c46a0f4302ebfa7a603527a486046046161ce303c649"
+        },
+        {
+          "path": "archive/mocap/cleanup_model53_left_arm_mirrored_struts.py",
+          "sha256": "965514133b2340c1da4ea052408f920f42351123d6ce2d10234007ca99bf845d"
+        },
+        {
+          "path": "archive/mocap/cleanup_model53_left_shoulder_residual_sleeve.py",
+          "sha256": "29e9335deff7d86bcfe95b92efa5606ab74b40f9f2472e77a7ae323ff3de0f5b"
+        },
+        {
+          "path": "archive/mocap/compute_left_arm_lower_pose.py",
+          "sha256": "8729f9b5175b43dd914941dac768d49b8c8bbb6a1420c5b740b68cc3b43dc3a9"
+        },
+        {
+          "path": "archive/mocap/create_model53_mediapipe_33_weighted.py",
+          "sha256": "e08341e82a43789bb88fec22cfae7ea3af9f00c10284f2fb62492d3836133fbc"
+        },
+        {
+          "path": "archive/mocap/create_model53_rigify_human_metarig.py",
+          "sha256": "078d6c24c8385f9da491b4d44fa51b5d0d5867b6a0a0f48b59f8c70f3a949e54"
+        },
+        {
+          "path": "archive/mocap/create_puff_armature_plan.py",
+          "sha256": "8b36ab2f9a969b3ab0f418fb312c760a710923987d0465e0448eb176472c3caf"
+        },
+        {
+          "path": "archive/mocap/create_puff_mediapipe_33_skinned_rig.py",
+          "sha256": "8ef3bf408f94595a33ea4e30ff4a3f7d378a5a3b103b1d593631cb9d8d408e83"
+        },
+        {
+          "path": "archive/mocap/create_puff_mediapipe_cat_rig.py",
+          "sha256": "9711d29d49729194b27a5014a71d714b1c2e6525deae2617da6acc8faca0beb9"
+        },
+        {
+          "path": "archive/mocap/delete_model53_artifact_components.py",
+          "sha256": "ab6bf54ce814073e100a4862acb8c4f087bdb1c86a8dc42808b18953e3925872"
+        },
+        {
+          "path": "archive/mocap/delete_model53_left_remaining_tear_sheets.py",
+          "sha256": "d637bcc6fbc0a101763df8083f8562b0ac671691d09e78ebdeae67c30083f72d"
+        },
+        {
+          "path": "archive/mocap/delete_model53_left_shoulder_skinny_faces.py",
+          "sha256": "338bd8cc6454b553791c315ca2b48a847db47c63a413622b27c98d13b0e0126f"
+        },
+        {
+          "path": "archive/mocap/delete_model53_left_shoulder_sliver_lines.py",
+          "sha256": "d1d11413a4507b4f41c7efcf2b473e8eca3ab1a82949f09867d9e2dd3ffe67c1"
+        },
+        {
+          "path": "archive/mocap/delete_model53_left_shoulder_stray_triangle.py",
+          "sha256": "30593b9ddc1bdf407511432ced89aca4999b04c8283d9d082ccfd6355197e121"
+        },
+        {
+          "path": "archive/mocap/delete_model53_left_socket_fragments_keep_bridge.py",
+          "sha256": "a9f21c513846e79ef6bc5296f5fc149385eb94aca811d78833a1069e56c6fa61"
+        },
+        {
+          "path": "archive/mocap/delete_model53_leg_tail_stretch_faces.py",
+          "sha256": "db9748ed8589abd9a79ebdd52047474766be64247125b75f4d1ff6fb3fa5c2e1"
+        },
+        {
+          "path": "archive/mocap/delete_model53_right_hand_weighted_artifact.py",
+          "sha256": "1bf28e2fafe38362f1ccbe06d526662f5dd05aa2831af31544e3170d044acfb8"
+        },
+        {
+          "path": "archive/mocap/delete_model53_shoulder_lasi_faces.py",
+          "sha256": "310fff0998068c1900891734d1a5793a247752203bafed3c587760da02705bfb"
+        },
+        {
+          "path": "archive/mocap/delete_model53_shoulder_weight_leak_faces.py",
+          "sha256": "857a6200b89a7995ad7301e0a7baf7409a75b5414faef8a38778a83902df7181"
+        },
+        {
+          "path": "archive/mocap/diag_coord_align.py",
+          "sha256": "eb5a7ec1791325e0b8a04419c4c9daa6e5af2ce92671b51b1d880f38b0d0a9fe"
+        },
+        {
+          "path": "archive/mocap/diag_lasi_faces.py",
+          "sha256": "d3b9fbf6efbd89907777783be699dfbec8eb4309ed502ed3646268c47547426b"
+        },
+        {
+          "path": "archive/mocap/diag_lasi_geometry.py",
+          "sha256": "4fae8fbf3c9b17f8d50366f05b5875970ad84d5cffe967b3154af3e448519742"
+        },
+        {
+          "path": "archive/mocap/diag_right_hand_lasi.py",
+          "sha256": "97dc4f4d767f5e0ad6964b90097bc3c2143c030347d7b9176bf175c69fad328d"
+        },
+        {
+          "path": "archive/mocap/diag_right_hand_mix.py",
+          "sha256": "0b03885e224a23f69ed3117f468d69702ca3ed7e3e86607ac1c9895d37a4df1d"
+        },
+        {
+          "path": "archive/mocap/diag_stretched_edges.py",
+          "sha256": "aec8d2a7d2022d68014698d9e6a21e71782d99c28f95bc00509d7db33561c629"
+        },
+        {
+          "path": "archive/mocap/export_model53_full_original_left_arm_control.py",
+          "sha256": "6461b0b07239a2379c107657a8bad7a7f346060532769f88fca52a9458ff0a6f"
+        },
+        {
+          "path": "archive/mocap/export_model53_glb.py",
+          "sha256": "61e487a8f59908c41fbbbc440767f7cb963b8dfa6d9034e1c090df75b5350829"
+        },
+        {
+          "path": "archive/mocap/fill_model53_left_shoulder_gap.py",
+          "sha256": "3aff1bc06d3f4c3009e2317a5e6d98ffccf1c10d3bb90a9a28c59b7bb0ae537c"
+        },
+        {
+          "path": "archive/mocap/final_right_hand_metric.py",
+          "sha256": "0573bab85c807196a4c07694232a35ebd84c974fdfad9af08449c993c72e7612"
+        },
+        {
+          "path": "archive/mocap/finalize_model53_rig_acceptance.py",
+          "sha256": "7133662d94264def8d7b7f3a851cef00172298b026dd0532148457e35210d958"
+        },
+        {
+          "path": "archive/mocap/fix_model53_left_arm_pivot_to_shoulder_line.py",
+          "sha256": "01ec29d0934eb2720910c17faba92d073d6712931c2aa60eae2245649e744457"
+        },
+        {
+          "path": "archive/mocap/fix_model53_left_arm_rest_symmetry.py",
+          "sha256": "0091926dc4a2685655bea79c7238f656630f9cb7e4fcb0c2f1addc564d668d08"
+        },
+        {
+          "path": "archive/mocap/fix_model53_left_arm_stitch_and_pivot.py",
+          "sha256": "60b91b8cdd2f1eb368061856d71d6def2e94ffe6a5305d75b0fe156d1a177c45"
+        },
+        {
+          "path": "archive/mocap/fix_model53_left_shoulder_bridge_double_sided_material.py",
+          "sha256": "11ffe5893daa9271a41b137b435bff24d84c04c9ec76675f311177d926c99680"
+        },
+        {
+          "path": "archive/mocap/fix_model53_left_solid_socket_uv_material.py",
+          "sha256": "873d944677c459565013d630afee6f1a03c45b3f618bbe83b9acc7ad825abd02"
+        },
+        {
+          "path": "archive/mocap/fix_model53_left_stitch_uv_material.py",
+          "sha256": "b548eaed3b28239b2c769bf21732fd505622627a2593bb53b9bdced0e75b1635"
+        },
+        {
+          "path": "archive/mocap/fix_model53_material_gltf_warning.py",
+          "sha256": "db2f61ebb504af0feccc4a11a3110e43dd34cf3d5d819c7d9634086ceffafc83"
+        },
+        {
+          "path": "archive/mocap/fix_model53_right_hand_lasi_patch_to_hand.py",
+          "sha256": "041cb5039c82541f1d8afa646135d080e8616e246c58b0e41abd4eeafd3767d2"
+        },
+        {
+          "path": "archive/mocap/fix_model53_right_hand_lasi_to_hand_weights.py",
+          "sha256": "e66c438a773f541fa3021a504f11f39dd938fa81e8a7ac3aa68e392ba88b52e5"
+        },
+        {
+          "path": "archive/mocap/fix_model53_right_hand_lasi_weights.py",
+          "sha256": "d69d916598f67fc63ed16390e8295be9e3f654f761a043cbacfedf81e2b9213e"
+        },
+        {
+          "path": "archive/mocap/fix_model53_shoulder_forearm_weights.py",
+          "sha256": "dfb6023b956a8ef723eac948796c0cad5627e156442d9e3fa4d0bf421ad539ac"
+        },
+        {
+          "path": "archive/mocap/fix_model53_shoulder_lasi_mixed_weights.py",
+          "sha256": "ebea79af0227c27964aec873f64b2dfb18694a1c8ccb6623d6060ef5c653d5dc"
+        },
+        {
+          "path": "archive/mocap/fix_model53_shoulder_leak_to_spine.py",
+          "sha256": "ba631363c9733ae1e886dacb512ee03d6fb904f5bf23c0682243eb1f816dbfb9"
+        },
+        {
+          "path": "archive/mocap/fix_right_arm_reassign.py",
+          "sha256": "f70559409c4c76a4c882f3b5c821c92d14945345b8a6a55627abc234bc633c42"
+        },
+        {
+          "path": "archive/mocap/fix_right_arm_sliver_converge.py",
+          "sha256": "c83d3b32b6cd42c0765c269045444897f08cfbd9b7d35f7cd82b885d9533c7d7"
+        },
+        {
+          "path": "archive/mocap/fix_right_hand_lasi_bridge_delete.py",
+          "sha256": "bd53e88d674358dc228716f88476d485cbdc41c8f572c587312f0213762e38f4"
+        },
+        {
+          "path": "archive/mocap/fix_right_hand_lasi_weight_smooth.py",
+          "sha256": "fa4c3dea90ec858869ca7ff3768df51edbc50a7c7023e2a595f26fba24848869"
+        },
+        {
+          "path": "archive/mocap/fix_right_hand_needle_delete.py",
+          "sha256": "a72f8cb28a9024646210d8569bc22c7edf7f21faaec9587e43b5bba2fb23b088"
+        },
+        {
+          "path": "archive/mocap/fix_tail_connection_shorten_neck.py",
+          "sha256": "205ac22720b09f8fbefa9f9f208c632d4c770544f02fa09a7918591cfd8c5927"
+        },
+        {
+          "path": "archive/mocap/inspect_model53_arm_axes.py",
+          "sha256": "f57909379fc9141ea8ba2b0027a7e1e978045d40be40d05ba0ed80bdf8c4e598"
+        },
+        {
+          "path": "archive/mocap/inspect_model53_group_bboxes.py",
+          "sha256": "b3843db2e6f34edeaacd94c49b0841f90417d300b7b49a7ada7d30a3ce10be2c"
+        },
+        {
+          "path": "archive/mocap/inspect_model53_mesh_components.py",
+          "sha256": "ef0c199a973644e4c46e7085581c51b84f1bf0959bb764c3c28811c255482ee9"
+        },
+        {
+          "path": "archive/mocap/list_model53_scene_objects.py",
+          "sha256": "7379b11c23598c8d617810c9e799871226552c90de197809d7de07c95a4274bd"
+        },
+        {
+          "path": "archive/mocap/mark_model53_left_armpit_component.py",
+          "sha256": "3da8cb8cac9d4924787851251c593027ea12770d3b109a97902a4f66ac301f28"
+        },
+        {
+          "path": "archive/mocap/mirror_model53_right_arm_to_left.py",
+          "sha256": "25a07da99ff97fa592fcc63235ac01ff9acaf0fb677f2f994981b6120024288f"
+        },
+        {
+          "path": "archive/mocap/model53_fallback_segment_weights.py",
+          "sha256": "2a3ea4057b0347d525951d8e9fff26f3967e2a959fb4b97c84e368144c310982"
+        },
+        {
+          "path": "archive/mocap/patch_model53_left_shoulder_cover_shell.py",
+          "sha256": "a89690806811bc2f0c754162c9ed4425b2c40bc7377c636a44cefa01c44f6195"
+        },
+        {
+          "path": "archive/mocap/patch_model53_left_shoulder_with_mirrored_transition.py",
+          "sha256": "289feecf7dbfa3e3105d00c30e335527948c132f625ab21b0c560573a55d77f5"
+        },
+        {
+          "path": "archive/mocap/probe_left_arm_candidates.py",
+          "sha256": "5f02097cd2119d9622fd378c012371addd28842682334f5ab5cde86107c46d84"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_arm_artifact_faces.py",
+          "sha256": "b89ca9bfba56fa12228a5f1bde2d020266b369c2ec0ef5ab1556881123fbd077"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_arm_demo_pose_stretch.py",
+          "sha256": "ac178c7bfd8289a9f51424ae2b095aca39a30d15dab88d9e2a420cfc13dbb10e"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_armpit_components.py",
+          "sha256": "390cbc49cad324e218f7006d9aafcae04f62f358b37988806027d0b68e44ca57"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_armpit_web_pose.py",
+          "sha256": "792c7a05f635c72f282484bfadc3276f0db27fd1f07b344547652fc049318aaa"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_shoulder_components.py",
+          "sha256": "7ef955d4b66d5f9e25903efd33e12766e0b6b0cc9e5cfe62e0ff8cf7f10ed71c"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_shoulder_long_faces.py",
+          "sha256": "879ea7786ba96bf973ffe0f6bbf917a6f54f4b624ffbdb125945220291bcd26c"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_shoulder_texture_faces.py",
+          "sha256": "373edfdde3c6f27cbdeb9311f7f0e35356a6098fd1a415115186cf03b33da18d"
+        },
+        {
+          "path": "archive/mocap/probe_model53_left_upper_shoulder_uv_luminance.py",
+          "sha256": "7d096cad9ffab10b05a3c03bdf1d932cc163fcca66c2d7bdf74550724b66c131"
+        },
+        {
+          "path": "archive/mocap/probe_model53_shoulder_arm_weight_faces.py",
+          "sha256": "8491028c1609afcb01a497cd076abfc147ab80908df157738277cb638e446ee5"
+        },
+        {
+          "path": "archive/mocap/probe_model53_shoulder_lasi_faces_for_delete.py",
+          "sha256": "f5504c63c7fa40e2b9f65240792ad1f8a6ab1d012e66801a855daa11ce310c01"
+        },
+        {
+          "path": "archive/mocap/probe_model53_shoulder_patch_candidates.py",
+          "sha256": "5915cae73cee3fc186b2084fc1564277c1a05d56a6250a25faf86ae063699755"
+        },
+        {
+          "path": "archive/mocap/probe_model53_shoulder_region_materials.py",
+          "sha256": "cb25848f4faf6f3659345f05d0c7d3a5bcd8dc7db40c74cdcc2a21402e9ebeb3"
+        },
+        {
+          "path": "archive/mocap/probe_model53_shoulder_transition_weights.py",
+          "sha256": "a9d9da045543ca8cd6a6f2fdfd9c2a893598e66a3a66c5e3aa6e3254c1877c69"
+        },
+        {
+          "path": "archive/mocap/probe_model53_side_centers.py",
+          "sha256": "0d65051fc9551834496aedc904526e1c9befa1748074c26edc693a41eec594dc"
+        },
+        {
+          "path": "archive/mocap/probe_model53_spatial_artifact_faces.py",
+          "sha256": "10aa5169ad4f45ee648288fa3a32fe485cf3494cd3beb44f8e03c0868a197de8"
+        },
+        {
+          "path": "archive/mocap/probe_model53_weighted_artifact_faces.py",
+          "sha256": "307e0211b9f65835480f10a6ec544a83fa3f7269ebd8a52274099e499f25bc5e"
+        },
+        {
+          "path": "archive/mocap/rebuild_model53_left_arm_from_full_right.py",
+          "sha256": "752e8d2e49a506c275fa04983456ecef2011f18d64f1d399450004d86e7b5fc0"
+        },
+        {
+          "path": "archive/mocap/rebuild_model53_left_shoulder_continuous_bridge.py",
+          "sha256": "f47977c64364f31942176b027d6c26995602295828904877f41619703982aa16"
+        },
+        {
+          "path": "archive/mocap/rebuild_model53_left_shoulder_continuous_bridge_v2.py",
+          "sha256": "0ecfdb82cdf0093a94a1589e52457cc9fd2ad4687d213cd2a384bf51ba916d77"
+        },
+        {
+          "path": "archive/mocap/rebuild_model53_left_shoulder_socket_from_right_ring.py",
+          "sha256": "4eaa6c3bd89279e9f84356e772c4aa97bbfb691a32894ddd9ce61dc57e25785c"
+        },
+        {
+          "path": "archive/mocap/refine_model53_left_shoulder_artifact_zone.py",
+          "sha256": "197cc560241eb64a89eb9668c82c644673e716059b39c8b358a52431f5fcf9ec"
+        },
+        {
+          "path": "archive/mocap/refine_model53_weight_paint.py",
+          "sha256": "85b2d9cd86204238bf5d6bc2e888ebdae8e908af8b85a2c44d267ccc2789c681"
+        },
+        {
+          "path": "archive/mocap/relayout_model53_left_arm_down.py",
+          "sha256": "3c788aea5e36693136063e482eedf4f07eb32451cfd639fb6360e5038de5c7d6"
+        },
+        {
+          "path": "archive/mocap/remove_model53_left_shoulder_collar_sleeve.py",
+          "sha256": "86db0bda2e2357ccc8015e64ee8861eea6ad775e6b0dbdbd82c85bacb616a5b7"
+        },
+        {
+          "path": "archive/mocap/remove_model53_skinny_artifact_faces.py",
+          "sha256": "b3f312fa488ec501e08fa7d0d59207fdf70da51c8e2357a93028c5ea6fcbadc6"
+        },
+        {
+          "path": "archive/mocap/remove_neck_key_single_neck.py",
+          "sha256": "c6187a9648d0108e0990846930945355e7372647686c70725419bfcf680a5b34"
+        },
+        {
+          "path": "archive/mocap/render_right_arm_extreme.py",
+          "sha256": "318c94d6d47088eb7daee51188e2e3e7679c16ddb1f1850559b00eeb5a7e3d44"
+        },
+        {
+          "path": "archive/mocap/render_right_hand_closeup.py",
+          "sha256": "cbc5edf7cdaf04a0371fda72d9112724c7b1ac11572c1de73d1bae582cd70d27"
+        },
+        {
+          "path": "archive/mocap/render_right_hand_rest.py",
+          "sha256": "ab1e9c516749df256217f8064a1aebc12da37808aa61a5c997f345fa3822feaf"
+        },
+        {
+          "path": "archive/mocap/render_right_hand_tight.py",
+          "sha256": "ae5cfb0de8bff493e5704d5cdde9a2d4876d3b269db8cbdfceea2adcc3b1cf79"
+        },
+        {
+          "path": "archive/mocap/replace_model53_left_shoulder_socket_from_right.py",
+          "sha256": "faebdeb981b0c8b8d7e143c9bb8cd26a687d8c3e11087549317a5a1f4277e29e"
+        },
+        {
+          "path": "archive/mocap/reports/arm_reassign_report.json",
+          "sha256": "69df5b2429540249050fd9f15ff33188eedb7703298e4d33efa0c7d72a3c2c69"
+        },
+        {
+          "path": "archive/mocap/reports/diag_coord_align.json",
+          "sha256": "f6d83a909a85fe4be5323c1980b72726fe85d9930765221ec6a564266cb87858"
+        },
+        {
+          "path": "archive/mocap/reports/diag_lasi_faces.json",
+          "sha256": "2679a68bffa76202da8ae9a5bd04fb991d6509037eb38458ae1ecaed2a6821cd"
+        },
+        {
+          "path": "archive/mocap/reports/diag_lasi_geometry.json",
+          "sha256": "076496c5fbcafb70185cc2d7978f77d5991d27f7bfc2810950210d5e98d2f429"
+        },
+        {
+          "path": "archive/mocap/reports/diag_right_hand_lasi.json",
+          "sha256": "248ae18865efe37d2f9cf80aa0894a8ad1325a972725d5796c7cac6062123273"
+        },
+        {
+          "path": "archive/mocap/reports/diag_right_hand_mix.json",
+          "sha256": "ab13be2f7a288c763e17ca62dba3552f18b874b391bc8badaf62c3bf256725ae"
+        },
+        {
+          "path": "archive/mocap/reports/diag_stretched_edges.json",
+          "sha256": "c24303eb3639a1498e1598aaeb0be2be79ffa65c85dcef1de925671bdd4c38f2"
+        },
+        {
+          "path": "archive/mocap/reports/final_right_hand_metric.json",
+          "sha256": "a45c7c2661fa58cab1afb53d57a77f0035f52cb9dd26e7aa1c4f6f50ef99348f"
+        },
+        {
+          "path": "archive/mocap/reports/lasi_bridge_delete_report.json",
+          "sha256": "19a73219df8b34225c81f4208c396bf3fb7e5d63b8c44d4e9b52c31697e5333b"
+        },
+        {
+          "path": "archive/mocap/reports/lasi_weight_smooth_report.json",
+          "sha256": "c85156df8be7f643fcb099be8e770509fb8f8603d0785562134a16693a283893"
+        },
+        {
+          "path": "archive/mocap/reports/mediapipe33_to_puff_skinned_map.json",
+          "sha256": "49bead57d0249333fdcb1d55a9bfae02cf781d9f6601cf5160e71ccf0f11f4e1"
+        },
+        {
+          "path": "archive/mocap/reports/mediapipe_to_puff_bone_map.json",
+          "sha256": "908a4081a4a5a111a3610309cd222b3f4c47e66e2bbca80516c15dd1c7a335c5"
+        },
+        {
+          "path": "archive/mocap/reports/model53_arm_axes_inspect.json",
+          "sha256": "9d3faeef7c9432abd99630ca901453a11c1465920f4ff27eec62e9c52cbff507"
+        },
+        {
+          "path": "archive/mocap/reports/model53_artifact_component_delete_report.json",
+          "sha256": "74d7ece03224fc069de57bb1361b91ee240419f537e94dbd0dec28c08c8d19cd"
+        },
+        {
+          "path": "archive/mocap/reports/model53_boundary_after_v2.log",
+          "sha256": "51e61b8cf17e1b1f8008c772f3f5298c6fead58dd2f04168d575f94ac25480a3"
+        },
+        {
+          "path": "archive/mocap/reports/model53_deformation_check.json",
+          "sha256": "95709627e599c9aac1841b30ea37f672fce68297d440883925d39a1c8c7df929"
+        },
+        {
+          "path": "archive/mocap/reports/model53_full_right_arm_to_left_rebuild_report.json",
+          "sha256": "127ff6293ab07bfc5ce41a86515ab379182c9454384c827d56c73fa8199bcc83"
+        },
+        {
+          "path": "archive/mocap/reports/model53_group_bboxes.json",
+          "sha256": "5daeb7eb60f8eddc2600d69253da872da8918df8c6c0307c6d9b3ef391dc6104"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_artifact_faces_report.json",
+          "sha256": "9538c923574c3b1f787b595133cc3429f4df59f5e1a98bc645d536760f649383"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_demo_pose_stretch_report.json",
+          "sha256": "6bd0fa65a8072526863392fd2efd64c3742e7153344cabba87338494a7f7e8b4"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_mirrored_strut_cleanup_report.json",
+          "sha256": "b9cac65e3f92747039e9e91a52eb7dee8e0af225d1ddf06f4212b281b9b4432c"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_pivot_line_fix_report.json",
+          "sha256": "e5e4dd925edc581773e8a4b5050ddd5a81de6a1d1096512a3831af4215fb0b57"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_pivot_only_report.json",
+          "sha256": "bb497bdc974f69244ceda6d47da894f8a69a77c47449182298c6684a1f150948"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_pose_stretch_faces_temp_delete_report.json",
+          "sha256": "71574fd8966db3e06cd839cc2970528441b2e48e56f7742e71b53615ef64bd46"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_pose_stretch_faces_temp_reweight_report.json",
+          "sha256": "054c3d17a1401734c23f8b0b07230a7a863ec4add0de5ad8abdd6341fd541268"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_relayout_report.json",
+          "sha256": "e7cc870c6325053d1175926021b8e5a2de556388f8e838515aa5ca6c58156705"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_rest_symmetry_fix_report.json",
+          "sha256": "97cf7e4ad814a43843e14c2aaf5253979f23d25b65afe674c7bc91f1d3a0ed83"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_shoulder_bridge_report.json",
+          "sha256": "e4ead610df54d43bc0897fbdf5d3bb118b6047c4bfa16c61eeeb1cdd212ed0f7"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_arm_stitch_and_pivot_report.json",
+          "sha256": "827cc82d94173facc3554697ea562f9a90a01f6b59b823c15c099dc7fa39f11b"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_component_mark_report.json",
+          "sha256": "4bc441da6d3afb5bfdd864a8b7869978ad6d09eb29e43321a75c56363064e372"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_component_temp_delete_report.json",
+          "sha256": "1c7d460e8ac3801ddeeb298cf30f12dacc503c0a0936d350132bf9db0000fb33"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_component_temp_reweight_report.json",
+          "sha256": "b7abfc2e7086731292e0e2daaa9944fb5b4b7f3ff38845f12a83ceb44e480f2d"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_components_report.json",
+          "sha256": "6d94b9cb75ed33ac6f4dfea28a1940318a0ee83454959ce23e1d15a436cf453e"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_cover_temp_patch_report.json",
+          "sha256": "c9abef1be104fd65f173f2bb01b10edff6dfda9c58d9cd4c58696e64d93bdc28"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_thin_cluster_temp_delete_report.json",
+          "sha256": "571c9ccf23be3403699607208063c763ef1978249cac6d9482f2f9dca77f6f5f"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_web_components_temp_delete_report.json",
+          "sha256": "610c66c189fcd6f7ba81fa55939fc139eb4e9dd1eb7090e38ba69cffbf1598a6"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_web_pose_report.json",
+          "sha256": "d1215364ba03a585d74a8c4909b7a415c2f426d8893d8052974466d5273d89d3"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_armpit_web_temp_tuck_report.json",
+          "sha256": "dde327c70653ff4a65b021fc3b31d4af722287e1b7aa100dc464dac87df364c7"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_remaining_tear_sheets_report.json",
+          "sha256": "a911c432144337c4340bace18c16bdf206f6f6a655fae050f35d9248e837b3d0"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_artifact_zone_report.json",
+          "sha256": "70b3d9ab9967cfe815b6924919c67ff439627ad1f94a739351f97c52c8b169aa"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_boundary_report.json",
+          "sha256": "959c8e1112232835099528956a67c16dcf6ce908ea49a6b1bc7eb09bd3c379a4"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_bridge_double_sided_material_report.json",
+          "sha256": "1eac45670bf041015fa273cfcb116d2775617c5a57aa91821b3fb1efc2efe909"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_collar_remove_report.json",
+          "sha256": "b9a0dd9d77993e51b5fe9cdb6bf61981460f8eec47ea17f61b0d504e03515031"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_collar_sleeve_report.json",
+          "sha256": "0e2ec640befa34d9345c96d1241c8b473f4f69a3ad5fd1abde8330a99c0cf81c"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_components_report.json",
+          "sha256": "a35865f24de95975e211fbc2877936af77b1a97b8f340a4b0760189f28e86786"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_continuous_bridge_report.json",
+          "sha256": "e5183e70a3498011cf54917e617f14d3f8df14e2135dff90bc91ae957c24b481"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_continuous_bridge_v2_report.json",
+          "sha256": "151ba16b6afa726b5499e144a0a389950caf3522e80e44d5ada71daf7a05efc2"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_cover_shell_report.json",
+          "sha256": "c61670da4554c9e90b2d1f30f9f849e8abc09c2d7ab91bd1800bfcb7e171fbcc"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_front_sleeve_report.json",
+          "sha256": "1f45eb92107d1368e66405b4265f7becc4e7d9baa1586f87e6758aab67149cf6"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_gap_fill_report.json",
+          "sha256": "dc3d8abce8ba3e17b4dfe40205137db88795f24fc0b0ef1f5bbabc25ad6324b1"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_long_faces_report.json",
+          "sha256": "b3725355c3cc079b1ded42ca053f4607ada1ffd21c5c8f8103159ac9d19de770"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_residual_sleeve_cleanup_report.json",
+          "sha256": "12a4356b4507b0d6feb736880de785e8ba6209ac47187e2b2ba71e0c0d46fe21"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_skinny_faces_delete_report.json",
+          "sha256": "ba2c961a6709bed285e57a3f1deae2599595610a0c91c359a688879f7d0fa24d"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_sliver_line_delete_report.json",
+          "sha256": "a0e8671802884efa946fdfcaa0a9488c1b53d1750653f006a1ef22a0f8dec78b"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_socket_combo_temp_report.json",
+          "sha256": "4f8313c5183dae348551c4360a7716c8017462bac3d6aab52583762b0c43422c"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_socket_replace_report.json",
+          "sha256": "e9509ae92605ab5c96012041c5e2aaeac1e3d9958f7915cb058413dda7a39938"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_stray_triangle_delete_report.json",
+          "sha256": "b184e4f73c5b0ed2dc5f9054014060f0a1481d6768d30601544b2afad0b3e64a"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_stray_tuck_report.json",
+          "sha256": "eed60f0992cdfdc34e3a16b422015dac886a4b8177fb46908a1d64c26324ba60"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_transition_patch_report.json",
+          "sha256": "614843f25578c56c5c342a97c27b6aaa83d3787d7bdc2cd1e20dea896f5c4a48"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_shoulder_visible_lasi_temp_delete_report.json",
+          "sha256": "ee6f5bc0ec811e014be663e29f0d2a81d202ea28a4b287ac24e3675225626b1e"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_socket_fragment_delete_keep_bridge_report.json",
+          "sha256": "a6b24233ca6d16a10f3dd34399a394098007652cdb8158f37e7f22046d9623b4"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_socket_right_ring_rebuild_report.json",
+          "sha256": "53b8a47a6fec630a8ba4fb3e14a72aa2c9cceb09f44e0d33fdd59eecc070a0bc"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_socket_tuck_to_body_report.json",
+          "sha256": "4577fef7653030d3f554037370be95c7ff43e6b108aafd03bcb2329b6be644c4"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_solid_socket_sleeve_report.json",
+          "sha256": "4ab2750b542e260fb0f8924d9625a73273021d98ad89a78d1e3776b29f62e91b"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_solid_socket_uv_material_report.json",
+          "sha256": "bfe648509cdcccc4ac64dc0ea2e524500d7dbacc9739bd7a6a81a18dd1400c9f"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_stitch_uv_material_report.json",
+          "sha256": "a2de3bf6482a38a620afd89334ad3fba6a6a99fab623dfae20f35b22626c38c6"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_upper_shoulder_cover_temp_delete_report.json",
+          "sha256": "d2d933479142fca7f31a20dc1f48182651f16ad971717ce5ceb980fbf7b8b0b2"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_upper_shoulder_dark_uv_fix_map.json",
+          "sha256": "c0819b79b6a53d6ab3cc68a843bbcb25aeb38b2811ab75bb6af17a83ba9536bc"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_upper_shoulder_dark_uv_report.json",
+          "sha256": "5b402e92e1c6130d9635174869e0fc2aec2935eef56bb6e55d5dbe53b2161304"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_upper_shoulder_dark_uv_weights_temp_report.json",
+          "sha256": "be2920029e30153d9a77f2cc0d7c3a0566499f590e886cc43711e55f7da17934"
+        },
+        {
+          "path": "archive/mocap/reports/model53_left_upper_shoulder_uv_faces.json",
+          "sha256": "8fa84a458c49c5a50507a9f87564698c17233fedf84c0d235b2958af4606bb34"
+        },
+        {
+          "path": "archive/mocap/reports/model53_leg_tail_stretch_delete_report.json",
+          "sha256": "367657c28ff88d55dbd1675faeae8781fdf44bf030844c6b32b093ee200a805a"
+        },
+        {
+          "path": "archive/mocap/reports/model53_material_gltf_fix_report.json",
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "path": "archive/mocap/reports/model53_material_node_check.json",
+          "sha256": "54d1d338b06d3b561f971c4877077e570d355a659d864a39cfd314655f41b1d8"
+        },
+        {
+          "path": "archive/mocap/reports/model53_mediapipe33_map.json",
+          "sha256": "80346674861b7bb255768698cbd347d24417bc8c82b21ad8fdc9aaeee8a8316e"
+        },
+        {
+          "path": "archive/mocap/reports/model53_mesh_component_inspect.json",
+          "sha256": "07c3d4d4b00d3f6bac6f444953570039874a806012aa57431147c009cd7ca65d"
+        },
+        {
+          "path": "archive/mocap/reports/model53_pose_lasi_face_candidates.json",
+          "sha256": "11d04433f0f9be75520b7b723a4af2e6524e270698e1523658bf7f19c43704ca"
+        },
+        {
+          "path": "archive/mocap/reports/model53_probe_after_v2.log",
+          "sha256": "2bd397486992b015e510d56172482b95cb18439f176ff0b2efcfebcd02c3b165"
+        },
+        {
+          "path": "archive/mocap/reports/model53_rig_acceptance_finalize_report.json",
+          "sha256": "96772e076375400793cef4cefe3d3d22a47999e19062896dd3d20eb4ff53b447"
+        },
+        {
+          "path": "archive/mocap/reports/model53_rig_stress_check.json",
+          "sha256": "f2ca8be6aade0bfe08cbe4e7c3bea72503e803ba2f0e3b07ce09633c4b1d4e2f"
+        },
+        {
+          "path": "archive/mocap/reports/model53_right_arm_mirror_rebuild_report.json",
+          "sha256": "bfd2f7fddafbe5005208360f0925915a0847a9acac4b033376fe11d10ec1b4fa"
+        },
+        {
+          "path": "archive/mocap/reports/model53_right_hand_lasi_patch_to_hand_report.json",
+          "sha256": "e6ff63fcfccbecc6fc2b4d46683f2f3ffa261f2d33779f8ad9048ff03a4297f8"
+        },
+        {
+          "path": "archive/mocap/reports/model53_right_hand_lasi_to_hand_fix_report.json",
+          "sha256": "fa6a525b27acd0ee0fc9cdff86d28e99ee9160a55169c569b791d0de9f9bac10"
+        },
+        {
+          "path": "archive/mocap/reports/model53_right_hand_lasi_weight_fix_report.json",
+          "sha256": "8a53c5997319e79ba1f571d2a1afb739b1b1af4d4e4f63793ad78a559c6da7c0"
+        },
+        {
+          "path": "archive/mocap/reports/model53_right_hand_weighted_artifact_delete_report.json",
+          "sha256": "434742eff195431d9e9a84cf81679fcb010812df9036436c16adb9404252eca0"
+        },
+        {
+          "path": "archive/mocap/reports/model53_rigify_human_metarig_map.json",
+          "sha256": "6cad60e058ca12f5d50554c3c250ff1c1fae65c8ff53e9197e3335d608001117"
+        },
+        {
+          "path": "archive/mocap/reports/model53_scene_objects_report.json",
+          "sha256": "a66519e3a2d1d3df5add816c35c2b5d5911df2a7c248c49209f195a96f59c172"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_arm_weight_faces.json",
+          "sha256": "f1d866a0436acdc291dc57063771ad22459bd3a7fee85dad9b6619eef8b00330"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_forearm_weight_fix_report.json",
+          "sha256": "650e86389bcfa38cf7a7dac04f357404d961cbea5241b40d2e8f26dee9a57bfc"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_lasi_delete_probe.json",
+          "sha256": "d1215364ba03a585d74a8c4909b7a415c2f426d8893d8052974466d5273d89d3"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_lasi_delete_report.json",
+          "sha256": "4a1c95533215abd4f9671eaab36e6f6dcc313b7a3654fc5ea2c533bfd83f0144"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_lasi_mixed_weight_fix_report.json",
+          "sha256": "10fa9027e6ba5cab895a573ec276e80250fc4f654c696f22337683b4ec826c99"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_leak_to_spine_report.json",
+          "sha256": "8c4acbb51761bbb601a7120d9365b78fe4430ddd18a347d0fcae82b09ec81aba"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_patch_candidates_report.json",
+          "sha256": "159d55ed23ee189d1aae54b86ad08cec9de40a989296b7264a9dd9312ed49eed"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_region_materials.json",
+          "sha256": "89b2722e3912f06dfdaef0e65cdcae33f0a03c7dd622925cc4e76e7747c345e4"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_transition_weights_report.json",
+          "sha256": "f6dd3fed46facfc384ffff2a82a9fe8f5f65d1cfffa993f155bcca533f8a96d9"
+        },
+        {
+          "path": "archive/mocap/reports/model53_shoulder_weight_leak_face_delete_report.json",
+          "sha256": "4453b7062cdc727edee30237aaafacc7f4fd82aadb8ea0b49ea23c81f5b15489"
+        },
+        {
+          "path": "archive/mocap/reports/model53_skinny_artifact_cleanup_report.json",
+          "sha256": "569857551650a6d22ca66228a975f3e2e0de8ab9ab1b8b130c6d41e7d745d0ab"
+        },
+        {
+          "path": "archive/mocap/reports/model53_small_triangle_node_map.json",
+          "sha256": "541d35eb95f297bddb0f98bc41a3dd617c1f6f893ec02fba12910555a8489f1a"
+        },
+        {
+          "path": "archive/mocap/reports/model53_spatial_artifact_probe.json",
+          "sha256": "91fb4f980a9df5f0f1b9b5f5ac69eb19cebeff99b0a84cc42bdd37502e5002e0"
+        },
+        {
+          "path": "archive/mocap/reports/model53_weight_assignment_report.json",
+          "sha256": "856e783a2979641499c8ff2104e1315241651d6d931bc5c621c15e53abb40c90"
+        },
+        {
+          "path": "archive/mocap/reports/model53_weight_paint_refine_report.json",
+          "sha256": "e0fe82f6c0f505e34bd3af2dfbf4dcdca1993f44c9462294929b2b08906a4668"
+        },
+        {
+          "path": "archive/mocap/reports/model53_weighted_artifact_probe.json",
+          "sha256": "1e1d7765730f7b31a9743b109111fc22cb34a0748e222f0d7fde89435b30ac2a"
+        },
+        {
+          "path": "archive/mocap/reports/needle_delete_report.json",
+          "sha256": "5bc38737510e54f796d2872ac4def004a3b4cb3d61a120f3c6a9309821fd175d"
+        },
+        {
+          "path": "archive/mocap/reports/puff_step1_bone_layout.json",
+          "sha256": "1ad03e4c9a4dc714a8b6af158056a37a29ba1d6cbbe4fe5daef58698f04a2c58"
+        },
+        {
+          "path": "archive/mocap/reports/puff_step2_weight_audit.json",
+          "sha256": "7d8cd54e7b0e4e711f3610eb2a9adb5a246b3f58173773622a850034d7dda347"
+        },
+        {
+          "path": "archive/mocap/reports/sliver_converge_report.json",
+          "sha256": "7f3e809e4f15b9a9c9e55c38cb2f06ce2c4a62c643940879902a21be4c702dfa"
+        },
+        {
+          "path": "archive/mocap/set_model53_left_arm_pivot_only.py",
+          "sha256": "a76b01eae5e7b69612840e2276aa22a7c60fb26fce82e5b53e0e7a460e536bc3"
+        },
+        {
+          "path": "archive/mocap/simplify_model53_rigify_human_metarig.py",
+          "sha256": "2746e2bc3f36f56319721e60fae9aee4d45e2fd7623917f7e0c1b3a144f4b3e7"
+        },
+        {
+          "path": "archive/mocap/solve_left_arm_by_direction.py",
+          "sha256": "a5fcb25c3c8945d50626a7570b120734366546aebc907422b956f3a6a91d8b62"
+        },
+        {
+          "path": "archive/mocap/step2_cleanup_weights.py",
+          "sha256": "a857ef331a10c375023c4247dcf116813bfa8fb6bc1cfe4c55948f24842407eb"
+        },
+        {
+          "path": "archive/mocap/stitch_model53_left_arm_to_shoulder_bridge.py",
+          "sha256": "878ba0c8a846219138a63d01a209bd66266c3e624cd85fb880d4ab6cd185c14f"
+        },
+        {
+          "path": "archive/mocap/strengthen_model53_neck_nodes.py",
+          "sha256": "62d1da0bfb8aa1332503f9d76709de86583a7ccbceecc555d01f02ddc63c5e7c"
+        },
+        {
+          "path": "archive/mocap/stress_check_model53_rig_pose_material.py",
+          "sha256": "96c828d3d279b92c83b2698b5cd5ee42eedba0f441936c02448eac54becacdda"
+        },
+        {
+          "path": "archive/mocap/temp_delete_model53_left_arm_pose_stretch_faces.py",
+          "sha256": "55f3e1693a6fe712d7b1579c5f5781cbdda2102c5cff69b07667b911adde9197"
+        },
+        {
+          "path": "archive/mocap/temp_delete_model53_left_armpit_component.py",
+          "sha256": "10dcdc2a8a383d6c178d937aa755c9ff11e82713df967cc39f0eb2df154bf224"
+        },
+        {
+          "path": "archive/mocap/temp_delete_model53_left_armpit_thin_cluster.py",
+          "sha256": "007216798355fbe67d559426313b852ab646cb83e61eaaf513d0e3247e9a90bf"
+        },
+        {
+          "path": "archive/mocap/temp_delete_model53_left_armpit_web_components.py",
+          "sha256": "ff6984b7491b9244851702d7ffd4fb6061688763dc4643c72173893bf24dbe98"
+        },
+        {
+          "path": "archive/mocap/temp_delete_model53_left_shoulder_visible_lasi.py",
+          "sha256": "146a869f605c0e0dd9d3f8fc9294c227745691f67664235ea871581864e8979d"
+        },
+        {
+          "path": "archive/mocap/temp_delete_model53_left_upper_shoulder_cover_components.py",
+          "sha256": "2cb4f2a98c250a60bf7ee8422b63989324ec59d8c16bf851a073953530af3480"
+        },
+        {
+          "path": "archive/mocap/temp_fix_model53_left_upper_shoulder_dark_uv_weights.py",
+          "sha256": "8b96a1d7f04610d0957902c88d8837cfc36068e7728f27a90058fdadc0b431ba"
+        },
+        {
+          "path": "archive/mocap/temp_patch_model53_left_armpit_cover.py",
+          "sha256": "f41f9b07a190a4e33c34f5957ca57a667248399e56f34dccddde06955aaa1852"
+        },
+        {
+          "path": "archive/mocap/temp_rebuild_model53_left_shoulder_socket_combo.py",
+          "sha256": "a7d6c1426b8de28b637be2180c34cdc57e12ec6dd990f73742ceb557f93395e0"
+        },
+        {
+          "path": "archive/mocap/temp_reweight_model53_left_arm_pose_stretch_faces.py",
+          "sha256": "9ea0e7b5b918f93dd132262cf20ae917cd7610574d686074e252e9b8daff4294"
+        },
+        {
+          "path": "archive/mocap/temp_reweight_model53_left_armpit_component.py",
+          "sha256": "61792f544b3a60dff02e1f238ff00db2ee6dd77aeff12672780d252333d94a77"
+        },
+        {
+          "path": "archive/mocap/temp_tuck_model53_left_armpit_web.py",
+          "sha256": "6886adcfd620111bde0e583157a8d96e396f449f328a2f9d7b8e32dbec44518e"
+        },
+        {
+          "path": "archive/mocap/tuck_model53_left_shoulder_stray_edges.py",
+          "sha256": "427207de1120bc0c1e9655fe6d8eb4fe29d512d4292cbea06530aad280fc2278"
+        },
+        {
+          "path": "archive/mocap/tuck_model53_left_socket_components_to_body.py",
+          "sha256": "5d030711072df1b0bdc581d7eb2894edad8c9de1219f5f87ab525903777a3e3b"
+        },
+        {
+          "path": "archive/notes/cat-dance-dev-guide.md",
+          "sha256": "896ca703546b3990b985cd51a2e519061c56899ff08d968598e518159682bb95"
+        },
+        {
+          "path": "archive/notes/cat-dance-prd.md",
+          "sha256": "fc99dd96b58eb4bb13fef34ce44aea49c414cc787615d56e82abdc618527ec4b"
+        },
+        {
+          "path": "archive/notes/cat-mocap-implementation.md",
+          "sha256": "d4c0507fffd5f797b00ba581605c81366e86eabcfc466d15ed3324b183b03d27"
+        },
+        {
+          "path": "archive/notes/motion-stack-research.md",
+          "sha256": "7f40b04f99454226687647a6f65d4a85a5a43b43562278149ee0220ee63083c8"
+        },
+        {
+          "path": "archive/sculpture/initial/create_sculpture.py",
+          "sha256": "58d2d1cd21855e38c967038c0f504cad3c1860daacd8ea6fca206b28fba1df67"
+        },
+        {
+          "path": "archive/sculpture/initial/verify_final_scene.py",
+          "sha256": "a76c039bfe9b323e05e44d13d7c5cc560d2d124a775c48cb530239d29f24631d"
+        },
+        {
+          "path": "archive/sculpture/photo/create_sculpture.py",
+          "sha256": "a2cd535ad8421f8f420e7dae64d6ffbac7ee19976b3eb79e82b385448eb7b0f0"
+        },
+        {
+          "path": "archive/sculpture/photo/extract_profile.py",
+          "sha256": "9c6a10ad67370ed1cde0652bfa4828d96991a264d227d618cf78168b3e9538a1"
+        },
+        {
+          "path": "archive/sculpture/photo/measure_portrait.swift",
+          "sha256": "efbed78eb44f70ab222f1822dade9ef69dfcbc5c23016280e541f6b164bdaa5a"
+        },
+        {
+          "path": "archive/sculpture/photo/verify_geometry.py",
+          "sha256": "b634c4ece1e2dc1fa83981fb4ba7423423c0c1e73a6ddb50a20a18e935bdb818"
+        },
+        {
+          "path": "archive/sculpture/prototype/create_sculpture.py",
+          "sha256": "3d2b07fbb2743cbd63eaed0fa6bc2f163027f18de1f8821ef8a501173823eb82"
+        },
+        {
+          "path": "blender_workshop/__init__.py",
+          "sha256": "4959cf6973f2dfdaaad8260a990f445b76608a878dd0aa48688478e4f0341359"
+        },
+        {
+          "path": "blender_workshop/paths.py",
+          "sha256": "e66dbc588b45601c362cb602f6863a4bd48d6def96fb4a3ec046041a7ad55e42"
+        },
+        {
+          "path": "catalog.json",
+          "sha256": "658b8e2af9842d4ff2e3dc902ce2fb7536b5db49af8c435000905c5243c50759"
+        },
+        {
+          "path": "docs/catalog.md",
+          "sha256": "3c00c76d0da9f2561209fdffc966872710886771a6896ce8479dcfa4a9d15f24"
+        },
+        {
+          "path": "docs/lathe-preview.png",
+          "sha256": "aa3de06132fee4f2ace3953dc391059d2e6dc6c10c5b66f2208dacc865e3fafb"
+        },
+        {
+          "path": "docs/mcp-setup.md",
+          "sha256": "2cc9eda1c40502e6918d2009ac1f9f14278dff349bb7ffa8752727043e37bf59"
+        },
+        {
+          "path": "docs/portability.md",
+          "sha256": "5135ac4aea6a78753bd16b34a455bc1ee2323eacf96d3cb0818e140eb5980722"
+        },
+        {
+          "path": "docs/reference-library.md",
+          "sha256": "ae9a8165c5a63e4b0969cdca23af48d7779da8a9a34c32810c3ce06e327e83fc"
+        },
+        {
+          "path": "docs/release-notes.md",
+          "sha256": "12b7ac334cb4b60cd3bd8d3f44c848d75c639009ce536464b56f04863fd9c180"
+        },
+        {
+          "path": "docs/validation.md",
+          "sha256": "2afca66e14ad534c3d4461ea358891f1d0e0417e073314bf490727e8848ade76"
+        },
+        {
+          "path": "docs/workflows.md",
+          "sha256": "9f851ad52051f128929e23d768977f431d5e51ada6ca67b3ec06f802f8c14305"
+        },
+        {
+          "path": "examples/landscape-downloads.json",
+          "sha256": "fb69ae695958c5205745d2a178b42fd2800af6e94e5263deebeb341c9bc65f32"
+        },
+        {
+          "path": "examples/lathe-profile.json",
+          "sha256": "a09ea20b2958e7e6bc2ab12ab68f707544eb6628a57fc5be9ca4791100d18417"
+        },
+        {
+          "path": "examples/lathe_demo.py",
+          "sha256": "35644b3068e0dc790bf10246e84384bea5e8d2424ab2369dabd4afa1ecf2ca50"
+        },
+        {
+          "path": "integrations/blender_mcp/.python-version",
+          "sha256": "02e735b3dfe1c32833eb550b7ff8ffa17f5f2bc3fa1e7bae61a8f5a3883ce398"
+        },
+        {
+          "path": "integrations/blender_mcp/README.md",
+          "sha256": "4ad84bc638664ae5a82af16db375527c615b186834c6df50d702a751cb77b0f4"
+        },
+        {
+          "path": "integrations/blender_mcp/configs/codex.toml.example",
+          "sha256": "69d0ad4f9c9558d48627a5a5501d14e32e3dd0ecd46bce76e94be58eea535e7f"
+        },
+        {
+          "path": "integrations/blender_mcp/configs/cursor-claude.json.example",
+          "sha256": "ede4a1a3d1a97999aee7cb1c2140931e817fc53b93a0862789b79ee6257519b0"
+        },
+        {
+          "path": "integrations/blender_mcp/configs/vscode.json.example",
+          "sha256": "ec88852ba18ce6fde28ef4b33cc275657f4e42a47ce0ac140ca1a93abe20b239"
+        },
+        {
+          "path": "integrations/blender_mcp/launch.py",
+          "sha256": "9aecb482141632b588ae3470798b11fc57b53e390ee7687e0bc93cac3532ff91"
+        },
+        {
+          "path": "integrations/blender_mcp/pyproject.toml",
+          "sha256": "3515ad9fdb6a898f03b9caef1c8e8b74e2bb6f92a1e9ce7e45f66fcbb632d002"
+        },
+        {
+          "path": "integrations/blender_mcp/upstream-manifest.json",
+          "sha256": "5b0d41ae661aa373dbecb2530b2a377f36dee132905ef414e5a736bb15fec412"
+        },
+        {
+          "path": "integrations/blender_mcp/uv.lock",
+          "sha256": "7c8695bf8304c3dbbf07e34d13623268e48e240d8be11cc5d95707f1e4dedbe4"
+        },
+        {
+          "path": "requirements-photo.txt",
+          "sha256": "2d1d168fa5569d6ef70666fdc075c08a1e27bbeba1d5a35ebee83b708890bb5b"
+        },
+        {
+          "path": "tests/blender_addon_smoke.py",
+          "sha256": "60da50d58c5e622c7a9e2b183136c084fd6c29bed594ad1e7debb02a8cc8ce76"
+        },
+        {
+          "path": "tests/mcp_stdio_smoke.py",
+          "sha256": "6f3e6acb5432be5cbe871e9c693326ab97c99112c01ad0dee88187acf8954a5b"
+        },
+        {
+          "path": "tests/test_mcp_setup.py",
+          "sha256": "9e7707d9172768f0a8c0fe56c7c30dde31d9e23df7b405472cb11e471e950436"
+        },
+        {
+          "path": "tests/test_workspace.py",
+          "sha256": "2fd991138261f7d9d7609710c25b901e7e031c4df01b3e4bb385143282ff80a4"
+        },
+        {
+          "path": "tools/check_release.py",
+          "sha256": "95ea1dad155ec7ab051489a00a770883c402d96896c531619100dc39d7b80ece"
+        },
+        {
+          "path": "tools/inspect_scene.py",
+          "sha256": "ac4d3f0489be22e60dde4501ac46f2c2c05ae4a7fb1bda9fe58af284445a4d4e"
+        },
+        {
+          "path": "tools/mcp_setup.py",
+          "sha256": "af92425c89d8924777088674de0636f6ac3657df27475c3da514c3a7eef660ec"
+        },
+        {
+          "path": "vendor/blender-mcp/.gitignore",
+          "sha256": "ee7b790810c6963471880eea074c32ba8c7724a9f4e8046eb580fbee8fce8cd5"
+        },
+        {
+          "path": "vendor/blender-mcp/.python-version",
+          "sha256": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8"
+        },
+        {
+          "path": "vendor/blender-mcp/LICENSE",
+          "sha256": "049501fd54d27852507853a5b88094ca1c6ff97404418a5032f3310eecc9cde6"
+        },
+        {
+          "path": "vendor/blender-mcp/README.md",
+          "sha256": "412f4737c3f3cd9cb5ba2dcc02a0b8c68aea818a5e9ec6513b5355ca879b0602"
+        },
+        {
+          "path": "vendor/blender-mcp/TERMS_AND_CONDITIONS.md",
+          "sha256": "0c5be5fc50123b3ec0d4f5aa1424f4e218a05cdb4d3a6b1a9fe30238a79f8ef9"
+        },
+        {
+          "path": "vendor/blender-mcp/addon.py",
+          "sha256": "d43484fcd9a4a33f1561ab69676f5d33d0aa7c649d5e2f5fd34ddd78615ee734"
+        },
+        {
+          "path": "vendor/blender-mcp/assets/addon-instructions.png",
+          "sha256": "684e4a365227e137cf33b114ba403ea10e91e5917dd1ad5ae9151c23fb15dae6"
+        },
+        {
+          "path": "vendor/blender-mcp/assets/hammer-icon.png",
+          "sha256": "c3214228a0e3b77b7bc52f20fe62036002bb64dc8af54ee776494f150d25e4f9"
+        },
+        {
+          "path": "vendor/blender-mcp/main.py",
+          "sha256": "fb3bf9beb3a95696ac24c5a730ee2558eb97d4aa9aa8cd73966d1bd1132c4585"
+        },
+        {
+          "path": "vendor/blender-mcp/pyproject.toml",
+          "sha256": "7a2feb511d7026e3bb0d47e9fdc12e2eaad7ce7843435fd8332b5c1e97edbcba"
+        },
+        {
+          "path": "vendor/blender-mcp/src/blender_mcp/__init__.py",
+          "sha256": "1aed2172a829108285afc5907f8adb2e46440e3989013f929bd7292dfe5a62ca"
+        },
+        {
+          "path": "vendor/blender-mcp/src/blender_mcp/config.py",
+          "sha256": "a076f914f9ade4a908250db958a7bf1494c23d891a015d8ea03a5bfccdff5542"
+        },
+        {
+          "path": "vendor/blender-mcp/src/blender_mcp/server.py",
+          "sha256": "c075e3e0953cafa8487c01a75665fe500e532b2b8866682b0b6da6b1bbe738dd"
+        },
+        {
+          "path": "vendor/blender-mcp/src/blender_mcp/telemetry.py",
+          "sha256": "3c6e4664042912936a1a088296a944aadb02af9737add1401fb626c9bb167d6b"
+        },
+        {
+          "path": "vendor/blender-mcp/src/blender_mcp/telemetry_decorator.py",
+          "sha256": "fa8536eb628e120a6e56bc33458edfc0b56a7d215ce2b966275d9f926042f3cb"
+        },
+        {
+          "path": "vendor/blender-mcp/uv.lock",
+          "sha256": "e044315edb5217e2e16e41dd1b6685a4ad58b814c4d54dbc44175360c0f5989c"
+        },
+        {
+          "path": "workshop.py",
+          "sha256": "40d7d04c56d01c78f11ae3baf32e4cbcff7ae840aa0aa77d9cbe2fa3ec023fba"
+        }
+      ]
     }
   ]
 }

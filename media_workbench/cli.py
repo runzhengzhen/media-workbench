@@ -18,6 +18,7 @@ def main(argv=None):
     status.add_argument('directory', type=Path)
     commands.add_parser('doctor', help='固定组件完整性检查')
     commands.add_parser('operations', help='所有集成操作与字段')
+    commands.add_parser('integrations', help='公开项目目录、集成方式和来源版本')
     commands.add_parser('paths',help='组件、手册和统一 Skill 的安装路径')
     install=commands.add_parser('install-skill',help='安装统一公众号 Skill，不覆盖旧文件')
     install.add_argument('--directory',required=True,type=Path,help='目标 Skills 父目录')
@@ -62,11 +63,17 @@ def main(argv=None):
         elif args.command == 'status':result=projects.status(args.directory)
         elif args.command == 'doctor':result=operations.doctor()
         elif args.command == 'operations':result=operations.catalog()
+        elif args.command == 'integrations':
+            from .registry import catalog
+            result=catalog()
         elif args.command == 'paths':
             result={'components':str(operations.BUNDLED),'skill':str(projects.PACKAGE/'skill'),
                     'nuclear_record':str(operations.BUNDLED/'nuclear-record'),
                     'xiumi_typesetter':str(operations.BUNDLED/'xiumi-typesetter'),
-                    'wechat_toolbox':str(operations.BUNDLED/'wechat-toolbox')}
+                    'wechat_toolbox':str(operations.BUNDLED/'wechat-toolbox'),
+                    'social_science_autoresearch':str(operations.BUNDLED/'social-science-autoresearch'),
+                    'policy_graphrag':str(operations.BUNDLED/'PolicyGraphRAG'),
+                    'blender_agent_workshop':str(operations.BUNDLED/'blender-agent-workshop')}
         elif args.command == 'install-skill':
             import shutil
             target=args.directory.expanduser()/'public-account-workbench'

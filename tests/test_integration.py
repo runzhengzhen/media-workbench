@@ -102,7 +102,8 @@ class IntegratedTests(unittest.TestCase):
 
     def test_mcp_initialized_and_tools_not_shell(self):
         initialized=response(self.root,{'id':1,'method':'initialize'})
-        self.assertEqual(initialized['result']['serverInfo']['version'],'0.3.0')
+        from media_workbench import __version__
+        self.assertEqual(initialized['result']['serverInfo']['version'],__version__)
         listing=response(self.root,{'id':2,'method':'tools/list'})
         names=[t['name'] for t in listing['result']['tools']]
         self.assertNotIn('shell',names)

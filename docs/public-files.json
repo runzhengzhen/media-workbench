@@ -11,7 +11,7 @@
     },
     {
       "path": ".gitmodules",
-      "sha256": "3e9b0447ac7e0db687b711415d4454f779b60d78236150e9f5135ca051222c3b"
+      "sha256": "1476c91577d339b93c5691431fd4bfbf2adb22b00947d759afcfa0a4e92e191f"
     },
     {
       "path": "AGENTS.md",
@@ -23,15 +23,15 @@
     },
     {
       "path": "README.md",
-      "sha256": "8e9b7a16fed78c68924d14c8225b568bdbba1a3776345f7f4e81407011ca34cf"
+      "sha256": "e1df619d1174f5924353d8ec6dc9c42cb038054fa19d7b89b97063c5a145ce05"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "03226478651dab80c7e48ef5b0657ab8562f81ba1e30fbc683d56b627593d3d4"
+      "sha256": "beb3d11dc43436cc421941490e2714797b19cf2eba2325d6a8c82f116f9b8c8b"
     },
     {
       "path": "docs/architecture.md",
-      "sha256": "a12583ee8c18d937ff0d34c1df8d1b314891d2c3dc8ac34c57845aa269c050d4"
+      "sha256": "6c74ce2042bf8544e8bf4bec20d601fd17eff287ab3607cb0fe4462593d19a14"
     },
     {
       "path": "docs/commands.md",
@@ -47,7 +47,7 @@
     },
     {
       "path": "docs/integration.md",
-      "sha256": "bde36ed2c459a26cebef8d7a7abe17a33edf573488112d1d2f657023acdacbb6"
+      "sha256": "860d3e6ea2664af585cd2fb26a87dea5ee6e267c7be40f570d9764d986a6c602"
     },
     {
       "path": "docs/licensing.md",
@@ -59,15 +59,19 @@
     },
     {
       "path": "docs/provenance.md",
-      "sha256": "f75ec1c29a0d7938b643430e1585a71064894b3d0ec97b38c1453e31e0474e2a"
+      "sha256": "66c8592fb62916ef6656f8264cdbed5fad6f1a9e7f76d82e709abb3f460627c7"
+    },
+    {
+      "path": "docs/repositories.md",
+      "sha256": "611d36e11c56ac28e7fbf77e12c142be2eed0d96d5fd7886652a34095682cfd8"
     },
     {
       "path": "docs/tool-map.md",
-      "sha256": "d68761997c348e061041a9be6f4d90e6d5501af5df9ea7275449ecea8a6bb69d"
+      "sha256": "193854e1f713020a325097e8990ec061863c32fd458733f63762257e406774f1"
     },
     {
       "path": "docs/verification.md",
-      "sha256": "1fe813577fc342da9eb1160c5d52b838818a14e3b43367bc0af7b63e56d8b57a"
+      "sha256": "152bc9c37ade24df18b2f3e61c5d18f064eb3be4d88aac4735ea2a19a084524e"
     },
     {
       "path": "examples/audit-rules.json",
@@ -87,7 +91,7 @@
     },
     {
       "path": "media_workbench/__init__.py",
-      "sha256": "605b7357d5ccb98386b991a4d91e8e0b1888010570c5cbbbf34160da36f90151"
+      "sha256": "a215aff9e09b87347d0bb9998d9c028dba189a6217e9936b4202b01baf301a15"
     },
     {
       "path": "media_workbench/__main__.py",
@@ -95,19 +99,31 @@
     },
     {
       "path": "media_workbench/cli.py",
-      "sha256": "75a5cf6c8d61ee3f9185c5b946522afb0b87a0588d6b43b97499a1aa791e71db"
+      "sha256": "1becc87a15344e7b3d3ff68050a5b9f5ed5163f69ad3ab0c3e190eb80d1e5d5b"
     },
     {
       "path": "media_workbench/documents.py",
       "sha256": "48b48dceca9eaae3845c1af30235846046fe89361c2e55021e7e548ba4974f1e"
     },
     {
+      "path": "media_workbench/extensions.py",
+      "sha256": "bfe690b3493c3107984891c932b655d4d8dcb5488cf67daaf2808f12a26eefa7"
+    },
+    {
+      "path": "media_workbench/helpers.py",
+      "sha256": "8f5002889d33a2b41c699a11aaec888506ece3fdf9f25a29e086179fe390f0b0"
+    },
+    {
+      "path": "media_workbench/integrations.json",
+      "sha256": "9893ec4a81589150c47c003873023b3b438dc122fde9912ee5c205bdeecbf76a"
+    },
+    {
       "path": "media_workbench/mcp_server.py",
-      "sha256": "cdb0360bdf51bce1f33c29306d87115a54843667f1596c149795cbf89cbeac09"
+      "sha256": "6821641483b610ac159f3473138fd6999abc72f6714f25b25fece3b6d3244a9c"
     },
     {
       "path": "media_workbench/operations.py",
-      "sha256": "b26c41f50131dc103d68bbd854b555ac42fbc7c1812e7ad8dee39cb8712fab4b"
+      "sha256": "b79e221d4a05163f5e0b02d777a34ff4fba65e1440d038585b6bceef6d100120"
     },
     {
       "path": "media_workbench/pages.py",
@@ -115,15 +131,19 @@
     },
     {
       "path": "media_workbench/projects.py",
-      "sha256": "89421076f1b47ad84c8045a4164e6ff073ea43f8e73d9cad4f0b6f503999e4ed"
+      "sha256": "1b7c14cf7001d6f08e6ef98c50eb9b2bd5c04baa467eb6e5b4834632504f5365"
+    },
+    {
+      "path": "media_workbench/registry.py",
+      "sha256": "26a4e2078dc3be80d17ccce3c20522cea127e45381c3cf72db691367be72e01c"
     },
     {
       "path": "media_workbench/server.py",
-      "sha256": "427276d309d8396ab8ca87c7a3afde00313360b2afd3af5549b9fec9f62a95a5"
+      "sha256": "7fff15e3b70c8c8a2f86cc65d1dd68f31b45df8b5173155ed1b1c7361a05ed23"
     },
     {
       "path": "media_workbench/skill/SKILL.md",
-      "sha256": "1b9c45183ee5725c1eec972fc37795b112e87118a2a2f0de592969c68c7ecb42"
+      "sha256": "8bd5d1a2d8723d2c575009d614c2d95b16888b33211e3e7498e34446c26b4484"
     },
     {
       "path": "media_workbench/skill/references/adobe.md",
@@ -138,12 +158,16 @@
       "sha256": "b5377f440b376d609f63740c2224e0972a0dd6f8ed4a57e7f5e73b53b54ff644"
     },
     {
+      "path": "media_workbench/skill/references/research-and-assets.md",
+      "sha256": "42a730b49acc8ccaab1d3241ad92a7f0000a084009dcebe0a8835a97266dff45"
+    },
+    {
       "path": "media_workbench/web/app.js",
-      "sha256": "cd9d6d9e2bcb969067f680800ff40b2cc4cf484737159f71773d8c467e26f64d"
+      "sha256": "f7b851180a4f39e892dfde4645cf268025df0ac061b1b0ad2a9d3a02edbc7143"
     },
     {
       "path": "media_workbench/web/index.html",
-      "sha256": "c4a8334e9c99d3861efe093dc27667513c5d6d369a154f0c618c017779657269"
+      "sha256": "c2330541589ce02dc2da7cfdbed5519dbdaeaa2b8397877c195b545fe8054e01"
     },
     {
       "path": "media_workbench/web/style.css",
@@ -151,15 +175,15 @@
     },
     {
       "path": "modules/cover/README.md",
-      "sha256": "99c95d3f9256df75bcf87e153b63f276efc03238c698c809421568e48126ab2e"
+      "sha256": "4b30eaadca38cda3dbaf2e34bae51e0a37306387836b9751f7e22bd040b636a0"
     },
     {
       "path": "modules/delivery/README.md",
-      "sha256": "dab3aafe15d3067e860334eedb43b9cbbd4da3f74cd2992a2259da24f43ffd8c"
+      "sha256": "b574482fc11fe6661fe5daf4d92090139a039d2983c67c47642d32973e4c09bc"
     },
     {
       "path": "modules/feedback/README.md",
-      "sha256": "eafe4c4020e0eee7c1dd8b690b545e76927bbcbadf7bd5991f5f73af34823d08"
+      "sha256": "260667671f882269fe84306061f805aa723c29d351c49e88aa4335058441260b"
     },
     {
       "path": "modules/layout/README.md",
@@ -167,23 +191,27 @@
     },
     {
       "path": "modules/research/README.md",
-      "sha256": "ef04216cea2f5188d67305c383f83fb91dea6b58e3b05020c367a70465bf62d7"
+      "sha256": "c48c1087007ea6a7e366ce7836e3ce4f2be10d3d4082fb0bc9973f0534c88bb2"
     },
     {
       "path": "projects/components.lock.json",
-      "sha256": "3dbeb13aad6bd6eb3378b8487de6f2877bbbda637d6cf854cc540d05d8a30f94"
+      "sha256": "68362b390afc9ab177d57a89c2584bfcd8013a507a30e93465fb2d4e0f7fc459"
     },
     {
       "path": "pyproject.toml",
-      "sha256": "e071121cf9fa3f4d466dc413575a6f78dd73e7d3db9686490834688534c34633"
+      "sha256": "3e60f8b8e82d7fa54d6297fef5224ff20b025ccc489d9e7e7109c554222a5d07"
+    },
+    {
+      "path": "tests/test_extensions.py",
+      "sha256": "faaa70b5689cc70162d9dd1065751dca5f51bd96fe9f52877c36124db1e991c0"
     },
     {
       "path": "tests/test_integration.py",
-      "sha256": "1203a79be6c55e2415e20bdb4b10123c475ed7e205391f0b7659dfb54315e4a2"
+      "sha256": "9022b47e11343ca54ac88001113465c2fb056e7d9cd3b1a7e82a3b4ed83c2457"
     },
     {
       "path": "tests/test_local_server.py",
-      "sha256": "d058537fe3c8a6b785b9b9eb01e409eb2227de4c2971c6e6a1a5a976265f8fbd"
+      "sha256": "a46b42109066a4443514aa807472a40a8b56d31a1b9d2b66f25395173cb10b8b"
     },
     {
       "path": "tests/test_workbench.py",
@@ -195,7 +223,7 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "c30fd0afbfd793e4304478a2e23082da655b58e133ee921a5ad10492cce4113c"
+      "sha256": "ccddc6d0b3a2ce06a99fef2e2000f6792df8d4926f388e974c3702269372a6b6"
     }
   ]
 }

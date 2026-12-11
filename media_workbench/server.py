@@ -36,6 +36,9 @@ def make_server(project, port=8766):
                     state=projects.status(root)
                     return self.send(200,{'token':token,'state':state,'operations':operations.catalog()})
                 if url.path=='/api/doctor':return self.send(200,operations.doctor())
+                if url.path=='/api/integrations':
+                    from .registry import catalog
+                    return self.send(200,catalog())
                 if url.path=='/api/file':
                     p=projects.project_file(root,parse_qs(url.query).get('path',[''])[0],True)
                     if p.suffix.lower() not in ('.txt','.md','.json','.csv','.svg','.js','.jsx'):
@@ -74,7 +77,7 @@ def make_server(project, port=8766):
 
 def serve(project,port=8766):
     server=make_server(project,port)
-    print(f'公众号工作台：http://127.0.0.1:{server.server_port}',flush=True)
+    print(f'公众号推文制作工作台：http://127.0.0.1:{server.server_port}',flush=True)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:

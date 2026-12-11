@@ -1,24 +1,25 @@
-# 公众号媒体工作台
+# 公众号推文制作工作台
 
-一个面向微信公众号制作的总项目：统一甲方意见、核真录研究、数据图、封面头图、秀米排版、后台草稿复核与交付。总项目负责流程、工作区、界面和 MCP 接口；各子项目保留独立仓库、版本与许可。
+一个专门用于微信公众号推文制作的总项目：统一甲方意见、核真录研究、数据图、封面头图、秀米排版、后台草稿复核与交付。总项目负责流程、工作区、界面和 MCP 接口；各子项目保留独立仓库、版本与许可。
 
 **允许个人非商业使用；商用、再分发需事先书面授权。** 总项目及随包子项目中由作者持有版权的代码、文档、示例和模板统一采用此许可，详见 [授权说明](docs/licensing.md)。这是源码可见软件，不是 OSI 开源软件。
 
 ## 总项目 → 模块 → 子项目 → 工具
 
 ```text
-公众号媒体工作台
-├─ 需求与甲方意见 → 微信工具箱 → 快照、导出、溯源、意见候选
-├─ 研究与数据新闻 → 核真录 → 选题、来源、口径、审阅、协作
-├─ 数据可视化 → 核真录 → Illustrator 检查、导入、导出、图表规范
-├─ 封面与头图 → 秀米模板 + 核真录 PS 接口 → 原生文字、分层、横方版式
+公众号推文制作工作台
+├─ 需求与甲方意见 → 微信工具箱 → 快照、导出、溯源、意见候选、词频
+├─ 研究与数据新闻 → 核真录 + 社科研究台 → 选题、资料、来源指纹、Word 脚注
+│  └─ 政策证据 → PolicyGraphRAG；主题分析与 AMR → 配置已有外部项目
+├─ 数据可视化 → 核真录 Illustrator + 政策 SVG；PaperBanana → 显式联网图解
+├─ 封面与头图 → 秀米模板 + 核真录 PS + Blender → 分层、横方版式、三维示例
 ├─ 排版与同步 → 秀米排版机 → 本地编辑、原生模板、保存、后台草稿复核
-└─ 稿件质检与交付 → v0.1 工具 → Word、来源、版本和交接记录
+└─ 稿件质检与交付 → Word 检查、作品与 IP 素材副本、个人作品网站入口
 ```
 
 [甲方意见模块](modules/feedback/README.md) · [研究与图表模块](modules/research/README.md) · [封面模块](modules/cover/README.md) · [排版同步模块](modules/layout/README.md) · [交付模块](modules/delivery/README.md)
 
-GitHub 的 [projects](projects) 以固定提交引用 [核真录](https://github.com/runzhengzhen/nuclear-record)、[秀米排版机](https://github.com/runzhengzhen/xiumi-typesetter)、[微信工具箱](https://github.com/runzhengzhen/wechat-toolbox)。子项目在原仓库维护，父项目更新版本引用，不复制成另一套维护源。发行包包含对应快照，安装后可直接调用。[架构与版本](docs/architecture.md)
+GitHub 的 [projects](projects) 以固定提交引用 6 个独立子项目：核真录、秀米排版机、微信工具箱、社科研究台、PolicyGraphRAG 和 Blender Agent Workshop。子项目在原仓库维护，父项目更新引用；发行包包含对应快照。账户 13 个公开仓库均已核对去向，见 [项目目录](docs/repositories.md)；`media-workbench integrations` 与本地界面也能查看来源和链接。[架构与版本](docs/architecture.md)
 
 ## 安装与试用
 
@@ -35,6 +36,8 @@ uv run media-workbench serve ../my-article
 打开终端显示的本机地址。私人项目必须放在 Git 仓库外；本地工作台可以导入素材副本、调用各阶段工具、打开秀米编辑器、查看文件并记录复核。执行前显示计划；内容变化后旧复核提示重查。
 
 没有 uv 时可 `python -m pip install .`，或安装发行页 wheel。已克隆但没有子模块时运行 `git submodule update --init --recursive`。
+
+v0.4.0 提供 36 个制作操作。核心研究与图谱不调用模型；PDF 导入用 `uv sync --extra pdf`，聊天词频用 `uv sync --extra chat`。Blender、Adobe 及三项外部研究/图解工具分别配置，见 [接入说明](docs/integration.md)。真实文章、照片、字体和模型不在发行包中。
 
 ## AI 与应用接入
 

@@ -23,6 +23,8 @@ class LocalServerTests(unittest.TestCase):
                     return code,data
                 code,data=request('GET','/api/state');self.assertEqual(code,200)
                 token=json.loads(data)['token']
+                code,data=request('GET','/api/integrations');self.assertEqual(code,200)
+                self.assertIn('repositories',json.loads(data))
                 self.assertEqual(request('GET','/api/state',headers={'Host':'evil.example'})[0],403)
                 payload=json.dumps({'operation':'cover-template','fields':{'title':'虚构测试'}})
                 self.assertEqual(request('POST','/api/plan',payload,{'Content-Type':'application/json'})[0],403)

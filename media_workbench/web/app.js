@@ -16,4 +16,8 @@ $('run').onclick=async()=>{if(!pending)return;$('run').disabled=true;try{const r
 $('importForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);try{show(await api('/api/import',{source:f.get('source'),destination:'inputs/'+f.get('filename')}));await refresh();}catch(err){fail(err);}};
 $('reviewForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);try{show(await api('/api/review',{stage,note:f.get('note'),evidence:f.get('evidence').split(',').map(s=>s.trim()).filter(Boolean),content_digest:state.content_digest,url:f.get('url')}),'已记录人工复核，未自动认证平台状态。');await refresh();}catch(err){fail(err);}};
 $('editor').onclick=async()=>{const tab=window.open('about:blank','_blank');try{const result=await api('/api/editor',{});if(tab)tab.location=result.url;show(result);}catch(err){if(tab)tab.close();fail(err);}};
-refresh().catch(fail);
+async function loadIntegrations(){
+ const data=await api('/api/integrations');const modes={parent:'总项目',bundled:'随包可调用',external:'需配置本地工具',reference:'资料与作品入口',duplicate:'已由子项目收录'};
+ for(const row of data.repositories){const p=document.createElement('p');const a=document.createElement('a');a.href=row.url;a.target='_blank';a.rel='noreferrer';a.textContent=row.name;p.append(a,document.createTextNode(' · '+modes[row.mode]+' · '+row.role));$('integrations').append(p);}
+}
+refresh().then(loadIntegrations).catch(fail);

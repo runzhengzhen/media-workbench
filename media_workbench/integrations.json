@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-11",
+  "scope": "账户所有 13 个公开仓库的 README、文件树和选定接口；来源版本见 reviewed_commit，随包版本见 components.lock.json。",
+  "repositories": [
+    {
+      "name": "media-workbench",
+      "url": "https://github.com/runzhengzhen/media-workbench",
+      "mode": "parent",
+      "role": "公众号推文制作总入口",
+      "reviewed_commit": "776f7100db52b49fc5122e761393ca8a2348a062",
+      "operations": []
+    },
+    {
+      "name": "nuclear-record",
+      "url": "https://github.com/runzhengzhen/nuclear-record",
+      "mode": "bundled",
+      "role": "选题、核验、Illustrator 数据图与 Photoshop 接口",
+      "reviewed_commit": "59272061d5d02d3ddaa9c12a5776b5995674aec6",
+      "operations": [
+        "research-new",
+        "chart-draft",
+        "chart-preflight",
+        "illustrator-inspect",
+        "illustrator-import",
+        "illustrator-export",
+        "photoshop-probe",
+        "photoshop-tools",
+        "photoshop-compose",
+        "photoshop-template"
+      ]
+    },
+    {
+      "name": "xiumi-typesetter",
+      "url": "https://github.com/runzhengzhen/xiumi-typesetter",
+      "mode": "bundled",
+      "role": "封面脚本、秀米本地编辑与在线排版方法",
+      "reviewed_commit": "55097ffe6dda1db4faea44cdc47cb6221d56b953",
+      "operations": [
+        "cover-template",
+        "layout-import",
+        "layout-check",
+        "layout-build"
+      ]
+    },
+    {
+      "name": "wechat-toolbox",
+      "url": "https://github.com/runzhengzhen/wechat-toolbox",
+      "mode": "bundled",
+      "role": "本地聊天意见、词频、离线推文和图片拼版",
+      "reviewed_commit": "1424a458c8f6347c80c58f6feb12a295839b9558",
+      "operations": [
+        "feedback",
+        "wechat-export",
+        "chat-words",
+        "chat-report",
+        "article-offline",
+        "photo-panels",
+        "photo-scrapbook",
+        "collect-assets"
+      ]
+    },
+    {
+      "name": "social-science-autoresearch",
+      "url": "https://github.com/runzhengzhen/social-science-autoresearch",
+      "mode": "bundled",
+      "role": "资料导入、来源指纹与 Word 原生脚注",
+      "reviewed_commit": "50dfdb4ed359afbc677927504a0c0a99269d37d6",
+      "operations": [
+        "research-ingest",
+        "source-snapshot",
+        "source-verify",
+        "word-footnotes"
+      ]
+    },
+    {
+      "name": "PolicyGraphRAG",
+      "url": "https://github.com/runzhengzhen/PolicyGraphRAG",
+      "mode": "bundled",
+      "role": "本地政策证据图谱、检索和 SVG 图",
+      "reviewed_commit": "bb2b2a57009dafccf271110f1e7b6b57399e26f4",
+      "operations": [
+        "policy-build",
+        "policy-query",
+        "policy-figures"
+      ]
+    },
+    {
+      "name": "blender-agent-workshop",
+      "url": "https://github.com/runzhengzhen/blender-agent-workshop",
+      "mode": "bundled",
+      "role": "可编辑三维示例配图、场景检查和 MCP 配置",
+      "reviewed_commit": "d07bf0974d7bb440eda664c0f91c8ce008884cd1",
+      "operations": [
+        "blender-render",
+        "blender-inspect",
+        "blender-mcp-config"
+      ]
+    },
+    {
+      "name": "personal-content-pages",
+      "url": "https://github.com/runzhengzhen/personal-content-pages",
+      "mode": "reference",
+      "role": "已公开作品查阅；文章与图片不随包复制",
+      "reviewed_commit": "d99bc3b45e2c81087a669ffa2df06aff62eb9505",
+      "operations": []
+    },
+    {
+      "name": "Dataset-and-Code-for-Research-on-Crowdfunding-Publishing-in-China",
+      "url": "https://github.com/runzhengzhen/Dataset-and-Code-for-Research-on-Crowdfunding-Publishing-in-China",
+      "mode": "external",
+      "role": "将自有评论准备为选题研究输入；不下载历史数据",
+      "reviewed_commit": "8d2bba114a5ec39da5f05f253470d2b0a88b61a9",
+      "operations": [
+        "topic-prepare"
+      ],
+      "external": {
+        "operation": "topic-prepare",
+        "script": "analysis/analyze.py",
+        "sha256": "643ca622b3a58f3cb21356d6bd96df3bdba09a9b7b65ef90df67ea9a5f4cf9b5"
+      }
+    },
+    {
+      "name": "wechat-local-reader",
+      "url": "https://github.com/runzhengzhen/wechat-local-reader",
+      "mode": "duplicate",
+      "role": "已由微信工具箱收录的本地只读读取器",
+      "reviewed_commit": "def18270167cf926c2bb4052188785f2c9be8aae",
+      "operations": []
+    },
+    {
+      "name": "ai-policy-252-toolkit-public",
+      "url": "https://github.com/runzhengzhen/ai-policy-252-toolkit-public",
+      "mode": "external",
+      "role": "自有政策语料与匹配 AMR 缓存分析；不捆绑其源码 ZIP",
+      "reviewed_commit": "3ae7949040f3d7546ee4921fd0fd4c1cbe8a1fbf",
+      "operations": [
+        "ai-policy-analyze"
+      ],
+      "external": {
+        "operation": "ai-policy-analyze",
+        "script": "run.py",
+        "sha256": "3f252a7865b21d1f785c0b8dfcaed2fa431630e283a309c981a80bf092328908"
+      }
+    },
+    {
+      "name": "PaperBanana",
+      "url": "https://github.com/runzhengzhen/PaperBanana",
+      "mode": "external",
+      "role": "第三方 Apache-2.0 分支；显式联网调用模型生成图解",
+      "reviewed_commit": "ddeb2a9a8cf6c8119dd29a97c1f1a7312d27dc7b",
+      "operations": [
+        "paperbanana-diagram"
+      ],
+      "external": {
+        "operation": "paperbanana-diagram",
+        "script": "skill/run.py",
+        "sha256": "d3b1fa1f6331afb1d463667f3e73b8c846274ade04be0deb131f7f9fa4cbc62e"
+      }
+    },
+    {
+      "name": "runzhengzhen.github.io",
+      "url": "https://github.com/runzhengzhen/runzhengzhen.github.io",
+      "mode": "reference",
+      "role": "作品展示与最终交付入口；不复制网站主题或文章",
+      "reviewed_commit": "7b4ebf68726114efcaa20020ee52d62f2a2045d7",
+      "operations": []
+    }
+  ],
+  "local_inputs": "私人作品、甲方意见与 IP 素材仅由本人选择文件导入副本，不随源码分发。"
+}
