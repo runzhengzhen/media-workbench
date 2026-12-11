@@ -75,7 +75,7 @@
     },
     {
       "path": "docs/verification.md",
-      "sha256": "638ac2a6532d22855d8e0ffe3cf421422e8cae0c08ab7f117bc0e7e2a6ece4e9"
+      "sha256": "ea319505989446ad432e15ef137bd7496f7e7e21bc0442131c833e999b049f17"
     },
     {
       "path": "examples/audit-rules.json",
