@@ -1,0 +1,106 @@
+{
+  "commit": "614e563c026bcf07dcc8789edeb1ffb31c5c6ae1",
+  "license": "MIT",
+  "files": [
+    {
+      "path": ".github/workflows/tests.yml",
+      "sha256": "57b2086633c75bfe837e95b5a629a378959f9733777f7103b160f6184bc94393"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "2a1bcce351ab80218d7cede84bccd45d21dc4b52d0c4ade4adf3385abb2ef81c"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "882274470d71e52fde13c6c17c7a550d775fb42a9531e0bbe1f3b53d4f05b396"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a50b1a0fc4ff8048c468f4e7e4e6012fad8d8de8b46aa70af959d72644ca6753"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1bead387a090af83657589272bbf235c01a765c2f4e8fad8c7d79c4c1de2f67b"
+    },
+    {
+      "path": "docs/commands.md",
+      "sha256": "3701625e858260d1b10ea68e304dbdaa0cb0559ef80be60a30896c53a2ea2c56"
+    },
+    {
+      "path": "docs/data-journalism.md",
+      "sha256": "e7ef5398798165b8c314801bbb8bacc4c5ced3b87e85dc50d65c01807a42543c"
+    },
+    {
+      "path": "docs/editorial-practice.md",
+      "sha256": "54fec7dc54a99d5794de163bbd81fe120804cec1be3ebc4b43f7fadbe76a3062"
+    },
+    {
+      "path": "docs/provenance.json",
+      "sha256": "4faa82a8769239aa35edca8fe00c58383dc0e5cd2d21ea5cdc84836fe0c65ca8"
+    },
+    {
+      "path": "docs/provenance.md",
+      "sha256": "848ad1ef76d1029ff17c8fd2fbfc6b29d85332c62188a1b6522c460839181e0a"
+    },
+    {
+      "path": "docs/public-files.json",
+      "sha256": "4aa5f72fb4149644502b577f349ba61b2acac226ec3873917e7d0f3ab4d0ce2d"
+    },
+    {
+      "path": "docs/tool-map.md",
+      "sha256": "37b76480d7d6a733d0db03c78ccf7614f4d71dc4fb1370e97609f64b07cb3a7e"
+    },
+    {
+      "path": "examples/audit-rules.json",
+      "sha256": "56a88431c8f4227c3546703c5c07a2a5ace4ecfaa0c632f51faf3deb9634fc91"
+    },
+    {
+      "path": "examples/make_demo.py",
+      "sha256": "2526dcefa97ca4dcbfdcfba47a6ee0e231cf908ed29cb81a6b2e0172126e7d16"
+    },
+    {
+      "path": "examples/source.html",
+      "sha256": "a0bb09ec38c6f766be92b516296347b43caf23b87785054f57bede8dd26c115c"
+    },
+    {
+      "path": "examples/urls.json",
+      "sha256": "dabd4f79024dc1d14985f808fd43e1a82d08466790df24a8b144a37b44f24bb0"
+    },
+    {
+      "path": "media_workbench/__init__.py",
+      "sha256": "7964bebd7203c66ccd7f00a0c0ac9e28219869130b273a09c5ec392ade0b9ed6"
+    },
+    {
+      "path": "media_workbench/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "media_workbench/cli.py",
+      "sha256": "62cff1769018147bac1c3e8e5ccfb77dad7aafbc986279c5fffbf48531c242a9"
+    },
+    {
+      "path": "media_workbench/documents.py",
+      "sha256": "48b48dceca9eaae3845c1af30235846046fe89361c2e55021e7e548ba4974f1e"
+    },
+    {
+      "path": "media_workbench/pages.py",
+      "sha256": "dfae062ed335853af667b93fc18e9fbf65efc8907691c6f56a5c971d956d6abd"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "5ab04ee6871b7bee4ace0f3c1279a9e7d6ed4e68c6f6a02a6c8085b7967d24f0"
+    },
+    {
+      "path": "tests/test_workbench.py",
+      "sha256": "b60552027e75a3fb0e57274281a4fda8b0a117275b624cac6e4c0ed361ce7f31"
+    },
+    {
+      "path": "tools/check_release.py",
+      "sha256": "265553930abf9cb05ee2f07c8881a8933d22bb6de8e384032951bdfd8921c5ef"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "6ffdc67aba3f98604935af957e6af86285f613d31ffd58d3f21c4afd5c8a09a6"
+    }
+  ]
+}

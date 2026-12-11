@@ -1,25 +1,54 @@
-# 媒体工作台 · Media Workbench
+# 公众号媒体工作台
 
-把实际报道、编辑和交稿过程中用过的工具整理成可复用项目。核心是：**留下出处，保留判断，检查交付。**
+一个面向微信公众号制作的总项目：统一甲方意见、核真录研究、数据图、封面头图、秀米排版、后台草稿复核与交付。总项目负责流程、工作区、界面和 MCP 接口；各子项目保留独立仓库、版本与许可。
 
-这不是一个新设计的自动写稿系统。功能来自既有工程中的稿件审计、来源提取、网页存档与配图核对脚本；此次把具体稿件、个人路径和固定数量移出代码，补上命令行、测试和虚构示例。哪些是旧方法、哪些是这次适配，见 [来源与改编记录](docs/provenance.md)。
+**允许个人非商业使用；商用、再分发需授权。** 新增集成部分是源码可见软件，不是 OSI 开源软件。旧版 MIT 内容、核真录和微信工具箱的原许可继续有效，详见 [授权范围](docs/licensing.md)。
+
+## 总项目 → 模块 → 子项目 → 工具
+
+```text
+公众号媒体工作台
+├─ 需求与甲方意见 → 微信工具箱 → 快照、导出、溯源、意见候选
+├─ 研究与数据新闻 → 核真录 → 选题、来源、口径、审阅、协作
+├─ 数据可视化 → 核真录 → Illustrator 检查、导入、导出、图表规范
+├─ 封面与头图 → 秀米模板 + 核真录 PS 接口 → 原生文字、分层、横方版式
+├─ 排版与同步 → 秀米排版机 → 本地编辑、原生模板、保存、后台草稿复核
+└─ 稿件质检与交付 → v0.1 工具 → Word、来源、版本和交接记录
+```
+
+[甲方意见模块](modules/feedback/README.md) · [研究与图表模块](modules/research/README.md) · [封面模块](modules/cover/README.md) · [排版同步模块](modules/layout/README.md) · [交付模块](modules/delivery/README.md)
+
+GitHub 的 [projects](projects) 以固定提交引用 [核真录](https://github.com/runzhengzhen/nuclear-record)、[秀米排版机](https://github.com/runzhengzhen/xiumi-typesetter)、[微信工具箱](https://github.com/runzhengzhen/wechat-toolbox)。子项目在原仓库维护，父项目更新版本引用，不复制成另一套维护源。发行包包含对应快照，安装后可直接调用。[架构与版本](docs/architecture.md)
 
 ## 安装与试用
 
 Python 3.10+，建议使用 [uv](https://docs.astral.sh/uv/)。
 
 ```bash
-git clone https://github.com/runzhengzhen/media-workbench.git
+git clone --recurse-submodules https://github.com/runzhengzhen/media-workbench.git
 cd media-workbench
 uv sync --locked
-uv run python examples/make_demo.py /tmp/media-demo
-uv run media-workbench audit-docx /tmp/media-demo/article.docx --rules examples/audit-rules.json
-uv run media-workbench extract-page examples/source.html --url https://example.org/report
+uv run media-workbench new ../my-article --title '这次公众号的标题'
+uv run media-workbench serve ../my-article
 ```
 
-没有 uv 时可以使用 `python -m pip install .`，然后运行 `media-workbench --help`。
+打开终端显示的本机地址。私人项目必须放在 Git 仓库外；本地工作台可以导入素材副本、调用各阶段工具、打开秀米编辑器、查看文件并记录复核。执行前显示计划；内容变化后旧复核提示重查。
 
-## 已实现
+没有 uv 时可 `python -m pip install .`，或安装发行页 wheel。已克隆但没有子模块时运行 `git submodule update --init --recursive`。
+
+## AI 与应用接入
+
+`media-workbench install-skill --directory ~/.codex/skills` 安装统一 Skill；`media-workbench mcp ../my-article` 启动项目 MCP；`media-workbench operations` 列出所有适配器。配置见 [接入说明](docs/integration.md)。
+
+- 微信读取只用本地代码或只读快照，不使用可视化微信界面。
+- Photoshop 提供标准 MCP 发现、包内执行器、分层合成和原生文字封面脚本。高质量成品仍需实际素材、字体、构图和视觉复核；占位模板不是完成品。
+- Illustrator 经统一 MCP 调用既有 macOS 脚本桥接。外部原生 Illustrator MCP 需实际发现；不假定已连接。
+- 秀米本地编辑器可直接调用。原生在线模板、保存、公众号草稿同步由实际已登录界面完成；**本版没有免登录同步 API 或自动群发接口**。扫码、验证码由本人处理。
+- HTML 导出、秀米已保存、公众号草稿已核验、正式群发是不同状态。统一工具只记录有依据的人工声明，不伪造平台回执。
+
+## 稿件质检（沿用 v0.1.0）
+
+以下七类工具仍可独立使用
 
 | 工作中遇到的问题 | 命令 | 实际检查范围 |
 |---|---|---|
@@ -48,6 +77,6 @@ uv run python -m unittest discover -s tests -v
 uv run python tools/check_release.py
 ```
 
-测试覆盖结构检查、图片比例、修订读取、来源提取、字体副本保护、部件差异、HTML 元数据和抓取失败记录。网页抓取测试使用模拟响应，不宣称已对任意网站或 Word 客户端完成验收。
+测试覆盖原有稿件工具、组件完整性、真实子项目调用、工作区保护、计划确认、证据变更后的复核失效、MCP 和本地 HTTP 接口。网页抓取使用模拟响应，聊天使用虚构数据；未将 Adobe 实际作图或线上同步列为本轮验收。详见 [验证范围](docs/verification.md)。
 
-原创工具和整理说明采用 [MIT](LICENSE)。第三方依赖遵循各自许可；本项目不会赋予使用者对报道、图片、字体或品牌的额外权利。
+新增集成部分采用 [个人非商业源码可见许可](LICENSE)，适用范围与历史 MIT 例外见 [授权说明](docs/licensing.md)。子项目、第三方依赖分别遵循原许可，不授予报道、字体、照片或品牌的额外权利。

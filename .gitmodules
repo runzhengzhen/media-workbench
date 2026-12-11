@@ -1,0 +1,9 @@
+[submodule "projects/nuclear-record"]
+	path = projects/nuclear-record
+	url = https://github.com/runzhengzhen/nuclear-record.git
+[submodule "projects/xiumi-typesetter"]
+	path = projects/xiumi-typesetter
+	url = https://github.com/runzhengzhen/xiumi-typesetter.git
+[submodule "projects/wechat-toolbox"]
+	path = projects/wechat-toolbox
+	url = https://github.com/runzhengzhen/wechat-toolbox.git

@@ -1,0 +1,1172 @@
+{
+  "components": [
+    {
+      "name": "nuclear-record",
+      "repository": "https://github.com/runzhengzhen/nuclear-record",
+      "commit": "c4facd81a972e0ddc26b8a36b6ae022417040d1c",
+      "license": "MIT",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "7e52716ad1044c408c7b9596d49f4697ed1b39cc60c5d4d44c50730b910c105f"
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "3486e600eee627fa2c79ecaccb253df5d31843023ee43e2dae37d7899daf056a"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "b483c36c49139ee3be422c11e7528c064bef985360a91c1c526c2e88a8087d77"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "a709b52ced0a8d105ef0149fab63450aa7bdd271cb3736f31f507bdf6ada22e1"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "6f2ff3c8377ab3ce5d00234d96f1b40c710bc86d00b747ac9f10158e01f61304"
+        },
+        {
+          "path": "README.md",
+          "sha256": "f11a29914dc657bbade26e6af47d668a8c2bdf2d69f782f66f95e1d2390df597"
+        },
+        {
+          "path": "TOOLING.md",
+          "sha256": "7e2b02e5771e4bae76d24c0e3ca6e2cfd0e3f58babb7764daaa32694aa6a8c9e"
+        },
+        {
+          "path": "docs/cli.md",
+          "sha256": "545db040e0db3a04bf46379778ed75a1306006dbc0bc51e89a362db44ffff4e7"
+        },
+        {
+          "path": "docs/code-index.json",
+          "sha256": "0aad047e145adc05a4462dc5a55f50528ba8a6e143a3708f840bba83446619f5"
+        },
+        {
+          "path": "docs/code-map.md",
+          "sha256": "11408a26e1a5b886f3e82e57e31f2361a539522bfe73d38b5b07c2a5403f594f"
+        },
+        {
+          "path": "docs/evidence-sources.json",
+          "sha256": "c5110f5aff89de8a8e2f8e4bec6701a37c8a119d2c5edfe0b1b8c733dcc5a606"
+        },
+        {
+          "path": "docs/history-coverage.json",
+          "sha256": "d724d7b68420c4600d4fd6d1935cdeee634b4f963ce90b826a588ef21ba83e53"
+        },
+        {
+          "path": "docs/history-review.md",
+          "sha256": "49af4dbee4fa474b3ed9a84e4d85d3dac3aa1cea18ca61660c196a6bed4f3a03"
+        },
+        {
+          "path": "docs/palette-evidence.json",
+          "sha256": "e6c567f5eb1f52696a0d541f5f190d73fd3d90b3a9f20ccb89693309c7ff9b9d"
+        },
+        {
+          "path": "docs/project.md",
+          "sha256": "249409049fdafe1a4742ec6a666b96b8ab75b6f5ec84d65425e07095b5b24980"
+        },
+        {
+          "path": "docs/public-files.json",
+          "sha256": "480c0fe60555c0cf732724c1471d0f3fd575690acb99cd08bb4b6e46c240dfd2"
+        },
+        {
+          "path": "docs/publication-scope.md",
+          "sha256": "ef1debc3d2855bc2176a367a53d36de5138bc9c6aeca2abd87ed694d6bd3f44a"
+        },
+        {
+          "path": "docs/requirements-map.md",
+          "sha256": "0b14ce0a1b33e0b85ef14950b8aa551a4b57d4028475b42fd950fc5d76491693"
+        },
+        {
+          "path": "docs/reuse-review.md",
+          "sha256": "3b5c42af3ccb75d0ad7e0e05868b6838fe5512e5e542e26e020d02bdab5edbf1"
+        },
+        {
+          "path": "docs/source-catalog.json",
+          "sha256": "cafd92f22af878f726a0a677ad2e4b9eeb4354d2cc6f49816b31aa41c0857f9f"
+        },
+        {
+          "path": "docs/verification.md",
+          "sha256": "147e84f25625cb1f5d85f6669679eab279ea4cb61adc0b2200592fee22a94a59"
+        },
+        {
+          "path": "docs/visual-evidence.json",
+          "sha256": "958d0620fbebab117514aceb703b87827dacdfe6992d7566461757e6d0ef4f00"
+        },
+        {
+          "path": "handbook/README.md",
+          "sha256": "b215636f2f2b6c057f6fdcb516e14092396be3b8cd443d8005788cdce8af6ff1"
+        },
+        {
+          "path": "handbook/cases.md",
+          "sha256": "a263c2e80516dc5db5ec04cc67a652468a84d4d691eec3c2d1e2762ab2ce713d"
+        },
+        {
+          "path": "handbook/code-recipes.md",
+          "sha256": "43d25d283de53410e4f2c9a72eefb1adea1a349a62a1430de652b23db86a9c46"
+        },
+        {
+          "path": "handbook/coding-and-collaboration.md",
+          "sha256": "7c959de45c9e46b88c8572a3a767c90b00fc130153c80a0e19aca709e1884f5f"
+        },
+        {
+          "path": "handbook/collaboration-playbook.md",
+          "sha256": "7f967cfe9d6eca89c6b25230729a1d7e00b55b6872075e316392e2a50a9036d9"
+        },
+        {
+          "path": "handbook/data-and-evidence.md",
+          "sha256": "51e521ad9a652fda2d9bab4fbf452fc72acbd22e359ff132f2f51ff6cb292cbb"
+        },
+        {
+          "path": "handbook/decision-history.md",
+          "sha256": "8b92a4aae41c61f3564bcc0eb3ec8781453ae40bee9d1a942892ab7c2cc787b2"
+        },
+        {
+          "path": "handbook/delivery.md",
+          "sha256": "b9c77649e22ff72219cb26fcae28bfe91f4e0af4f435b067f1c5515388ce43d8"
+        },
+        {
+          "path": "handbook/handoff-template.md",
+          "sha256": "ea2800d637fc98eb2dbc135cf504a3410c591ac0e0a5ba78e1a0be456afd1ee1"
+        },
+        {
+          "path": "handbook/history-recovery.md",
+          "sha256": "ed4ff3372855319596dbb5b8a673b20e40a34e72941f761dfccba6368a1ee1fa"
+        },
+        {
+          "path": "handbook/illustrator-and-mcp.md",
+          "sha256": "3d409af13b6181a0e45de315e61a84e0229d789a5330d3787f5e556182669e6a"
+        },
+        {
+          "path": "handbook/photoshop-and-mcp.md",
+          "sha256": "54713d5d6abe444135d7b4b4b9da4109d968a0f28b56613402f9958914f2178c"
+        },
+        {
+          "path": "handbook/project-lifecycle.md",
+          "sha256": "d69c3562ceb5d2ab377b3ba86e6d467eb059558173f7e635953a6f0b92501343"
+        },
+        {
+          "path": "handbook/research-materials.md",
+          "sha256": "8667a1ad7aac2ddb13de86d69990a05f57c3d940e3113c05493487aa4bc7b844"
+        },
+        {
+          "path": "handbook/research-methods.md",
+          "sha256": "8084435e4435aac88099b9024fa8d9ec21bd86934f190ce5d8b622f93c36ca3f"
+        },
+        {
+          "path": "handbook/source-index.md",
+          "sha256": "038aa8b7ec88c8721b5310c0c9f7c40a16f92bacac08efdd0f6954572d6d236d"
+        },
+        {
+          "path": "handbook/topic-methods.md",
+          "sha256": "d7807bae4bf4da79f11cc53edd5e8206b06b54e6c036ccd7315aab4fb8e0d3c6"
+        },
+        {
+          "path": "handbook/versions-and-delivery.md",
+          "sha256": "c4cf1acb29ffb6688a3f1bd2760ac26640eabdc10bfea9d0face51d26ee60e83"
+        },
+        {
+          "path": "handbook/writing-and-review.md",
+          "sha256": "48b27719d37de48234c78408d5621be76c6d3098b251184f06f67f84e6f0de49"
+        },
+        {
+          "path": "nr.py",
+          "sha256": "6d7e44927d3fa3bc0385b2d8edacf6c84ba0f491866a48f51cba343929afba29"
+        },
+        {
+          "path": "nuclear_record/__init__.py",
+          "sha256": "17513597b05baf81ab29a0a580b8cac9971a2551a6d516eed3c3be02767dcc07"
+        },
+        {
+          "path": "nuclear_record/cli.py",
+          "sha256": "cd47a5e087fd85c38903f89f5240612f29d6380cc82140b250fc059459cf454b"
+        },
+        {
+          "path": "nuclear_record/workspace.py",
+          "sha256": "be8a165f74b0dfe8e0b3196a8ece0619b85ed699fd0c0a88a189b5a66f24ec1f"
+        },
+        {
+          "path": "skills/nuclear-record-workflow/SKILL.md",
+          "sha256": "4705ed20a6bdbc6bc996e93a35362b1e0a7cfe543ffaa81f84bb6794076ec6ac"
+        },
+        {
+          "path": "skills/nuclear-record-workflow/agents/openai.yaml",
+          "sha256": "3f6a37e78521d99dee03d3608849cf20b29dcf30acb434ddbbfba6315d047dd6"
+        },
+        {
+          "path": "standards/README.md",
+          "sha256": "a3da70ea5620f6ef922dcafde85407ae432c3a38dc7f882c486aa2c7b54ec715"
+        },
+        {
+          "path": "standards/approved-preferences.md",
+          "sha256": "dfe76ecc5bb857fbc9d2eb2595dc67228c0b50fa3671e9f4f3fda8a0446a6a50"
+        },
+        {
+          "path": "standards/color-and-layout.md",
+          "sha256": "89caca9865575089314c150cdd67e1cbdbb18bac3f2937994c3126422688b89e"
+        },
+        {
+          "path": "standards/editorial-style.md",
+          "sha256": "c61d1d57eaca2117ad97c8923d43949c65a318695eeed71156713b974cc99f2a"
+        },
+        {
+          "path": "standards/palette-library.md",
+          "sha256": "86b8f75017d9b33cc98af5b66774bde43af05f8549236a54c981f7b3269aee55"
+        },
+        {
+          "path": "standards/visual-standard.md",
+          "sha256": "312c17150371f5c2cd07aaede4448e0d84d716bb47ce5c794100f24f3a9297d7"
+        },
+        {
+          "path": "templates/brief.md",
+          "sha256": "9452f03c3fea0a0abec59c1b93d7f9b1f6b060105d2f7eb2ea853c34bbbef198"
+        },
+        {
+          "path": "templates/chart-review.md",
+          "sha256": "cd34af93d7eb3d5fb81543f4b67a3013e49d9508f0712e3ba9a854e37c2b9308"
+        },
+        {
+          "path": "templates/codebook.csv",
+          "sha256": "cffea24bc3f902dd5f58daba92a261b81a050069d9bdbcc1ac5fab1a33acc152"
+        },
+        {
+          "path": "templates/comment-resolution.csv",
+          "sha256": "30d3817130e81b277df1fca98513350609ae4ed91b175f41a6d9d895b8353208"
+        },
+        {
+          "path": "templates/data-dictionary.csv",
+          "sha256": "068a6c4493305a3781f0d8f353c798acccf0f1c9f2b4215a0c2aed886f75b829"
+        },
+        {
+          "path": "templates/decisions.md",
+          "sha256": "94878d7087919e3025708dfef79367f076b0baac8219e4c3a1d7e5a126fa4ece"
+        },
+        {
+          "path": "templates/panel-coverage.csv",
+          "sha256": "5e4250e8d4202ef94a7e16337bde3d920a04ea92c31bd2a24a2c7333a224dbab"
+        },
+        {
+          "path": "templates/project-coding.csv",
+          "sha256": "b12ef7a26ffd7b60cb0e0610ab4cd359af6bb73f0d0ef462f98035649c303549"
+        },
+        {
+          "path": "templates/reuse-review.csv",
+          "sha256": "f3289990d8f99dcbd7fef49c343ce43abf3c4b8700c6f9ac2229f4454967308c"
+        },
+        {
+          "path": "templates/review.md",
+          "sha256": "b53c2bbf057814af5f76ab93e3f5c706756c8d175292181b752091fc7b972de0"
+        },
+        {
+          "path": "templates/source-ledger.csv",
+          "sha256": "503076c43c18edd1d7eecadc3190d450591ba08594caf3f7c5a8f19517144310"
+        },
+        {
+          "path": "templates/story-plan.md",
+          "sha256": "0a438ea61f64328f18011b834b4acbc24c374cc8c862a8ebb1d2b72f462ba1f1"
+        },
+        {
+          "path": "tests/test_bundle.py",
+          "sha256": "7658d6d6ed037d9a7c8c933952e36de0f06359ac58c34987e4eb494bda6232ab"
+        },
+        {
+          "path": "tests/test_contact_sheet.py",
+          "sha256": "c5dd4be2afba660744b44d71a70ec492a6b2cf76573efc650bf56fd8b556acfb"
+        },
+        {
+          "path": "tests/test_core.py",
+          "sha256": "7db1ef4cd7a26fd43b564abcfb735ef07c0630abe3e7b10c20a53ec8b1afcba1"
+        },
+        {
+          "path": "tests/test_illustrator_helpers.cjs",
+          "sha256": "86efbc3928a3257ddf059d4da8a5deba8fa8710c677d40815ca0699e00587110"
+        },
+        {
+          "path": "tests/test_illustrator_review.cjs",
+          "sha256": "2a3442324bd3a5ce0d779de095909d62c59a8f3b5a284afd4d88bb41c620fd43"
+        },
+        {
+          "path": "tests/test_layered_artwork.py",
+          "sha256": "abb7c140fa386235363157cb6447d979caf68b007a4f7accb2c45b34929e7191"
+        },
+        {
+          "path": "tests/test_photoshop_bridge.mjs",
+          "sha256": "255c3855bd4f5daaa5a1edd61a687c82e121e3d80af4fa2e35116cfdd5439cb6"
+        },
+        {
+          "path": "tests/test_photoshop_patches.py",
+          "sha256": "f82c8409e73615f4d68c14aec8482db0b24a30dfba86b2e264bb0d2bf559c265"
+        },
+        {
+          "path": "tests/test_revision_excerpt.py",
+          "sha256": "818f60eb106aad48c62b18d8ec60b995657e32e564989c02a7760498ace0d61b"
+        },
+        {
+          "path": "tests/test_workspace.py",
+          "sha256": "1d01f6275058c3d0ae6a095e79b898c92bea9bb4dc82dc0c387b286389e16a9e"
+        },
+        {
+          "path": "toolkit/README.md",
+          "sha256": "a09eb555f7dba942346bbdf710bb7c727c452356064d0389d83e5479f897ca8a"
+        },
+        {
+          "path": "toolkit/assets/category-reference-colors.json",
+          "sha256": "8287144129fef929e7c3d20f4aeda2c538094d6662234097af56d92100642d96"
+        },
+        {
+          "path": "toolkit/assets/chart-data.example.csv",
+          "sha256": "9bf776f32ff06b97cbdd73148060dd99c1f8f4300ab8a8aa34df730a5d49df52"
+        },
+        {
+          "path": "toolkit/assets/chart-job.example.json",
+          "sha256": "6364fd66526f03746e34e0a3dc7365417c1e14f471ffe5950e81d5933591c80a"
+        },
+        {
+          "path": "toolkit/assets/collaboration-workbook-schema.json",
+          "sha256": "949a8605e1008f67825db71bbc8faff129de2f2c61253849da6926ea595d88bf"
+        },
+        {
+          "path": "toolkit/assets/contact-sheet.example.json",
+          "sha256": "8c8ced8249e5d1a86c1dd494458b135d089a8e1f71e72c067e05c5873306d197"
+        },
+        {
+          "path": "toolkit/assets/design-profiles.json",
+          "sha256": "a7aba68909efffed22de44462ea1e95ac72f13a08da9afa4a27895f09641009f"
+        },
+        {
+          "path": "toolkit/assets/exhibition-theme-definitions.json",
+          "sha256": "542fb93272a0e79f148f0cea390c1948cb2c697cc9914d3cec408f13c47cfe5c"
+        },
+        {
+          "path": "toolkit/assets/historical-three-level-codebook.json",
+          "sha256": "d4305997e5c64d8129d3b840fdde18cd574c8ec80989a85de89198982f3034b7"
+        },
+        {
+          "path": "toolkit/assets/illustrator-font-map.example.json",
+          "sha256": "24c808cee0fc71deec003cdee09049caf8f666a56bde615c177deb65454f7be2"
+        },
+        {
+          "path": "toolkit/assets/illustrator-inspect.example.json",
+          "sha256": "adb0e0819a1357c8d25fe086c7dbd2a46d72e0b5433e67718b3c7aed39e5c3c6"
+        },
+        {
+          "path": "toolkit/assets/layered-artwork.example.json",
+          "sha256": "7fce0c7cffcc78772b3b9c700a6ba4a5ca1e838c9309155ca0db0a13029b82a6"
+        },
+        {
+          "path": "toolkit/assets/observations.example.csv",
+          "sha256": "e8fa86b1c0b062add3e9cc20d1aefb8df4ed8648ca2a4a22548a83427b766b17"
+        },
+        {
+          "path": "toolkit/assets/observed-master-colors.json",
+          "sha256": "bcb1466f0667b129e6eba827c2715bd7d6a5f6103bb1cd8f7e411b02c4db5317"
+        },
+        {
+          "path": "toolkit/assets/palette-atlas.svg",
+          "sha256": "d831dc14c0647020a3e27ebadd2d26cbd59f283fc32e9a4c90d717f9efbd0531"
+        },
+        {
+          "path": "toolkit/assets/palette-library.json",
+          "sha256": "c9c373c5756bef5f63aac7161f3dcac12b3c3f653c43fdd4ab74b29233659bcb"
+        },
+        {
+          "path": "toolkit/assets/palettes.json",
+          "sha256": "bc45437244d6bbfdd689d1eb2ea89d7e2946c70fcb75664f270494d755c01361"
+        },
+        {
+          "path": "toolkit/assets/photoshop-compose.example.json",
+          "sha256": "021323013a6edf4691b928fdc07db3a776ead4ee7a8de4b77d040231c21dc80c"
+        },
+        {
+          "path": "toolkit/assets/photoshop-config.example.json",
+          "sha256": "9442490401549e09a56b687960b8e5741b1dc50fa7688b20c4f3238cd75a561f"
+        },
+        {
+          "path": "toolkit/assets/photoshop-fill.example.json",
+          "sha256": "55813d4f63575ee9bd92fd0cbf749ac8e39a5e038d66af520c665fce4d1530ee"
+        },
+        {
+          "path": "toolkit/assets/photoshop-patches.example.json",
+          "sha256": "7ca2a371333d068f8b71d0a9e0e892b7e2c0592e7f051ee9c30806d4ce456136"
+        },
+        {
+          "path": "toolkit/assets/photoshop-pillow-requirements.txt",
+          "sha256": "ae3337e5ae362bf1fad83355272ff595b58aae13d7a7ac67617f6f3161fa0c07"
+        },
+        {
+          "path": "toolkit/assets/photoshop-ping.example.json",
+          "sha256": "ed5fd10b6b9f91dc0260388458e53738b5bf70f5dc8e745cc1deab22fe29013c"
+        },
+        {
+          "path": "toolkit/assets/photoshop-runtime/package-lock.json",
+          "sha256": "bfe6d2a501bf5b63a20bc701025815dde796e096a99c6b8a55a5c4056da83ccd"
+        },
+        {
+          "path": "toolkit/assets/photoshop-runtime/package.json",
+          "sha256": "9eec35dfa3b696ae7a658fbf19f7bbc72f5677d1b8f0aa3abb06827e2b5113c4"
+        },
+        {
+          "path": "toolkit/assets/sources-to-fetch.example.json",
+          "sha256": "6a283ccfabaf9aeca290519f2572f5ffaad8f83e04c1abeb1c711edf7ed671be"
+        },
+        {
+          "path": "toolkit/assets/sources.example.csv",
+          "sha256": "ae1aa5d911740a98ac2150f9dec998688bf9a6646d0274325e6b3bbc45f2b721"
+        },
+        {
+          "path": "toolkit/history/README.md",
+          "sha256": "e164e9fb2920aa3a1164f17b4cde29d6f32b7065e57d73e05e0ecd95bb98403f"
+        },
+        {
+          "path": "toolkit/history/chart-helpers/branding_helpers_excerpt.jsxinc",
+          "sha256": "9b12dc71734e86519c1c66f81548f7e055ec89baaa3c4e10347988250e098d87"
+        },
+        {
+          "path": "toolkit/history/chart-helpers/color_helpers_excerpt.py",
+          "sha256": "18ed7a63d9673f05ceae38848a0736441fb815167a714d6b813f22156e609d37"
+        },
+        {
+          "path": "toolkit/history/chart-helpers/layout_helpers_excerpt.jsxinc",
+          "sha256": "8b90a94b9cfe23ca64df0ad00ef948784add1ba2840ecf0f1322a38e27c90463"
+        },
+        {
+          "path": "toolkit/history/document-review/revision_helpers_excerpt.py",
+          "sha256": "98c40205ec4499b4e88e037e0aef0f5e841056efec4c490f04565021f4a215d9"
+        },
+        {
+          "path": "toolkit/history/publishing/ocr_long_panel_tables.swift",
+          "sha256": "b7c0a0399e75bb29527c2bbca425a8fd2b1ac74eeec7c6c748d3961dad46f8f3"
+        },
+        {
+          "path": "toolkit/history/publishing/ocr_pdf.swift",
+          "sha256": "c3e61ef5158106722894a2a02977d61c6df9df9103acf314ff30e77906d374f6"
+        },
+        {
+          "path": "toolkit/scripts/build_chart.py",
+          "sha256": "5610b400969bb6aad039d72d0595d2358f397fc1f766c6397ecb6f5ab62fd37a"
+        },
+        {
+          "path": "toolkit/scripts/collect_sources.py",
+          "sha256": "9a9a70a93f78f7f11808307cf35994bedb555045b3bb48cfb6dbbafb99c3b496"
+        },
+        {
+          "path": "toolkit/scripts/contact_sheet.py",
+          "sha256": "8bc71884db67172bc6a193595e00622316d2b899662302c8697fd0d579f359a8"
+        },
+        {
+          "path": "toolkit/scripts/export_ai_to_png.jsx",
+          "sha256": "65f344bbd2be5ade4f7d813ca6ae79eddb9a912bec3968e8f5149c4ab4934580"
+        },
+        {
+          "path": "toolkit/scripts/import_svg_to_ai.jsx",
+          "sha256": "d47bfa9d68a7b18cc4db8acc859ac95881b158a647fefdf427e068784d4bd906"
+        },
+        {
+          "path": "toolkit/scripts/init_project.py",
+          "sha256": "f89b0688a5dfe59ab8b6074d20889b46ed0dfa6c9b49f4ee566c6b856e31d2cb"
+        },
+        {
+          "path": "toolkit/scripts/inspect_illustrator.jsx",
+          "sha256": "6510cc36b877c324fcee870aba6ba9c1da56962ce5918f8d42728801076a1591"
+        },
+        {
+          "path": "toolkit/scripts/job_helpers.jsxinc",
+          "sha256": "f435283b22b3fe12067b096004b6abfef422e6489ae29be8e4442396072791a5"
+        },
+        {
+          "path": "toolkit/scripts/layered_artwork.py",
+          "sha256": "3dad6161a6422b456fc92d75311a69115d0eaa41229a2dfe0378d0cfe1635c8f"
+        },
+        {
+          "path": "toolkit/scripts/photoshop_compose.jsx",
+          "sha256": "f6c0b5b94a0a82ac1399b80405fbc86394fd2067172b398eeb487eb17803e0b4"
+        },
+        {
+          "path": "toolkit/scripts/photoshop_mcp.mjs",
+          "sha256": "8d7a52ff7ddeed19f20710e3d4940c5ffff8576467f5f148530a6d532e4b10db"
+        },
+        {
+          "path": "toolkit/scripts/photoshop_patches.py",
+          "sha256": "48ea5f9cbccd2ff0c5985879f41b3ad0d18f80fb0c10ffe47a45b374f1a99c84"
+        },
+        {
+          "path": "toolkit/scripts/photoshop_probe.jsx",
+          "sha256": "46932f73eb1f6b837023155159906fb55545e513122917a9d1386ae06b91a784"
+        },
+        {
+          "path": "toolkit/scripts/preflight_chart_job.py",
+          "sha256": "ebcb5eef21887460fab75e9f1118c0c47c5bf67e75d0042d2a63b645633ddf26"
+        },
+        {
+          "path": "toolkit/scripts/replace_illustrator_fonts.jsx",
+          "sha256": "a305c9eeb5d291e64305b983e72b8bf1b4237fe77794ba8bcbe61517ff5daf73"
+        },
+        {
+          "path": "toolkit/scripts/run_illustrator_jsx.sh",
+          "sha256": "dfbb0a226b809dfc2509243f1a9aecda1c753fd5cce689e8107420cb1bac99a5"
+        },
+        {
+          "path": "toolkit/scripts/validate_dataset.py",
+          "sha256": "4a8cf0428cb630303bd4868fe0bf2fc1b02b4ef02d0655b98b373fe96438a52b"
+        },
+        {
+          "path": "tools/build_skill_bundle.py",
+          "sha256": "e47b84ad04fc5aa6206ded3d4d4350a6bf15e5d3a3b686b59e41f3bcb785693b"
+        },
+        {
+          "path": "tools/index_code.py",
+          "sha256": "30fd1c2d5c0948cfceb2b04b4f773f4279869a24dd9226ea568c5341ec110fb0"
+        },
+        {
+          "path": "tools/verify_public_files.py",
+          "sha256": "8bdc4ce624bbd0799c4ba15141aec64d6267907b50a53da093934f5d88332a87"
+        }
+      ]
+    },
+    {
+      "name": "xiumi-typesetter",
+      "repository": "https://github.com/runzhengzhen/xiumi-typesetter",
+      "commit": "5fa83e0b9a7399b4acab56f66b2d24ca13eb2b82",
+      "license": "LicenseRef-Xiumi-Source-Visible-1.0",
+      "files": [
+        {
+          "path": ".github/workflows/test.yml",
+          "sha256": "2ee80c88ae3b043d677bc8dcb791600d50295f28c0192b015f0b207ee6e963fd"
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "30f2d671d58efd3be6e3e44253292c7ca4cf1037960b1f49f9ab80d09c29bc93"
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "994379d07cb7cd5287b9c163467182e569e11b00693a83c88098f2d8c641387b"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "cba53dac40ce94614a1bfe8b8e852b56eb359fd5c806a5a40bdddca8111c3bf1"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "dfabd0aa5b641185ffefbdb6caf035f8fcf6b03a1fd4d2956b9591519a03c3eb"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "837c56ecda2b474eb1a3616267f8a6f2212b0cbced381dc9bd96e738c4516e0a"
+        },
+        {
+          "path": "LICENSES/MIT-Legacy.txt",
+          "sha256": "237ed3fb2a432b38719bbbbbca70de0e014e8acf7cf84533562c1122e80a727f"
+        },
+        {
+          "path": "README.md",
+          "sha256": "40c65bf1c4b7031648cd62a50d23f9d74cfb75e593de51febf7576947cddc708"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "d5063bb9466627106f5b0f2d73867a012a919af7ae27dd31df7f2a139cb847b1"
+        },
+        {
+          "path": "docs/article-format.md",
+          "sha256": "7a075dff04e9a90d800b645db18f9af454b7ddc0635c4dc8e517e882a6b58580"
+        },
+        {
+          "path": "docs/image-tools.md",
+          "sha256": "bbbd8739904351bfb12a98967c91e9d638a8e94cafa385a2de08e973c619e832"
+        },
+        {
+          "path": "docs/mcp.md",
+          "sha256": "fa5d5b5974d91de225ad9b33dcdf93d1e2563f93b018281828afdf9c82cf31d6"
+        },
+        {
+          "path": "docs/photoshop-templates.md",
+          "sha256": "7e73a082b80413f72ae396be4f4bc90ee1c7d821507f654535ba9bd4cd036d27"
+        },
+        {
+          "path": "docs/privacy-and-license.md",
+          "sha256": "758cf1c437ebd17ff9e9e3bb212509beedd2bdd236cf8ce64c5c20b90431276c"
+        },
+        {
+          "path": "docs/standards.md",
+          "sha256": "b413b5df5f96043fe9dfa8cd8fff0fb3623af6f236bf1b97b9cc4d85f2af310a"
+        },
+        {
+          "path": "docs/workbench.png",
+          "sha256": "acec01642b068f7d0d3b008d770db2f784f0e86669eeee07cf7417523af5936f"
+        },
+        {
+          "path": "docs/workflow.md",
+          "sha256": "4e5524f34c279ddd186b6ccf44e17c2833f6f0b000d26327d19fed194fa77b70"
+        },
+        {
+          "path": "examples/article.md",
+          "sha256": "8c4762887ed19d2fa014b503e21622647437b2c7be74165bffc8360a8a2a7d7f"
+        },
+        {
+          "path": "examples/demo/article.json",
+          "sha256": "de4b45e93d2633f79ee0e4af8a9438b8f2aa69142f2b7a33a9ccc10af23697ef"
+        },
+        {
+          "path": "examples/demo/assets/reading-1.png",
+          "sha256": "85fcd9ce8103b7a6c3c6509a6645f1653966a6f6dfb68f4ea592a700133ffa39"
+        },
+        {
+          "path": "examples/demo/assets/reading-2.png",
+          "sha256": "12cd5becf1de8c558b6ea58324f27151a8c04eda385000975770579d4c753386"
+        },
+        {
+          "path": "integrations/mcp.example.json",
+          "sha256": "736cb758ce96747c2c5bbab7256a03ccb773f34aa998e269d5c3c92088afc86e"
+        },
+        {
+          "path": "integrations/photoshop/bridge.mjs",
+          "sha256": "13296a5c3005af7918b102206eaf1a9c365d11422ddb4f726236bed60856e9ee"
+        },
+        {
+          "path": "integrations/photoshop/mcp.example.json",
+          "sha256": "3891024d657b846df5acd533eb26032bc796a5b40d6c66721a3da8f57a0bb6a7"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "7877ff03372fc014eba76762b712db71750d7bc56411b38348933ad938901d76"
+        },
+        {
+          "path": "scripts/check_public_tree.py",
+          "sha256": "f1236946dc81c7c4ec5dbf205a4b4ae8ece39d947f7bff2a7c303900ebad6e5a"
+        },
+        {
+          "path": "scripts/demo.py",
+          "sha256": "773389c85c67ca1487c332f570388f7653ebfd685fdc02bf1ba8069a244b8150"
+        },
+        {
+          "path": "src/xiumi_typesetter/__init__.py",
+          "sha256": "bb979901d153e50cd0b23b4c4131b1875e6c25f3daedc354d1327fe627536299"
+        },
+        {
+          "path": "src/xiumi_typesetter/__main__.py",
+          "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+        },
+        {
+          "path": "src/xiumi_typesetter/cli.py",
+          "sha256": "05dc6ca1ed7b1ac9c1e5ea156282bda1e5048ab4f6a6b69de6c5aa76db9f808e"
+        },
+        {
+          "path": "src/xiumi_typesetter/core.py",
+          "sha256": "4b992084174251d351dd8da69f743e6ce1c6383ddb3e648baea9aea5d8a07bc8"
+        },
+        {
+          "path": "src/xiumi_typesetter/covers.py",
+          "sha256": "aa24d72aac5527d50553b74b2411c3d315343735391a5b854f35aa8a50a0bf87"
+        },
+        {
+          "path": "src/xiumi_typesetter/images/__init__.py",
+          "sha256": "ef9959a02f408ef02e647cfd7a5198d34aa74865fa3c814a2f0644036d57dab5"
+        },
+        {
+          "path": "src/xiumi_typesetter/images/editorial_cover.py",
+          "sha256": "47919371488a2b17253703598ba6051446b23a49a6adbe09bde0895c034aed57"
+        },
+        {
+          "path": "src/xiumi_typesetter/images/layered_psd.py",
+          "sha256": "fda8f298c7cecd4ef6b15d542c3764438b1eca5246adf2980cf6ac5f2f97241c"
+        },
+        {
+          "path": "src/xiumi_typesetter/images/paths.py",
+          "sha256": "207ef9ad298857e8033461bd9df0e17886c8ff93ae439746154741d7b13e9410"
+        },
+        {
+          "path": "src/xiumi_typesetter/images/photo_panels.py",
+          "sha256": "b183be2152fafdb394eb1186d174586ac2ee3f0c2d64cbaae245c23599bc3901"
+        },
+        {
+          "path": "src/xiumi_typesetter/images/photo_scrapbook.py",
+          "sha256": "d7f3fefeda5f9ea995409fe0d789b4feeb92c2342d553e9344ed2acad8a3b197"
+        },
+        {
+          "path": "src/xiumi_typesetter/mcp_server.py",
+          "sha256": "40298e9e015a53e698836e928b380cb4c4427f14da4479ee610afc63ae8ce61b"
+        },
+        {
+          "path": "src/xiumi_typesetter/server.py",
+          "sha256": "d87f81cf99eb1305f18791b3ed628c5def7e1be680caba210f96f0f0d269fa47"
+        },
+        {
+          "path": "src/xiumi_typesetter/skill/SKILL.md",
+          "sha256": "9686c27948f951f2a431c9930edd3c48fbfd19b252b45219e89cd9f89490dba9"
+        },
+        {
+          "path": "src/xiumi_typesetter/skill/references/images-and-versions.md",
+          "sha256": "5c158d9e3148eb61397b04fc27ea8b4d59ac17ed1b35f9f00f9af024af320e34"
+        },
+        {
+          "path": "src/xiumi_typesetter/skill/references/local-tools.md",
+          "sha256": "b7f9f6e766a23981bcdcff61fa135ff64758af99bcfd7f81771fa217f6825fe0"
+        },
+        {
+          "path": "src/xiumi_typesetter/skill/references/mcp.md",
+          "sha256": "b695bc977e80e5ff0bed5cf2055a63ecd9e1ed101554cc95e5a038fc5b120585"
+        },
+        {
+          "path": "src/xiumi_typesetter/skill/references/native-template.md",
+          "sha256": "c30da37b95a2ca282d310387cf54b45acbda0f2c08271e97c75d04c2a66c0c26"
+        },
+        {
+          "path": "src/xiumi_typesetter/skill/references/photoshop.md",
+          "sha256": "441a4567810efe1377e14bfc1f181572ee58f739e81281f83bd325374f6e0dc0"
+        },
+        {
+          "path": "src/xiumi_typesetter/themes/editorial.json",
+          "sha256": "9d9fccd6321a9b4bf826eac5e7c0723be28192c7bb4bf07d73dae381a703e441"
+        },
+        {
+          "path": "src/xiumi_typesetter/themes/warm.json",
+          "sha256": "146ad98bf05f571e3096380eb15a59d20241cf564ae37c18112349a268b37603"
+        },
+        {
+          "path": "src/xiumi_typesetter/themes/youth.json",
+          "sha256": "3645491096ec6f97050b128fbd500a041758ae2b8a055cdccbd2f727dd1de5d8"
+        },
+        {
+          "path": "src/xiumi_typesetter/web/app.js",
+          "sha256": "11b4c11c55732c32e7d08d212f5975ba87b61533e9670f7d67a85ab1a712ce29"
+        },
+        {
+          "path": "src/xiumi_typesetter/web/index.html",
+          "sha256": "96872883a931af279568b4034fa812ecbc24300ad0bc783dd1a41877d1395a94"
+        },
+        {
+          "path": "src/xiumi_typesetter/web/style.css",
+          "sha256": "85c743911c3b41166edaab8f8a69492921a543ec719d16d8cf412b5cb4da49ad"
+        },
+        {
+          "path": "templates/brief.md",
+          "sha256": "3bfd8da53a79a21d8d4621e03f09113b068e638d691cd03de710018b10f7f6aa"
+        },
+        {
+          "path": "templates/delivery.json",
+          "sha256": "7227e9abca10eeef074518cd6a1e3e2c45c2c77e8a834256f66333bc0189cab9"
+        },
+        {
+          "path": "templates/image-map.csv",
+          "sha256": "b0164cda013fb65f746093134702a806109a47849665e0b64bb91269e8aa0fb8"
+        },
+        {
+          "path": "templates/photoshop/README.md",
+          "sha256": "8b5afa15786ffd476b4efcb5141bec4b58c42887d3709a179b5ddf47bf462c74"
+        },
+        {
+          "path": "templates/photoshop/lower.json",
+          "sha256": "1aa318fd63b4bd4145a9ee21a20884dcd95f3322456765cd5df5cb1f61348884"
+        },
+        {
+          "path": "templates/photoshop/lower.jsx",
+          "sha256": "450346efd7078d0f4549b25787fc56ad0d14e87cdaeea878ccbd428070a55d2c"
+        },
+        {
+          "path": "templates/photoshop/manifest.json",
+          "sha256": "14ee8a62a737b7d57d4439de15fe363c7c54500b1a13ac01a6b7e5c4b4cf3090"
+        },
+        {
+          "path": "templates/photoshop/upper.json",
+          "sha256": "ca73e79205d7b3ce961fea9d9c855c5d25b3a49d48ab44fb826c010d6f11a707"
+        },
+        {
+          "path": "templates/photoshop/upper.jsx",
+          "sha256": "587a38c633547e07e9efdc7686ac60f43c643233823e6c2288747abf094c5074"
+        },
+        {
+          "path": "templates/photoshop/xiumi-cover-lower-preview.png",
+          "sha256": "18de6eb24b4581e5353eff5fd2ec2b9358906298c9ccaf0f7b0cc48098ec2810"
+        },
+        {
+          "path": "templates/photoshop/xiumi-cover-upper-preview.png",
+          "sha256": "6e2b125cc41a9e59b871e42b6cfdb6acc51959e036b8adc1f71f040b50dc423b"
+        },
+        {
+          "path": "templates/style-baseline.md",
+          "sha256": "15a7b3bded8494f02833ea7f0888f3383c9fc9e26257b620190d1ad532ca2394"
+        },
+        {
+          "path": "tests/test_mcp_and_covers.py",
+          "sha256": "5ced7718b62c8c9019e0b0b18c69e8bca25084313accd6f7f89e41d387adde48"
+        },
+        {
+          "path": "tests/test_typesetter.py",
+          "sha256": "bca497ea994265ea432fd1691618f97c9234f38e403e65b0ef0e3e98f50e6602"
+        }
+      ]
+    },
+    {
+      "name": "wechat-toolbox",
+      "repository": "https://github.com/runzhengzhen/wechat-toolbox",
+      "commit": "ce5ce7459aef98eac74623cfcc3debe95f4284fa",
+      "license": "MIT",
+      "files": [
+        {
+          "path": ".github/workflows/ci.yml",
+          "sha256": "5c2b6ad7204c4f1a80d11d1b1aeb5761b0ac5146e81ace8b5993235800c6be8b"
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "7567997f53a94f5c006ee3df159be0cb23a83fcf5b0e9de20a1cff37ad6b6c91"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "fe9c9235a0780f4ab234ff3367b039a799558d5003b29b2734fa7e7b909363f1"
+        },
+        {
+          "path": "PUBLIC_FILES.txt",
+          "sha256": "c5d27dd1d8cb2e687636adfc39958f7af113a8ab46752b62eb27b80c8a37d9e9"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ef32b62624eff5939440595dc10676d0ff239b76dc2c142fea2bb55d2c9dff39"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "a47d5a9bf3caf407bb7fe958c05698aa8b083f118aa71a46bc955c0fe9cd9fc3"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "ac3f90e5abb980fde3ccc88c1785200eea532621957275af9b1df42041d8d21a"
+        },
+        {
+          "path": "docs/accumulated-work.md",
+          "sha256": "2f4916374c2a5710eb5635e24db681b39d0609e37839b210de04ca38e1bbd057"
+        },
+        {
+          "path": "docs/editorial-assets.md",
+          "sha256": "da9e1c9f4268cee490af930bf4bda3b47f53694ccffe3be0654b97e402cbd8ad"
+        },
+        {
+          "path": "docs/editorial-workflow.md",
+          "sha256": "062f43dcd67da08f2452b821bdaefb98cd87dc88e7918d036e116d807c9bf51d"
+        },
+        {
+          "path": "docs/historical-methods.md",
+          "sha256": "df2c335076638dc7adf7618c3f06c1aed8fafc59080f2a6de97654f7baa28efc"
+        },
+        {
+          "path": "docs/media-and-reports.md",
+          "sha256": "45175cee52769864027b657e60449d39ebb682c9a8e4acf498aaf939fd79fe61"
+        },
+        {
+          "path": "docs/reconciliation.md",
+          "sha256": "1a76331f82820c7fe8f80b0e86c8824afc095bfe91476e9f641615a9266d1b70"
+        },
+        {
+          "path": "docs/source-coverage.md",
+          "sha256": "1d4ad562f552b72b63b59c087a8773e1c8f14cd43fb2f8a8255778f42450cb90"
+        },
+        {
+          "path": "docs/verification-status.md",
+          "sha256": "2515e97b3430810e70745a0a9cb3f115d536d8e42ba16566e1e774153b982da6"
+        },
+        {
+          "path": "examples/article.html",
+          "sha256": "6cf819ec2df331c846aa196f24d63e28c0cb7e5238a8210dcd332a1c661f94de"
+        },
+        {
+          "path": "examples/editorial/messages.json",
+          "sha256": "7d255d107007798b5e1b0866a79da830cf7c79ea0267cbf1d419e914ca3d2522"
+        },
+        {
+          "path": "examples/miniapp-catwhack/README.md",
+          "sha256": "1d5614c1e574700940734308badf05dd1d6500ee0aa996d062846b94585eecec"
+        },
+        {
+          "path": "examples/miniapp-catwhack/app.js",
+          "sha256": "d554e3eeff3dc742725b34200f51b326e9cb9c9c4c6edb40d7a56ed4c91ea7e9"
+        },
+        {
+          "path": "examples/miniapp-catwhack/app.json",
+          "sha256": "60c2ffa92d0a7fa7ff349765ef713ba3e4e2fddf8761ab3dfaac81811d2f6c34"
+        },
+        {
+          "path": "examples/miniapp-catwhack/app.wxss",
+          "sha256": "1585a32873d674b1ab942a136e203d85e2d3f14e72df259e65ea44de365da74b"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/game/game.js",
+          "sha256": "156dbef1441b1e9e5b6532369eaadc19cd7b6500b72a653e4617e09628b11350"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/game/game.json",
+          "sha256": "27041e9bbf576a46ddf154516f63f0cc101c2c02ce6853781fae61a52fc9cd16"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/game/game.wxml",
+          "sha256": "742a93f15bb290f4d853311db0f389120a41a1521172ec5634c278f7dee164af"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/game/game.wxss",
+          "sha256": "957a135a78d0875c7ab5c158c86d58fdf528e57f2e22855608964483042d60ef"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/index/index.js",
+          "sha256": "fe851360545767698bb19aaf46abce777407ee9c4b852756acfeb4350a2180d1"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/index/index.json",
+          "sha256": "ee29d7e47ea708cc023368fa9d84276ce47ea7ae8ec888d33f674227cd03a571"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/index/index.wxml",
+          "sha256": "03e096e9380fc2c6aecb2ffd5d52827632a5afdbeffb923d40e61a849218cecb"
+        },
+        {
+          "path": "examples/miniapp-catwhack/pages/index/index.wxss",
+          "sha256": "a3526dde25a8fac7a543a1acd74745ed0b17cd3aabb36df6d45c7c2d2b566865"
+        },
+        {
+          "path": "examples/miniapp-catwhack/project.config.json",
+          "sha256": "7fb60e48c258595741af2515c355a814ee5806792ae5b1e07732a85278905d0c"
+        },
+        {
+          "path": "examples/miniapp-catwhack/sitemap.json",
+          "sha256": "87d40ba0fff5fac0f775f7fb3923a4431ab59ab9649ae52347c1081d80ad90cf"
+        },
+        {
+          "path": "legacy/internships/extract_internships.py",
+          "sha256": "f16c85e1536d1c35c45022d0e870cc3ad952a3f16765cf3ad32dcb72d78d3ca7"
+        },
+        {
+          "path": "legacy/internships/package_internships.py",
+          "sha256": "072d8b5f4c9ed51386f674b794cfb22a914091db97e6cbdb39aced8c3f48c3f1"
+        },
+        {
+          "path": "legacy/internships/reader.py",
+          "sha256": "0c3de274a911e17b1c47bb428dfdfe4de88d9f1b7df608e2fce1e41982b0c9ff"
+        },
+        {
+          "path": "licenses/wechat-chatlog-export-mac.txt",
+          "sha256": "17ff0db8cc4f7daa5345925be2d9eb0cd0fcb823b34b30229bb556e868b07622"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "abe4a4f3f5c2564c7b09b77c1e17b760673556deefb2645b6fc18073ef361978"
+        },
+        {
+          "path": "skills/chat-wordcloud/SKILL.md",
+          "sha256": "87a893e02c3e4c6af8a77450dea1bc4bb8e0be7e61cf9560949d4df24099c58c"
+        },
+        {
+          "path": "skills/chat-wordcloud/agents/openai.yaml",
+          "sha256": "6317b4f9ea51bf0b1fb3b2f1a8eb1cdf1073e2ae9989c9fe64f7afd5a95435c1"
+        },
+        {
+          "path": "skills/chat-wordcloud/assets/dictionary.txt",
+          "sha256": "083245ea911e2308a37864848ed90451d6b99aa3e3b152aade9a293ab27a3962"
+        },
+        {
+          "path": "skills/chat-wordcloud/assets/stopwords.txt",
+          "sha256": "05031d5c755dc6f4c110492e052761876aee3f6f9ada21f58a3fe096f136cf29"
+        },
+        {
+          "path": "skills/chat-wordcloud/assets/style.json",
+          "sha256": "bae8b39667301ed2c126f470fdcce7e46ec3cc19c7d37e23b19b5163ba4d992a"
+        },
+        {
+          "path": "skills/chat-wordcloud/scripts/bootstrap.py",
+          "sha256": "1bf18f48b01472f4a8cac653ef338d9a79cf0a20e4858a23431b88917f79549a"
+        },
+        {
+          "path": "skills/chat-wordcloud/scripts/count_words.py",
+          "sha256": "da2c915e371535fc975a45b0770889140743ca6d5b2bc05127ab7189aca7207d"
+        },
+        {
+          "path": "skills/chat-wordcloud/scripts/render.py",
+          "sha256": "971bf2b8869a58d99c806d3efad1c174a223b78f6a68db9eca079e3aaba36f9d"
+        },
+        {
+          "path": "skills/wechat-local-reader/SKILL.md",
+          "sha256": "395f34b68dc4cbafe23a41192c018b0b38e09fd5620e2d8f1ea4cab364404f5c"
+        },
+        {
+          "path": "skills/wechat-local-reader/references/usage.md",
+          "sha256": "1e369a9b26973437dbcfdf9677fbf149cc53631dad140f4890d0479a7a9a1c93"
+        },
+        {
+          "path": "tests/test_article_evidence.py",
+          "sha256": "32ae86d605dd39be6de71a254aba2cb60dec31daa777c9e7ab518a17edf34995"
+        },
+        {
+          "path": "tests/test_asset_archive.py",
+          "sha256": "3c4a58b37c596a7e5834cabf840c816c1e2743b2bb946ca3f6aeb896caa51f1e"
+        },
+        {
+          "path": "tests/test_editorial.py",
+          "sha256": "729d13b9f74477f7f900858cc0a4079bdc98e0633b1b4b98c8acd2d2fb0560cb"
+        },
+        {
+          "path": "tests/test_expansion.py",
+          "sha256": "8ad600cf905e66d668f279cf8c2433914661ca94dd6c14c89d95cdbdcc8283a6"
+        },
+        {
+          "path": "tests/test_history_archives.py",
+          "sha256": "2456900cc71a9c51c23782573304fc5dc31db978ca5b9f504e828c11e84609de"
+        },
+        {
+          "path": "tests/test_miniapp.cjs",
+          "sha256": "b4da048bd4bca0700abb46a421f1e370f729a29241558d5f7cf0f383446e7c92"
+        },
+        {
+          "path": "tests/test_public_boundary.py",
+          "sha256": "96ce53f70efafe85585c966fa7b4c5d335ada776fdb1189ae40fc9315eb5a37b"
+        },
+        {
+          "path": "tests/test_raw_resources.py",
+          "sha256": "2c23d55459b7df3caa0a31d1ca1ea6c0779c9943ab7b2db6775da922ede597f1"
+        },
+        {
+          "path": "tests/test_reader.py",
+          "sha256": "df2edee2b773b2061a98b5db08eea633c5055fc6cf058bb5d0330c48d2139b55"
+        },
+        {
+          "path": "tests/test_tools.py",
+          "sha256": "940002f1a14083e16976f9e90f5fed03e8bf16e0ad3a95bf6ef0b50af1711af4"
+        },
+        {
+          "path": "tools/article_archive.py",
+          "sha256": "60de3048726649aed26f427aa09b41cf8b6f4d654d36a48eec6565f429fe5608"
+        },
+        {
+          "path": "tools/article_evidence.py",
+          "sha256": "b4c0a7846ed9a0ed58c4257631f16e15bda25604566f182c54237aad166d4bde"
+        },
+        {
+          "path": "tools/article_index.py",
+          "sha256": "22ca713227a6b69a8b4fd161a258ba900cf7fad907da91ccaa9f6bf5761ad4ab"
+        },
+        {
+          "path": "tools/chat_report.py",
+          "sha256": "58daababbc3d1faf95b35c817ea679ac1185734d9c68f123558430a51efa2761"
+        },
+        {
+          "path": "tools/chat_words.py",
+          "sha256": "2a8d9dfbe61b0bd5fb33435631eff7941fa4f200c2e555b22ccabbee55392c49"
+        },
+        {
+          "path": "tools/check_public_tree.py",
+          "sha256": "081e6e0f1268155fed932e5ac1060860d976d3e6f12242866f26205a5aaa7b59"
+        },
+        {
+          "path": "tools/collect_artifacts.py",
+          "sha256": "0121b15ebaf4966817214933b91e515ee871c9ab3d007003b34121f035d7d382"
+        },
+        {
+          "path": "tools/cutout.swift",
+          "sha256": "178c149b3dfb112fcbd444283ea3070285539ed92ab98711dc9258c396802bb9"
+        },
+        {
+          "path": "tools/decode_voice.py",
+          "sha256": "3c0ff16937256249b087b82c75a58518ff7f17f8a9306860455b18530c29ea21"
+        },
+        {
+          "path": "tools/editorial_cover.py",
+          "sha256": "7171d920d574862d477c65c3a572ae0f63b493f1aa27716d534b325ffdc5b70e"
+        },
+        {
+          "path": "tools/editorial_workspace.py",
+          "sha256": "dcfc75f3c0c53c4222cd34ca55daadc5cb853bc3c861e9642d30494d56219712"
+        },
+        {
+          "path": "tools/export_chat.py",
+          "sha256": "2e0005e733d8e7fc9b0420a3ab0aa6dd63102c93fdd134fa938e5a21fb945aaf"
+        },
+        {
+          "path": "tools/export_raw.py",
+          "sha256": "3c3fe1c50b05532baa90a89cbc7de6d7c820d71f886a9f8ea5a679406f74c6b9"
+        },
+        {
+          "path": "tools/extract_links.py",
+          "sha256": "33ba98b02a178766e684c23d45813e3f149ee433c2dc36fe1f1a75d46b712104"
+        },
+        {
+          "path": "tools/layered_psd.py",
+          "sha256": "35a7fb6f555b411f30c863a61bc9214e7be98fad1a3544307592f21fe6037864"
+        },
+        {
+          "path": "tools/make_qr.swift",
+          "sha256": "18da31d01d42823c1d5bf3b606b1bc3cbfc65562aa0f22f47816ea2e2d98edb6"
+        },
+        {
+          "path": "tools/media_images.py",
+          "sha256": "ee4effb07b8142bb7a4cd699f74b48897791cfc9031d2a2be9da26b6864579e4"
+        },
+        {
+          "path": "tools/media_resources.py",
+          "sha256": "6188a0f71285cc7dc336196c42d8c01a4cabc1e3195bd1f2c71a83910e718f8a"
+        },
+        {
+          "path": "tools/normalize.py",
+          "sha256": "070cc69d68754e7333586f7b6022c38fe392ed7d230c7e1da4430b03f4e78db1"
+        },
+        {
+          "path": "tools/ocr.swift",
+          "sha256": "3b3479ced7388ae1d6501a6ff2dc19d1aeae46d1ccc74af8919be0540b2d270d"
+        },
+        {
+          "path": "tools/photo_panels.py",
+          "sha256": "f2dcca0e49a87ff98c58b1b657a72b2c69cfd11e9558ccbf553dfefbf2cb0ad6"
+        },
+        {
+          "path": "tools/photo_scrapbook.py",
+          "sha256": "d96310a9a4dc46931aa3fa3159c556834b69e57e3a994ba9dae9c8fab87a5d5c"
+        },
+        {
+          "path": "tools/read_forwarded.py",
+          "sha256": "6221bae55dd0213ec88a0e61298a5baedd85aedcc308597e17712d151ef0633d"
+        },
+        {
+          "path": "tools/recover_text_frames.py",
+          "sha256": "a8f501103627a545906dc0a552997f6f90d9bc1ca11ed888f983173658123df9"
+        },
+        {
+          "path": "tools/speech_capabilities.swift",
+          "sha256": "8367ea9ab44e5a5a8ac4e2807790ed8ad8022e95d812bf3956279b8a6a2f4ba6"
+        },
+        {
+          "path": "tools/transcribe_audio.py",
+          "sha256": "b87585206961150054f4deca8ac8658a9f46a1770652993435ee8fb2ce23dd79"
+        },
+        {
+          "path": "tools/wordcloud_portrait.py",
+          "sha256": "82e063176d24478d8adbe599fdd6d5341e79e2ca5eb8660495c523b571b883f8"
+        },
+        {
+          "path": "tools/wordcloud_square.py",
+          "sha256": "959039bceca55be6670d9a04c22d052abd10fef08d4a7001a0bf586e9b4971b9"
+        },
+        {
+          "path": "wechat_local_reader/__init__.py",
+          "sha256": "6a1aa375b177eae442856e6fbf30f0b73d4ef694aab5bcec5b6b46a0bcbbae68"
+        },
+        {
+          "path": "wechat_local_reader/__main__.py",
+          "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+        },
+        {
+          "path": "wechat_local_reader/cli.py",
+          "sha256": "64f3ee08162dbd9b7c1bc2b413d2e95a3b68488685a49cf60674b7d6d42cef39"
+        },
+        {
+          "path": "wechat_local_reader/config.py",
+          "sha256": "b838e6b4d63684cdd7d7cd2dfd4fb3aa8eeb77a142703e8cdf7bfb877443be7b"
+        },
+        {
+          "path": "wechat_local_reader/core.py",
+          "sha256": "02577c2570e29f1d20253b80b68bc8a3cf4e742839bdde70598181db83351183"
+        },
+        {
+          "path": "wechat_local_reader/mcp_server.py",
+          "sha256": "6ba981dde3505ee20940736c709d12767e675be115e217e52d714da40c4be35c"
+        },
+        {
+          "path": "wechat_local_reader/store.py",
+          "sha256": "56131319a156431057ce287fbe7dc40343655514f15bdf9f86b47a102eb2e849"
+        }
+      ]
+    }
+  ]
+}

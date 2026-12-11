@@ -7,3 +7,4 @@
 - 保留输入；改写操作写入新路径。抓取只处理用户提供的 URL，不自动发现或登录。
 - 修改行为后运行相关测试；发布前更新 docs/public-files.json 并运行 tools/check_release.py。
 - 不发送消息或邮件，不删除原始资料。
+- 新增原创集成采用个人非商业源码可见许可；商用和再分发需授权。保留 v0.1.0 MIT 和每个组件的独立许可，不把父项目限制反向套给 MIT 材料。随包保留 LICENSES 与 THIRD_PARTY_NOTICES.md。
