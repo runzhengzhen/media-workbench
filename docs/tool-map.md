@@ -8,6 +8,6 @@
 | 证据卡、研究资料、引用与 Word 脚注 | [social-science-autoresearch](https://github.com/runzhengzhen/social-science-autoresearch) | 部分功能已公开；未把全部研究档案收入本项目 |
 | 政策材料检索与实体关系 | [PolicyGraphRAG](https://github.com/runzhengzhen/PolicyGraphRAG) | 检索与共现结果必须回原文核实 |
 | 本地微信资料读取与导出 | [wechat-toolbox](https://github.com/runzhengzhen/wechat-toolbox) | 只读本地资料；聊天及附件不随方法公开 |
-| 网页排版 | [xiumi-typesetter](https://github.com/runzhengzhen/xiumi-typesetter) | 当前为限制使用的源码可见项目，须查它自己的许可，不能按本仓库 MIT 使用 |
+| 网页排版 | [xiumi-typesetter](https://github.com/runzhengzhen/xiumi-typesetter) | 当前作者原创部分统一允许个人非商业使用；商用和再分发需授权 |
 
 本项目不恢复已经撤回的仓库历史，不变更其他项目许可证，也不公开私有内容库。

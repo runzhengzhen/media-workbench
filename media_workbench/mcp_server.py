@@ -44,7 +44,7 @@ def response(project,request):
         method=request.get('method')
         if method=='initialize':
             result={'protocolVersion':'2024-11-05','capabilities':{'tools':{}},
-                    'serverInfo':{'name':'public-account-media-workbench','version':'0.2.0'}}
+                    'serverInfo':{'name':'public-account-media-workbench','version':'0.3.0'}}
         elif method=='ping':result={}
         elif method=='tools/list':result={'tools':tools()}
         elif method=='tools/call':

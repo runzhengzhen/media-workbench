@@ -1,13 +1,13 @@
-Media Workbench Personal Noncommercial License 1.0
-SPDX-License-Identifier: LicenseRef-Media-Workbench-Personal-Noncommercial-1.0
+Runzhengzhen Personal Noncommercial License 1.0
+SPDX-License-Identifier: LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0
 
 Copyright (c) 2026 runzhengzhen. All rights reserved except as granted below.
 
 1. Scope
-This license applies to original Media Workbench material first added after
-v0.1.0 and to later original additions to earlier files (the "Materials").
-Earlier material and separately licensed components retain their own licenses;
-see section 5, LICENSES/legacy-v0.1.0.json and THIRD_PARTY_NOTICES.md.
+This license applies to all material owned by runzhengzhen in this distribution,
+including its original code, documentation, examples and templates (the
+"Materials"). Third-party material is identified in the accompanying notices
+and is governed by its own license.
 
 2. Personal noncommercial permission
 You may download, inspect, run, privately copy and privately modify the
@@ -33,14 +33,11 @@ including GitHub's rights to display the public repository and users' rights
 to view and fork it through GitHub. Those rights do not grant other uses.
 Public source availability does not make this license an open-source license.
 
-5. Existing rights and components
-This license does not revoke, narrow or replace any earlier MIT grant or other
-separate permission. All material released in Media Workbench v0.1.0 remains
-available under its original MIT license. Unchanged copies and original parts
-of modified files retain that grant. New original additions follow this license.
-The pinned subprojects and dependencies retain their original licenses. The
-supplementary Xiumi permission in THIRD_PARTY_NOTICES.md applies only to code
-owned by runzhengzhen and does not change any third party's rights.
+5. Independent rights
+This license does not revoke rights already granted under a prior license or
+separate written agreement. It does not impose additional restrictions on
+third-party material distributed under its own license; the applicable notices
+and permissions must be retained. See the accompanying third-party notices.
 
 6. Content and reserved rights
 You retain your rights in your inputs and outputs. This license does not claim

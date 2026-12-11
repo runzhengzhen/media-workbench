@@ -3,8 +3,8 @@
     {
       "name": "nuclear-record",
       "repository": "https://github.com/runzhengzhen/nuclear-record",
-      "commit": "c4facd81a972e0ddc26b8a36b6ae022417040d1c",
-      "license": "MIT",
+      "commit": "59272061d5d02d3ddaa9c12a5776b5995674aec6",
+      "license": "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0",
       "files": [
         {
           "path": ".gitignore",
@@ -20,15 +20,15 @@
         },
         {
           "path": "LICENSE",
-          "sha256": "a709b52ced0a8d105ef0149fab63450aa7bdd271cb3736f31f507bdf6ada22e1"
+          "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
         },
         {
           "path": "NOTICE",
-          "sha256": "6f2ff3c8377ab3ce5d00234d96f1b40c710bc86d00b747ac9f10158e01f61304"
+          "sha256": "f7c6d86b81aa0930ecf15bac30995fb2e13c7e727007a9b31e169b337b8324ba"
         },
         {
           "path": "README.md",
-          "sha256": "f11a29914dc657bbade26e6af47d668a8c2bdf2d69f782f66f95e1d2390df597"
+          "sha256": "7815d6922d710efbe7e65bc3129426ecef64280b33d8b963fb14cf2e7f5d15c5"
         },
         {
           "path": "TOOLING.md",
@@ -68,7 +68,7 @@
         },
         {
           "path": "docs/public-files.json",
-          "sha256": "480c0fe60555c0cf732724c1471d0f3fd575690acb99cd08bb4b6e46c240dfd2"
+          "sha256": "71fc5b5dfd39bf8adf4379f2fe34f4cd9233fb293fcc9a85230209d0298a874f"
         },
         {
           "path": "docs/publication-scope.md",
@@ -176,7 +176,7 @@
         },
         {
           "path": "nuclear_record/__init__.py",
-          "sha256": "17513597b05baf81ab29a0a580b8cac9971a2551a6d516eed3c3be02767dcc07"
+          "sha256": "d6885baf6f5f28c7f42473f00948bca7110b90d91ec59f1d393ecdf3e614f48e"
         },
         {
           "path": "nuclear_record/cli.py",
@@ -527,8 +527,8 @@
     {
       "name": "xiumi-typesetter",
       "repository": "https://github.com/runzhengzhen/xiumi-typesetter",
-      "commit": "5fa83e0b9a7399b4acab56f66b2d24ca13eb2b82",
-      "license": "LicenseRef-Xiumi-Source-Visible-1.0",
+      "commit": "55097ffe6dda1db4faea44cdc47cb6221d56b953",
+      "license": "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0",
       "files": [
         {
           "path": ".github/workflows/test.yml",
@@ -540,7 +540,7 @@
         },
         {
           "path": "AGENTS.md",
-          "sha256": "994379d07cb7cd5287b9c163467182e569e11b00693a83c88098f2d8c641387b"
+          "sha256": "76772bbabf39370c78ecf8a4b78b25c7e573f1b48a123f31cacd238ea400add1"
         },
         {
           "path": "CHANGELOG.md",
@@ -548,23 +548,19 @@
         },
         {
           "path": "CONTRIBUTING.md",
-          "sha256": "dfabd0aa5b641185ffefbdb6caf035f8fcf6b03a1fd4d2956b9591519a03c3eb"
+          "sha256": "eaf9b11410af24694ffa7d60e9368df8bba6f5430a67c267b2f4950a1ff98110"
         },
         {
           "path": "LICENSE",
-          "sha256": "837c56ecda2b474eb1a3616267f8a6f2212b0cbced381dc9bd96e738c4516e0a"
-        },
-        {
-          "path": "LICENSES/MIT-Legacy.txt",
-          "sha256": "237ed3fb2a432b38719bbbbbca70de0e014e8acf7cf84533562c1122e80a727f"
+          "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
         },
         {
           "path": "README.md",
-          "sha256": "40c65bf1c4b7031648cd62a50d23f9d74cfb75e593de51febf7576947cddc708"
+          "sha256": "fac7fbf4aa064f0cf167774b0d877b1172e25c4805f3dfc41104490f12027c54"
         },
         {
           "path": "THIRD_PARTY_NOTICES.md",
-          "sha256": "d5063bb9466627106f5b0f2d73867a012a919af7ae27dd31df7f2a139cb847b1"
+          "sha256": "b8f7030a4be5093db01a151324665eb47f5bba7661f66b760d704c8ff8f341f6"
         },
         {
           "path": "docs/article-format.md",
@@ -584,7 +580,7 @@
         },
         {
           "path": "docs/privacy-and-license.md",
-          "sha256": "758cf1c437ebd17ff9e9e3bb212509beedd2bdd236cf8ce64c5c20b90431276c"
+          "sha256": "edf9ee50c949020957c3a28de70cd1e1df804f03aca7e07dbd3fef38a1c01782"
         },
         {
           "path": "docs/standards.md",
@@ -628,11 +624,11 @@
         },
         {
           "path": "pyproject.toml",
-          "sha256": "7877ff03372fc014eba76762b712db71750d7bc56411b38348933ad938901d76"
+          "sha256": "5048d364e5d88c56b5e4fd58f277882422b6892a5b90d767c4843d7de52b798c"
         },
         {
           "path": "scripts/check_public_tree.py",
-          "sha256": "f1236946dc81c7c4ec5dbf205a4b4ae8ece39d947f7bff2a7c303900ebad6e5a"
+          "sha256": "7360faa95519c371fd2930c451bb487bb9885a3e44e7acdd921a862972a22258"
         },
         {
           "path": "scripts/demo.py",
@@ -640,7 +636,7 @@
         },
         {
           "path": "src/xiumi_typesetter/__init__.py",
-          "sha256": "bb979901d153e50cd0b23b4c4131b1875e6c25f3daedc354d1327fe627536299"
+          "sha256": "ac35cbaf212a6ca47f2c49642a6ca1458ff071bd05ef9a2fccbac4a73e1b21f0"
         },
         {
           "path": "src/xiumi_typesetter/__main__.py",
@@ -764,7 +760,7 @@
         },
         {
           "path": "templates/photoshop/manifest.json",
-          "sha256": "14ee8a62a737b7d57d4439de15fe363c7c54500b1a13ac01a6b7e5c4b4cf3090"
+          "sha256": "ae16d048b0c72299d98fc44c5f9de93c70a07fc376998ce2ff65afdf807f47ba"
         },
         {
           "path": "templates/photoshop/upper.json",
@@ -799,8 +795,8 @@
     {
       "name": "wechat-toolbox",
       "repository": "https://github.com/runzhengzhen/wechat-toolbox",
-      "commit": "ce5ce7459aef98eac74623cfcc3debe95f4284fa",
-      "license": "MIT",
+      "commit": "1424a458c8f6347c80c58f6feb12a295839b9558",
+      "license": "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0",
       "files": [
         {
           "path": ".github/workflows/ci.yml",
@@ -808,19 +804,19 @@
         },
         {
           "path": ".gitignore",
-          "sha256": "7567997f53a94f5c006ee3df159be0cb23a83fcf5b0e9de20a1cff37ad6b6c91"
+          "sha256": "00698c9241ffa3851bf5f67c44543a69d185ff03df0dc51b3ccf85a301dd321e"
         },
         {
           "path": "LICENSE",
-          "sha256": "fe9c9235a0780f4ab234ff3367b039a799558d5003b29b2734fa7e7b909363f1"
+          "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
         },
         {
           "path": "PUBLIC_FILES.txt",
-          "sha256": "c5d27dd1d8cb2e687636adfc39958f7af113a8ab46752b62eb27b80c8a37d9e9"
+          "sha256": "1a6061a9d1e079688486ae620ad9d107e32b687e215e4a774ff070215ebf3f51"
         },
         {
           "path": "README.md",
-          "sha256": "ef32b62624eff5939440595dc10676d0ff239b76dc2c142fea2bb55d2c9dff39"
+          "sha256": "9b0fea8e84e97d187562d2db6813adbd17048a76e97c3d5502401c49ed432b44"
         },
         {
           "path": "SECURITY.md",
@@ -828,7 +824,7 @@
         },
         {
           "path": "THIRD_PARTY_NOTICES.md",
-          "sha256": "ac3f90e5abb980fde3ccc88c1785200eea532621957275af9b1df42041d8d21a"
+          "sha256": "67ed6d82f79c2442326395d0cbedabb1f0225059e6d7f96b462a582fa9fd5082"
         },
         {
           "path": "docs/accumulated-work.md",
@@ -943,8 +939,12 @@
           "sha256": "17ff0db8cc4f7daa5345925be2d9eb0cd0fcb823b34b30229bb556e868b07622"
         },
         {
+          "path": "licenses/wechat-local-reader.txt",
+          "sha256": "fe9c9235a0780f4ab234ff3367b039a799558d5003b29b2734fa7e7b909363f1"
+        },
+        {
           "path": "pyproject.toml",
-          "sha256": "abe4a4f3f5c2564c7b09b77c1e17b760673556deefb2645b6fc18073ef361978"
+          "sha256": "24fb068df70fd038e393b3839ee788206ff97fa5a04432d05e3b5952f64c1d8c"
         },
         {
           "path": "skills/chat-wordcloud/SKILL.md",
@@ -1139,6 +1139,10 @@
           "sha256": "959039bceca55be6670d9a04c22d052abd10fef08d4a7001a0bf586e9b4971b9"
         },
         {
+          "path": "wechat_local_reader/LICENSE",
+          "sha256": "fe9c9235a0780f4ab234ff3367b039a799558d5003b29b2734fa7e7b909363f1"
+        },
+        {
           "path": "wechat_local_reader/__init__.py",
           "sha256": "6a1aa375b177eae442856e6fbf30f0b73d4ef694aab5bcec5b6b46a0bcbbae68"
         },
@@ -1166,6 +1170,10 @@
           "path": "wechat_local_reader/store.py",
           "sha256": "56131319a156431057ce287fbe7dc40343655514f15bdf9f86b47a102eb2e849"
         }
+      ],
+      "third_party_licenses": [
+        "licenses/wechat-local-reader.txt",
+        "licenses/wechat-chatlog-export-mac.txt"
       ]
     }
   ]

@@ -4,11 +4,11 @@ build-backend = "hatchling.build"
 
 [project]
 name = "media-practice-workbench"
-version = "0.2.0"
+version = "0.3.0"
 description = "Integrated local workbench for WeChat public-account production"
 requires-python = ">=3.10"
-license = "LicenseRef-Media-Workbench-Personal-Noncommercial-1.0"
-license-files = ["LICENSE", "LICENSES/*", "THIRD_PARTY_NOTICES.md"]
+license = "LicenseRef-Runzhengzhen-Personal-Noncommercial-1.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 authors = [{name = "runzhengzhen"}]
 readme = "README.md"
 dependencies = ["Pillow>=10.4", "lxml>=5.3"]
@@ -29,4 +29,4 @@ packages = ["media_workbench"]
 exclude = ["**/.git", "**/__pycache__", "**/*.pyc"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/media_workbench", "/projects", "/modules", "/docs", "/examples", "/tests", "/tools", "/LICENSES", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/AGENTS.md", "/pyproject.toml", "/uv.lock", "/.gitmodules", "/.github", "/.gitignore"]
+include = ["/media_workbench", "/projects", "/modules", "/docs", "/examples", "/tests", "/tools", "/LICENSE", "/THIRD_PARTY_NOTICES.md", "/README.md", "/AGENTS.md", "/pyproject.toml", "/uv.lock", "/.gitmodules", "/.github", "/.gitignore"]

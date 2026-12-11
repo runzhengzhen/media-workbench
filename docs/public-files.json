@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "files": [
     {
       "path": ".github/workflows/tests.yml",
@@ -15,27 +15,19 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "7b28bc8e89cc2a4ee362f33d714b6f824943ed56a42892b5d8c8283b0ef53c4a"
+      "sha256": "9432acffbcf93b0a440a4c921de08a0a7708a45216e7c84e16082e131aa705db"
     },
     {
       "path": "LICENSE",
-      "sha256": "c03c0e84f77cb9da69cf5971bfee195bad335f61b16ce77d205600111a9aecf8"
-    },
-    {
-      "path": "LICENSES/MIT-v0.1.0.txt",
-      "sha256": "a50b1a0fc4ff8048c468f4e7e4e6012fad8d8de8b46aa70af959d72644ca6753"
-    },
-    {
-      "path": "LICENSES/legacy-v0.1.0.json",
-      "sha256": "aa9f11594c465d3fe4f540c12eafc0c5661e37f66bd6689dfef8ef69332e8537"
+      "sha256": "c9ca92b59e7420088b56013bf1a8953bcc76ce68dcad6bc58f99bdbeb1a01216"
     },
     {
       "path": "README.md",
-      "sha256": "a3932c941013a6dbeae79f8efefb6e63d9df5be32de2601b4cd2f28d2754e9ae"
+      "sha256": "8e9b7a16fed78c68924d14c8225b568bdbba1a3776345f7f4e81407011ca34cf"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "161fd2157532a1e50fed42d211e4c05c01deca5919b32bfe06b62260a9450172"
+      "sha256": "03226478651dab80c7e48ef5b0657ab8562f81ba1e30fbc683d56b627593d3d4"
     },
     {
       "path": "docs/architecture.md",
@@ -59,7 +51,7 @@
     },
     {
       "path": "docs/licensing.md",
-      "sha256": "b4392933435e352f8fc92160bb9e31c0479a5dd99aa398bc9726cda4ecd94fc9"
+      "sha256": "61396e9fd91c4da20818fd67b9cfc940d40888d38038481d1e3baf0ee7ab78f1"
     },
     {
       "path": "docs/provenance.json",
@@ -71,11 +63,11 @@
     },
     {
       "path": "docs/tool-map.md",
-      "sha256": "37b76480d7d6a733d0db03c78ccf7614f4d71dc4fb1370e97609f64b07cb3a7e"
+      "sha256": "d68761997c348e061041a9be6f4d90e6d5501af5df9ea7275449ecea8a6bb69d"
     },
     {
       "path": "docs/verification.md",
-      "sha256": "ea319505989446ad432e15ef137bd7496f7e7e21bc0442131c833e999b049f17"
+      "sha256": "1fe813577fc342da9eb1160c5d52b838818a14e3b43367bc0af7b63e56d8b57a"
     },
     {
       "path": "examples/audit-rules.json",
@@ -95,7 +87,7 @@
     },
     {
       "path": "media_workbench/__init__.py",
-      "sha256": "3aee4716eca3628587c5d6f0635133eea98fd53270e43803711b6d0750de1919"
+      "sha256": "605b7357d5ccb98386b991a4d91e8e0b1888010570c5cbbbf34160da36f90151"
     },
     {
       "path": "media_workbench/__main__.py",
@@ -111,7 +103,7 @@
     },
     {
       "path": "media_workbench/mcp_server.py",
-      "sha256": "35100fa2c92bec2560311f3f76b17fbf547df5339a0bb4a483e8dafcd32d85e1"
+      "sha256": "cdb0360bdf51bce1f33c29306d87115a54843667f1596c149795cbf89cbeac09"
     },
     {
       "path": "media_workbench/operations.py",
@@ -179,15 +171,15 @@
     },
     {
       "path": "projects/components.lock.json",
-      "sha256": "d7d1dd11db6bba0c0bdab91b2514ddf307a543081eeea1335d00f9dd080163fb"
+      "sha256": "3dbeb13aad6bd6eb3378b8487de6f2877bbbda637d6cf854cc540d05d8a30f94"
     },
     {
       "path": "pyproject.toml",
-      "sha256": "0d4faa00d05f9ea30312b84e61ccac2f14786b23706073386da2d67d432c3a08"
+      "sha256": "e071121cf9fa3f4d466dc413575a6f78dd73e7d3db9686490834688534c34633"
     },
     {
       "path": "tests/test_integration.py",
-      "sha256": "de327a95509f8f974446042532355465caa885df6cc739677fec7ce8ae8bd10e"
+      "sha256": "1203a79be6c55e2415e20bdb4b10123c475ed7e205391f0b7659dfb54315e4a2"
     },
     {
       "path": "tests/test_local_server.py",
@@ -203,7 +195,7 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "355c4bb701a6d5a390ca4f27b8be7fdd7b5a4eb52e5d48e0af96164625517df0"
+      "sha256": "c30fd0afbfd793e4304478a2e23082da655b58e133ee921a5ad10492cce4113c"
     }
   ]
 }
