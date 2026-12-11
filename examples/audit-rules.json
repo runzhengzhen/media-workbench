@@ -1,0 +1,8 @@
+{
+  "counts": {"external_hyperlinks": 1, "drawings": 1, "alt_texts": 1, "floating_images": 0},
+  "required_text": ["虚构示例", "Source"],
+  "required_urls": ["https://example.org/report"],
+  "require_alt_text": true,
+  "max_image_ratio_error": 0.01,
+  "equal_style_counts": [["ChineseBody", "EnglishBody"]]
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "media-practice-workbench"
+version = "0.1.0"
+description = "Source-grounded tools from real reporting, editing and publication workflows"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "runzhengzhen"}]
+readme = "README.md"
+dependencies = ["Pillow>=10.4", "lxml>=5.3"]
+
+[project.scripts]
+media-workbench = "media_workbench.cli:main"
+
+[project.urls]
+Repository = "https://github.com/runzhengzhen/media-workbench"
+
+[tool.hatch.build.targets.wheel]
+packages = ["media_workbench"]

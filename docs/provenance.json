@@ -1,0 +1,83 @@
+{
+  "review_date": "2026-12-11",
+  "scope": "Selected existing editorial tools and recorded methods; not all local source files",
+  "sources": [
+    {
+      "id": "E01",
+      "kind": "document structure",
+      "sha256": "bcb725058b5c0d2125ef64a9c2f6c54ccb1e506c9b10cd3e684acc6ff50adeb5",
+      "target": "documents.audit_document",
+      "adaptation": "结构计数、链接关系、占位、替代文字、页面与表格宽度。固定31条、具体正文和日期不带出。"
+    },
+    {
+      "id": "E02",
+      "kind": "bilingual and image review",
+      "sha256": "d950f2e9cfabbc3448e6cf28215d6f49c5b778f84351f30701a778e7f6075806",
+      "target": "documents.audit_document",
+      "adaptation": "双语样式计数、图片宽高比、来源域名检查。具体案例和生成器依赖不带出。"
+    },
+    {
+      "id": "E03",
+      "kind": "revision inspection",
+      "sha256": "36ed8cc8d990dd6de8461d35291cd3f2a5fac62d4763820e20bacf026510bee1",
+      "target": "documents.inspect_document",
+      "adaptation": "段落样式、链接、字段和修订文本。固定输入改为显式参数。"
+    },
+    {
+      "id": "E04",
+      "kind": "font repair",
+      "sha256": "3d37a2413e6befaa8c6cbc3ff81aee3c6eaa6406c24f1c2a4756f69820179008",
+      "target": "documents.normalize_fonts",
+      "adaptation": "已有rPr字体替换。改为另存新文件，保留命名空间，字体由调用者指定。"
+    },
+    {
+      "id": "E05",
+      "kind": "source entry extraction",
+      "sha256": "f4a4bcc79b87862bd53c86cb8051820177ee68f2064de8ad6f49fd499f0a1b2e",
+      "target": "documents.extract_entries",
+      "adaptation": "五段式来源条目。去掉31条常量；数量可指定，残缺条目报错。"
+    },
+    {
+      "id": "E06",
+      "kind": "style and source review",
+      "sha256": "187ccf724e704266448733f3b39ec18d10825e5f838742aef2945385d6b69af1",
+      "target": "documents.audit_document",
+      "adaptation": "样式属性、来源URL、图像检查。去掉机构配色、真实案例及已被修订的统一裁切要求。"
+    },
+    {
+      "id": "E07",
+      "kind": "page/image provenance",
+      "sha256": "2a35d5fa293f7ece3eada9eef9e57d6ad9cbdba3c43d5cb8a9551f84acdbbf4c",
+      "target": "pages.PageParser / pages.extract_page",
+      "adaptation": "页面meta、图片候选、canonical和来源哈希。移除固定案例清单与30张上限。"
+    },
+    {
+      "id": "E08",
+      "kind": "preservation checks",
+      "sha256": "658c4bcadb8ebd7c49b5b5c9fcba993df1ee8ffaaa290d606fcf15a9f7af606a",
+      "target": "documents.compare_packages / documents.audit_document",
+      "adaptation": "非目标包部件哈希、样式数量和链接检查。移除真实词句；不移植针对特定字体的等价判定。"
+    },
+    {
+      "id": "E09",
+      "kind": "explicit source snapshots",
+      "sha256": "3eeb43c177ce3c60b18e44b2a88148184bbadfacfcb5d8f951d21191326958a3",
+      "target": "pages.collect_pages / pages.parse_page",
+      "adaptation": "显式URL、快照、页面元数据、正文容器和失败记录。取消固定索引选择；不从真实URL清单采集。"
+    },
+    {
+      "id": "M01",
+      "kind": "editorial practice",
+      "sha256": "1278c45152b3742f538b13374c2686c8be8cd45568ba4f9f326fffb6b809182d",
+      "target": "docs/editorial-practice.md",
+      "adaptation": "仅重述通用核验与编辑方法。不复制机构工作指南、固定栏目规格、品牌或模板。"
+    },
+    {
+      "id": "M02",
+      "kind": "reporting decisions",
+      "sha256": "e7bbcfaf8e0be10f53bde70408ea9b4f1203da1ad27bad303a725057c2c01461",
+      "target": "docs/editorial-practice.md",
+      "adaptation": "仅提炼时间/机制组织、诉讼限定语和原图溯源。去掉真实案例数量和专题记忆。"
+    }
+  ]
+}
