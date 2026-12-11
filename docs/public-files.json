@@ -59,7 +59,7 @@
     },
     {
       "path": "docs/provenance.md",
-      "sha256": "66c8592fb62916ef6656f8264cdbed5fad6f1a9e7f76d82e709abb3f460627c7"
+      "sha256": "71e80ba09bee1d7c906dce84ba5a13d0ee6256eb364813395571fd4771e29c0b"
     },
     {
       "path": "docs/repositories.md",
@@ -143,11 +143,11 @@
     },
     {
       "path": "media_workbench/skill/SKILL.md",
-      "sha256": "8bd5d1a2d8723d2c575009d614c2d95b16888b33211e3e7498e34446c26b4484"
+      "sha256": "8507506624093337bbee5f6f93116042a0216dc4fbf7ab9bc4f63f848d6128f4"
     },
     {
       "path": "media_workbench/skill/references/adobe.md",
-      "sha256": "a9969f507de3bfcc6bbf7606dafa469cdbeb364b33719255be1d3280176d5947"
+      "sha256": "f33eaf235973aaed99df240c19a3fb850913a6e558afe1abe1d8faf527e28d60"
     },
     {
       "path": "media_workbench/skill/references/feedback.md",
@@ -160,6 +160,10 @@
     {
       "path": "media_workbench/skill/references/research-and-assets.md",
       "sha256": "42a730b49acc8ccaab1d3241ad92a7f0000a084009dcebe0a8835a97266dff45"
+    },
+    {
+      "path": "media_workbench/skill/references/visual-series.md",
+      "sha256": "02e1377230902a32d5eab329bac4fdf6e8e9c572ccbad272505d52a2e9807b18"
     },
     {
       "path": "media_workbench/web/app.js",
@@ -175,7 +179,7 @@
     },
     {
       "path": "modules/cover/README.md",
-      "sha256": "4b30eaadca38cda3dbaf2e34bae51e0a37306387836b9751f7e22bd040b636a0"
+      "sha256": "8ed9aeb5621faa8dd16a70bc7e4551abbb8ec4e3c34fd00212c6223f245fac52"
     },
     {
       "path": "modules/delivery/README.md",

@@ -6,6 +6,10 @@
 
 本地 [秀米子项目](../../projects/xiumi-typesetter)、[核真录子项目](../../projects/nuclear-record)；详细 [Adobe 方法](../../media_workbench/skill/references/adobe.md)。
 
+## 按公众号风格成套设计
+
+头图、正文底图、图组和排版沿用同一配色、字体层级与装饰语言，按各自用途构图并对应使用。宣传时以实际视觉样例展示风格和成套效果，精简文案。需要插画或纹理时，可按 [整套视觉与素材生成方法](../../media_workbench/skill/references/visual-series.md) 使用当前环境实际提供的生图工具；最终标题与排版在编辑器中制作，保留独立素材和可编辑文件。
+
 ## 其他配图方法
 
 [Blender 工作台](../../projects/blender-agent-workshop) 提供可编辑三维示例配图与场景检查；微信工具箱提供双图文字底板和手账拼版。当前 `blender-render` 只渲染公开旋转曲面示例，不承诺自动完成任意主题封面。使用本人有权使用的图像与字体，并检查手机缩略图。

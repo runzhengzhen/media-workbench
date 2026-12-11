@@ -13,6 +13,7 @@ description: 制作或修改微信公众号图文，串联微信甲方意见、�
 - **事实、数据与图表**：使用 bundled `nuclear-record` 的 `handbook/data-and-evidence.md`、当前图表所需的 `standards/` 及 `handbook/illustrator-and-mcp.md`。不要把某个示例条形图当作通用绘图库；统计类型与原稿决定图形。
 - **文献、政策与作品复用**：读 [研究与素材](references/research-and-assets.md)。复用社科研究台、PolicyGraphRAG、微信工具箱的已有接口；外部工具先核对版本与配置。公开项目完整去向由 `media-workbench integrations` 或 MCP `list_integrations` 返回。
 - **封面与配图**：读 [封面与 Adobe](references/adobe.md)。使用现有 PS MCP/包内执行器和原生分层方法，不能只输出操作建议或把占位模板冒充高质量成品。
+- **整套视觉与生图素材**：读 [风格、头图、底图与素材生成](references/visual-series.md)。按当前公众号风格成套设计；需要素材时使用实际可用的生图工具，标题与排版保持可编辑。用户要求先定方向时，确认后再制作。
 - **三维配图**：Blender 工作台只接入公开旋转曲面示例、场景副本检查与配置打印。处理其他场景前读原项目 README、AGENTS 和 workflows，逐项选择脚本；不得批跑历史实验。
 - **秀米与后台**：读 [排版与同步](references/layout-and-sync.md)。本地 HTML、秀米保存、公众号草稿与群发分开核对，记录真实达到的状态。
 
